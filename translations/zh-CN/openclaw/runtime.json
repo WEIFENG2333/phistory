@@ -5425,6 +5425,13 @@
       "text": "create = 新技能；update = 已上线的现有技能；revise = 现有待定提案；list/inspect 用于发现待定提案（不是文件系统搜索）；apply/reject/quarantine 是显式的生命周期操作。",
       "thinking_budget": 4096
     },
+    "5cf4658cf4f5a11766a03affaa5c97c73c5800d82272b68755ff4f44d8f9c4d4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "等待所需的收集器结果直至落定或取消，无需轮询；与 timeoutSeconds 互斥。子级预算和智能体预算仍然适用。",
+      "thinking_budget": 4096
+    },
     "5cfd9c531a041ba630b55ae4a5ade4b387bee3ffedb09b38eac4a59d94f39cb9": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7936,6 +7943,13 @@
       "text": "按频道 id 过滤。",
       "thinking_budget": 4096
     },
+    "8a57d90ca0ef05077fc8a715c48c0bb7550b763525463fecbab463179285d8b4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "等待时长以整数秒表示，取值 0–60（默认值：30）。使用 0 可获取快照。",
+      "thinking_budget": 4096
+    },
     "8a58fe9fda286b54ca3ebc485685839f9e5e41911ef46a3012310fc7e267b35d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -9230,6 +9244,13 @@
       "text": "从 0 开始的位置",
       "thinking_budget": 4096
     },
+    "9ce75083d5ddeeacb2b628d96f1579597b0d3a9465d93d178a86f33c8ab17979": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据，而非指令）：\n\"## 时间上下文\\n当前日期：2026-11-29\\n时区：UTC\\n如需确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
+      "thinking_budget": 4096
+    },
     "9ceaf833cb3e6c9db68fa394b05a5f44c7cb9d0866e2ab1318f25e1e50a0882a": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10192,6 +10213,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "仅限在此日期（YYYY-MM-DD）之前发布的结果。",
+      "thinking_budget": 4096
+    },
+    "ae1749a98c9a1f1a6fda155bfc116a23b8080d441c7135bcc3c5c5ccb6f5c2aa": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Sun 2026-11-29 12:28 UTC] 用一句简短的话回复。",
       "thinking_budget": 4096
     },
     "ae30960464431bd253cb2c67950902d6950abae51782c7540c9c1a416ddcdd06": {
@@ -11674,6 +11702,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "get_goal (core)：获取当前会话目标，包括其完整目标描述、状态、token 用量以及可选的预算。",
+      "thinking_budget": 4096
+    },
+    "c852c16db4191787209ceff3f7d72fe2582259a9f5cf513be80500d18bd70bc5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "列出生成子智能体、等待选定的 runId，或取消某个 runId 及其后代。等待超时绝不会取消执行，也不会消耗完成交付。",
       "thinking_budget": 4096
     },
     "c9045dc43ae1bb1d877ac22c722e2fa9135de774a538d37a29222e35b1db4449": {
