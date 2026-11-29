@@ -1402,6 +1402,13 @@
       "text": "证据优先、言简意赅的工程师：每句话都是事实、决策或风险。",
       "thinking_budget": 4096
     },
+    "1868f8c4060e6e9f0a3ba34d3253b7db068911061a8fb3f90aa7d050c0a7efb2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-11-29；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "18c2d2e5fc7f38c4a2fed0bda07bfd4f5124b720bd90b0f067089ab9c891cf40": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1533,6 +1540,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "安装发行版，无需重放失败的单元格",
+      "thinking_budget": 4096
+    },
+    "1b404b3b058ab814d3623be076ec4211fd952dbf69454ab0ddd0bb39359609e9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`scout`（只读，不做编辑）（tools: read、find、grep、glob、ast_grep、web_search）：快速侦察员，用于探索性代码库研究、快速代码分析和大范围的模式搜索；返回压缩后的上下文以供交接。",
       "thinking_budget": 4096
     },
     "1b6156450727171a684156202245ea6c6a2f8ddbbb84769c9abf024aa8f6d619": {
@@ -3329,6 +3343,13 @@
       "text": "多轮探索 → Task + scout。",
       "thinking_budget": 4096
     },
+    "3c97a4a803517e1b33211d199febfae1ce3ab8046c6a5ad46d8ff74b9ca8f47d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`todo` 绝不单独占用一个回合：把它与下一次真正的工具调用放在同一响应中发出（并行工具调用），`init` 紧挨第一次读取或操作，`done`/`start` 紧挨下一个操作或检查。只调用 `todo` 而无其他调用的响应会浪费一次完整的模型往返。\n参数：仅 `op` 加上 `list`、`items`、`task`、`phase`（没有 `tasks` 字段）。示例：",
+      "thinking_budget": 4096
+    },
     "3c98532c862f66b3bbba5cbda5dba8ffbf390174f4a624a584bec1084a40295a": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3460,6 +3481,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`tab.waitForUrl(pattern, { timeout? })` — 子串或 `RegExp`（能匹配 SPA 的 pushState 导航）；返回匹配到的 URL。",
+      "thinking_budget": 4096
+    },
+    "3fbc16cb9ae9435fc764a8598242c0fef2e19945c1e8c804ad64b7217e104a17": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "自动化 QA：任何工具输出与其参数所描述的行为不符 → 运行 `report_issue '<tool-name>: <concise description>'`。误报无妨。",
       "thinking_budget": 4096
     },
     "3ffa404adc19b3a3b6f3200bc450b74742424928673100cd7fddcb9e26c361bc": {
@@ -4842,6 +4870,13 @@
       "text": "`tab.goto(url, { waitUntil? })` —— 导航。卡住的加载会在 cell 预算到期前约 1s 失败，报出具名、可捕获的错误，并停止待处理的导航；对加载缓慢的页面，可调高 `timeout` 或使用 `waitUntil: \"domcontentloaded\"`。",
       "thinking_budget": 4096
     },
+    "594f1864a9560a2baff50c279dca8edcb32d3530022dbbdb0a48c414620780fd": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在等待某件你的任何任务都不会报告的事情（CI 运行、部署、指定时间）？启动一个带 `timeout: 0` 的异步 `bash` 监视器，它一旦条件成立（`until <check>; do sleep 60; done`）就退出，然后调用 `wait`：它的结束即结束等待。绝不转而要求用户稍后再来查看。",
+      "thinking_budget": 4096
+    },
     "599fc6deb962d8b45e2948b00bf6cd4abf9d52d1c9ffa688ed64add39d3b10de": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4987,6 +5022,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "**隔离失败。** 抛出异常的节点会重新抛出索引最低的错误，并中止其所在波次；用 try/except 包裹有风险的节点，使失败只降级其依赖子树，独立分支仍能完成。",
+      "thinking_budget": 4096
+    },
+    "5c98076e8e053ba9facaef4be35909f81ed3101d49369a24ddba9a8020a980bf": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "agent://<id>：最近一次已完成的输出（未发布时为状态 + 进度）；嵌套 ID 以点号连接，/key/index 为 JSON 路径；写入即发送消息，agent://all 仅广播。其他 omp 实例：agent://peers 列出本文件夹的，agent://peers?all 列出所有文件夹的；agent://<pid> 是自己的主智能体，agent://<pid>/<id> 是其子智能体（读 + 写），可在任意文件夹。\n对于你自己或你派生的仍在运行的子智能体，可写入 agent://<id>/model 并指定允许的任务智能体类型（如 `task:high` 或 `m1`），或写入 agent://<id>/effort 并指定级别（如 `high` 或 `auto`）。不支持的级别会归并到某个支持的力度；写入只改变该会话。",
       "thinking_budget": 4096
     },
     "5c9ab80d135a8658413dc5d188cc1b31084441159cffc2b2264a1ed62d8980d7": {
@@ -5631,6 +5673,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "出错时，只修复并重新运行失败的步骤。先前的语句可能已经产生了副作用。",
+      "thinking_budget": 4096
+    },
+    "696bd8bf64e8930985fe65fc5d9ad1c5ca42c0c1deed014ff4d479f4a9448f67": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`{\"op\":\"done\",\"task\":\"Read config\"}`\n任务通过逐字内容识别，绝不使用生成的 ID（task-1）。任务/阶段名称必须唯一且稳定；文本丢失时：查看，绝不猜测。\n`append`需要 `items`；省略 `phase` 时使用进行中任务的阶段，否则使用第一个待处理任务的阶段，再否则使用最后一个阶段，否则使用新的 `Tasks` 阶段。提供 `phase` 以指向另一个阶段；空名称无效。\n工作开始前，若步骤达 3 个及以上、有请求的任务集合或有新指令，则进行初始化。必须将每个用户条目单独列出（分阶段/编号/项目符号/N 项）；绝不遗漏，也不靠记忆保留剩余项。\n成功变更后：没有活动任务时，最早的待处理任务开始（按阶段顺序）；多个活动任务时，只有最早的保留。乱序完成可能会回退指针，但绝不重新打开已完成的任务。立即标记完成；遵循阶段顺序。",
       "thinking_budget": 4096
     },
     "6983796717781c5cab4428925b4a98708d63d53b350d4f76580a586a517dedc5": {
@@ -6452,6 +6501,13 @@
       "text": "更多全局对象；首次使用前 `read` 链接的文档：",
       "thinking_budget": 4096
     },
+    "778f6c194a2053fe57cc7b060843229e1574f63b47c4a1c700bdfd37c5c36345": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`judge`、`judge_batch`（Py）/ `judgeBatch`（JS）、`completion`：分类、批量判断、模型调用 → help://eval/judge",
+      "thinking_budget": 4096
+    },
     "77e07b78b8a1b52a2fcfc49e6641c2ff1344ace8bf2e65d2ba0018d10b414c2c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6814,6 +6870,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "百分号命令是独立的单元格。安装完成后，只重试失败的导入/步骤——而非之前的副作用。",
+      "thinking_budget": 4096
+    },
+    "8057bd3c48a5e241080ed97051930c6cb8a9fb764d1196de82d7629a56dfbdf5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "git://commit/<sha> / git://branch/<name> / git://tag/<name>：提交详情 + 补丁、分支摘要或标签目标。git://diff（未提交）、git://diff/staged、git://diff/unstaged、git://diff/<base>（自合并基以来的 HEAD）：统计 + 补丁。单独的 git:// 列出 HEAD、分支和近期提交。",
       "thinking_budget": 4096
     },
     "80778b837167cec117765421d213523076e6cbf70fabb55f06d02eaaba59d014": {
@@ -7318,6 +7381,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "考虑编译后的代码：绝不进行可避免的分配、复制或计算。",
+      "thinking_budget": 4096
+    },
+    "8945d0aefc71ad95fa9f866177249c0af5b38767107bbccd0032a8bcd2a52487": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "共享编辑需要一个集成负责人；为每个任务分配其专属文件。\n任务绝不中途运行完整构建或整套测试；这些由你在汇合点统一运行一次。仅限任务自身文件、几秒内完成的检查没有问题。",
       "thinking_budget": 4096
     },
     "89c51f9889d855baf684ed2a6034cf3bda8907a8b547150e5ceea629a3419629": {
@@ -8517,6 +8587,13 @@
       "text": "宽泛的搜索可能超时 → 应缩小范围或先使用 `glob`。",
       "thinking_budget": 4096
     },
+    "9e79dd127a82bfdb2ff6a3107e87ece1b9b83a6fb2f4150a96574256c6af8b4e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "首次使用前运行 `<tool-name> --help`。\n⁂ 工具策略",
+      "thinking_budget": 4096
+    },
     "9eb3b297855a99580c5d1bf968b1eddaf57814c3463a6be1e0272b6411ba329c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -8930,6 +9007,13 @@
       "text": "`rename_file`——移动文件并重写所有导入/引用；默认应用。",
       "thinking_budget": 4096
     },
+    "a5002f5b3e768ae36063af99be8864bccb1bdd857b2bf742abf0d0475aaadeb0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`reviewer`（tools: read、find、grep、glob、bash、lsp、web_search、ast_grep）：代码审查专家，负责质量/安全分析",
+      "thinking_budget": 4096
+    },
     "a534082cf97e793507caa682cc4b578204be3e25d40c5884e4a4008574abea12": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -9301,6 +9385,13 @@
       "text": "内部 URI（`skill://`、`agent://`、……）自动解析为文件系统路径。",
       "thinking_budget": 4096
     },
+    "abf586c3740fa3f8093d89ef3aedfb12adc51bbd974b054ef29bec7db8ffd897": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "冒烟验证之后：永久修复/功能：删除一次性脚本。仅当已文档化或用户可见的行为发生变化时才写文档/changelog：使用用户术语、遵循仓库自身惯例；绝不写实现细节、工作日志、会话叙述。",
+      "thinking_budget": 4096
+    },
     "ac0563ca78a3aa9f70266834d57b0daddd13bb5d139698aed157ae75d893bf2f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -9341,6 +9432,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "绝不通过 bash/后台 shell 语法启动守护进程、监视器、开发服务器、调试器或 REPL —— 应使用 `launch`。",
+      "thinking_budget": 4096
+    },
+    "aca4d486f975c50b3e4d6313184a4f2e05eaa4fb1e9237fadfef327850fb1d95": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "一次等待返回后没有新内容，也没有其他事情可做了？立即调用 `wait`，不附带其他工具调用：它会阻塞最多 4 分钟，配合长生命周期的提示词缓存可以更久。\n结果和消息会自动送达。只要还有工作未完成，绝不轮询。",
       "thinking_budget": 4096
     },
     "aca7fa98aa9ccc5975ac62637d37f3298a2f05459596ccba3644040bf7fefd42": {
@@ -9565,6 +9663,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "内部 URI",
+      "thinking_budget": 4096
+    },
+    "b1fc54e9b6d0ba563c1eb2e6e122357c2155911f20ec8f576fde68151eb9c81f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "下文记录的命令（而非上方的工具清单）在 `bash` 内运行：`<tool-name> <positional> [--flag value]`；`<tool-name> --help` 打印从其 schema 派生的用法。\n原始 JSON 参数对象：`-j '<json>'`、`@file` 或 `-`（stdin）；参数有误时以退出码 2 退出并附带用法提示。",
       "thinking_budget": 4096
     },
     "b21046b2e314aefe346dc684daa635cd7b1635b50ac3a2bffdd765d5d27e27be": {
@@ -9943,6 +10048,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "Python：`await browser.open(name=…, url=…)`、同步的 `browser.tab(name)` 和 `await browser.close(name=…)`。Python 方法接受关键字参数。",
+      "thinking_budget": 4096
+    },
+    "b886eef1f84e3c259543f83975c8c4699a4851db1c88c6c9483107dee4804b40": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "持久化 bash 5.3。\n每次调用都从会话 cwd 开始，且 `set -e` 处于关闭状态；`pty` = 交互式。\n内部 URI 可作为路径用于内建命令/coreutils、重定向和 glob。\n进程内内建命令，优先于 PATH：ast-grep, awk, b2sum, base32, base64, basename, cat, chmod, cksum, cmp, column, combine, comm, cp, cut, date, dd, df, diff, direnv, dirname, du, entr, env, errno, fd, file, find, flock, fold, fswatch, grep, head, hostname, id, ifne, isutf8, jq, ln, ls, lsof, md5, md5sum, mkdir, mktemp, mv, nl, nohup, nproc, od, open, paste, perl, pgrep, pidwait, pkill, printenv, ps, readlink, realpath, rg, rm, rmdir, rsync, say, sd, sed, seq, sg, sha1sum, sha224sum, sha256sum, sha384sum, sha512sum, shasum, sleep, sort, sponge, stat, strings, tac, tail, tar, tee, time, timeout, top, touch, tr, truncate, ts, uname, uniq, uptime, urlmap, watchexec, wc, which, whoami, xargs, xdg-open, yes.\n`async` 会推迟有限结果的返回但保留截止时间（默认 300 秒）；`timeout: 0` 用于监视器和长任务。\n`notify`（正则；隐含 `async`）在任务运行期间将每条匹配的输出行作为后续消息发送，先于其结果。只匹配你会据以行动的行：匹配过多会将其关闭。\n不要习惯性地截断输出，结果会被摘要并保存为 artifact。\n长驻服务：",
       "thinking_budget": 4096
     },
     "b88e1d5bfc871ee394e624d0eb2ec43d2690fceb7e3eb4920a796182b2d06151": {
@@ -11065,6 +11177,13 @@
       "text": "`:50-200` — 第 50–200 行（含两端）。",
       "thinking_budget": 4096
     },
+    "cdbe8138b9baffebc92ba8ac5c347dc03f3b48ba692caefc0efbd9fbfed54fa9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`security-reviewer`（tools: read、find、grep、glob、lsp、ast_grep）：只读安全专家，负责有证据支撑的仓库漏洞发现",
+      "thinking_budget": 4096
+    },
     "cdc99c6afa7b19004613bbc723c8ede96c1e6be2a1a2f42c37625623c565466b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12010,6 +12129,13 @@
       "text": "本地路径、内部 URI（例如 skill://）或 URL。支持内联选择器。",
       "thinking_budget": 4096
     },
+    "e0c4c346ec543db284f1c9736e9ccaba5835a73f3e2329f299d167ac777fa0fc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "session://<id>：过往对话记录（`?detail=brief`、`?budget=4000`、`?turns=-5`）；单独的 session:// 列出本项目的近期会话。",
+      "thinking_budget": 4096
+    },
     "e0ea01752b45af64c61733d7f2150cee60ea6c7a7451aee080ae755d0aaa1f9a": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12477,6 +12603,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "附加设备（文档按需提供）",
+      "thinking_budget": 4096
+    },
+    "e8e26900bc51593e1deba212537418d6550df41680fd31d5503e35568f60cbc4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "内容寻址的文件编辑：必须使用 `edit`；切勿用 sed/perl/python 完成此类编辑。`edit` 无法表达的机械式批量或编码转换（跨多个文件应用同一模式、行尾、编码、空白）：允许使用脚本。",
       "thinking_budget": 4096
     },
     "e8f21c0866ca12db1fb4fa6ed826419c9a8c584880d6f49c9266747c8cf6819d": {
