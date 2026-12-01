@@ -4743,6 +4743,13 @@
       "text": "如果输出超过 40000 个字符，中间部分会被截断。结果会保留开头和结尾，并给出包含完整输出的日志文件路径。",
       "thinking_budget": 4096
     },
+    "89252600d789b816bf7e71c2f8610ef4d84f3435073768a416fbe21523afe587": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "deep-research：以有界并行度研究查询，交叉核对证据，并撰写带引用的报告\n  使用时机：比较、调查或研究需要给出有来源论断的问题。 /deep-research，研究这个问题，撰写带引用的报告。\n  绝对路径： /buildkite/builds/buildkite-agent-ci-cpu-cuda-xlarge-5db8b8fc7d-dh94r-1/xai/spacexai-checks/crates/codegen/xai-grok-shell/src/session/workflows/deep_research.rhai",
+      "thinking_budget": 4096
+    },
     "89468a99650f5c4363b06d341391fa970f49181f54c7db24ca9128a1bf891c80": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

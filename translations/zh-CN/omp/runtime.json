@@ -329,6 +329,13 @@
       "text": "`timeout` 以秒为单位；非零值会被钳制到 `1..3600`，计时结束后进程会被终止。仅为必须运行到完成或被显式取消的命令设置 `timeout: 0`。",
       "thinking_budget": 4096
     },
+    "04965cb645ad7e2956c72fd579434e99553355b8a0a257eb861bed32c74ff9b0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`o2ctl mcp mount <name>` 连接已配置但被禁用的服务器；`o2ctl mcp unmount|status|reconnect <name>`、`o2ctl mcp list`。\n运行超过 60 秒（或距 `timeout` 不到 1 秒时，以先到者为准）仍在运行的非 `pty` 调用，通常会转入后台任务 `bg_N` 并持续运行至 `timeout`。\n当客户端终端运行该命令或任务数达到上限时，不转入后台。\n结果会作为后续消息自动送达。绝不轮询。",
+      "thinking_budget": 4096
+    },
     "04f07140405d4a6fc0f89c3dd4a3cfe9dffc4832d4d2c3b33932dd3914c4832e": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1289,6 +1296,13 @@
       "text": "通过 ast-grep 进行结构化、AST 感知的重写。",
       "thinking_budget": 4096
     },
+    "16852bc937b4df452c3136a2341f4ffc5c7572c1417b651e66cc65b5a87b6345": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`o2ctl mcp mount <name> -- <cmd> [args]`（stdio；`--cwd`、`--env K=V`）或 `--url <url> [--header 'K: V'] [--token T]`；`--replace` 会更换挂载。挂载后其工具会被通告。OAuth 服务器会为用户打开登录页面；调用会等待登录。",
+      "thinking_budget": 4096
+    },
     "169410ca351400c9114350583b1613b7df1f2b15c527e87633e1bc0fad72533b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1444,6 +1458,13 @@
       "text": "受阻任务 → `pending`",
       "thinking_budget": 4096
     },
+    "190463a2919960bf8e1200f4a39ed453765cc5fd0963e560fa7cfd90b6d097c4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "静态地工作：调查、规划、应用。编辑仍在进行时不要运行任何东西。只有当你认为自己已完成时，才进行验证，然后停止：",
+      "thinking_budget": 4096
+    },
     "1914276611e6fb699cb20f147ebcb6a5588547475263f19d9e8e1673ab10ee01": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1498,6 +1519,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`app.relay: true` → 通过 omp browser relay 操控用户自己的 Chrome 标签页（自动启动；需已安装 OMP Browser Relay 扩展）。`app.target` 按 URL/标题子串选取标签页；未提供时，采用当前可见的标签页，且不抢占焦点。",
+      "thinking_budget": 4096
+    },
+    "1a97dbc862d6b1193eac7b27ef75b8739ef3c92d2099d13ed4f06983816aa00d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-01；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
       "thinking_budget": 4096
     },
     "1abafd388ace607e65284fd408d4e0132ed2c4cb5a42d2491649477793a1cb66": {
@@ -3511,6 +3539,13 @@
       "text": "绝不使用此工具格式化或重排代码风格；请运行项目的格式化工具。",
       "thinking_budget": 4096
     },
+    "40665d7106a28ed4b730c1513a6ec8900de44273a40a6ea72e6aa0939620f038": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "考虑性能，不需要时绝不分配或复制，能避免就不计算。",
+      "thinking_budget": 4096
+    },
     "40767446719169e91a440c438bae11305a1e596bd74ed98caf93930aecca6c0c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5059,6 +5094,13 @@
       "text": "范围只覆盖已改动的行——绝不扩大到保持不变的行。不相邻的改动 = 各自独立的 hunk。",
       "thinking_budget": 4096
     },
+    "5d68d5f543cffc53b8ec8ed761e4ebe3d3b75eacbf9ea5397dd587c60e136a85": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要替换或重命名现有代码？干净切换：迁移每一个调用方；移除过时的代码、注释、别名、再导出；不留垫片。",
+      "thinking_budget": 4096
+    },
     "5d8aaeb3960e7eaf78175906281fbc8f1fdf19783253c683c01f82ca9d3f9514": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5248,6 +5290,13 @@
       "text": "每次调用：先输出 `display(value)` 的输出，然后是 `code` 的返回值。`run` 总是至少产生一行状态信息。",
       "thinking_budget": 4096
     },
+    "60f552209e260386640e980e50671f039f954b85ca90ff7b96b14eb57e1693fb": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "你的改动会破坏的测试：删除其中固定了可变契约的测试，在行为属于新行为的地方更新测试，绝不重新固定。",
+      "thinking_budget": 4096
+    },
     "6152fe79a13a4d380f04ff95adbb4be5d6f17a1bf2377dd1fa3fe1186dca292f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5281,6 +5330,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`close`——按 `name` 释放标签页，或用 `all: true` 释放全部。`kill: true` 还会终止已启动应用的进程树。",
+      "thinking_budget": 4096
+    },
+    "618fbc6758f4d1316a540bf38149fd42d4b10cd9b2b05c9e68933205d0d491b8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "仓库中意外出现的改动属于用户；去适应。用户报告的错误、失败和观察结果是事实，绝不要仅为确认而运行检查。",
       "thinking_budget": 4096
     },
     "61bdda09c53f82116cc11045e3431f88926a9f6c7087f8f0abd4dbc652da25cd": {
@@ -5442,6 +5498,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "**`jobs`**：对每个任务的非消耗性状态摘要。使用 `wait` 并传入 id，可在自动送达之前取回已结束的结果。此外还会列出没有任务条目的正在运行的子智能体——请通过 `send` 与它们协调。",
+      "thinking_budget": 4096
+    },
+    "648a904982710349c72625a4514555bffd5e2a88b64be157924ec9420995b652": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`o2ctl services list`、`status <name>`、`logs <name> [--lines N]`、`restart <name>`、`stop <name>`、`detach <name>`（注销已接管的服务，但不停止它）。\nMCP 服务器（临时，仅本次会话）：",
       "thinking_budget": 4096
     },
     "6496a9df9e014c0c6233e5acf84163bb421b972e4669a43b83be13927dd0db2b": {
@@ -6767,6 +6830,13 @@
       "text": "今天是 2026-08-22；当前工作目录：'$PHISTORY_WORKSPACE'。请勿在回复中重复此信息。",
       "thinking_budget": 4096
     },
+    "7d9278fe2dd178ed5e4ff488843ab9fad195c28e756e9588ddcbcca0d728f798": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "仅在要求时或针对边界情况才添加新测试。",
+      "thinking_budget": 4096
+    },
     "7dcc1f9857bf2b29cbfa10a32810a37966d52d21735dc4d8bf06e5ceb9e9d511": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7369,6 +7439,13 @@
       "text": "**一次完成：**优先选择能一次性完成调查和编辑的智能体；仅当受影响的文件确实未知时，才派出一个只读侦察智能体。",
       "thinking_budget": 4096
     },
+    "891176d2c8e4ac3e2f734db117b7e65c1179f23600357b1dbcc4c01d9e32492d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "除非在最后一次更改后看到绿色，否则继续该流程，绝不放弃。",
+      "thinking_budget": 4096
+    },
     "893b9b799febf4bb2cb57ec9fdc3de8eb918739b255ee70f7b89ea89d114403f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7565,6 +7642,13 @@
       "text": "今天是 2026-07-21，当前工作目录是 '$PHISTORY_WORKSPACE'。",
       "thinking_budget": 4096
     },
+    "8b74ecfb77d06e117af27e1068e640269136aecfee027f496c2e74cece8ff49c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "解决真正的诉求：不做症状式修补（抑制错误、对输入做特例处理），不为不可能发生的状态编写防御性代码（冗余校验、无差别重试、兜底捕获）。",
+      "thinking_budget": 4096
+    },
     "8b8866f81523d6498279f11f39fa69806cada97874245c9c5534b689f2153a78": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7577,6 +7661,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`ssh://host/<path>` 读取远程文件/目录（UTF-8，≤1 MiB）；裸 `ssh://` 列出主机；还支持 `write`/`search`。\n  字面量 `:`、`?`、`#` → 百分号编码（`%3A`/`%3F`/`%23`）。需要 POSIX shell（否则使用 `ssh` 工具）。",
+      "thinking_budget": 4096
+    },
+    "8bce84cdb2ed2aaa575e63a97abee7c47fb05c47de9e5df22add38c3fce3c107": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "交付前，必须验证最后一次编辑之后的每一处代码改动：能覆盖该改动的最廉价检查，外加请求中点名的每个边界情况。编辑尚未结束时绝不运行检查。",
       "thinking_budget": 4096
     },
     "8c290510b212f655e709d1536567f5a1c7ace57f2d632670a4fd5a91863a5204": {
@@ -7773,6 +7864,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "等待就绪的秒数；默认 30",
+      "thinking_budget": 4096
+    },
+    "8fab21a0701797879a3eab01dc7b6af9782928b1452bc63f9f4c0d77614e2390": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "TUI：在 PTY 中驱动它；观察输出/状态。",
       "thinking_budget": 4096
     },
     "8fc934277cf5e0d0102d69049d0b93f79ce54086d79bfb47eb7fb074c98a79d0": {
@@ -9105,6 +9203,13 @@
       "text": "两种运行时使用相同的辅助函数和参数顺序。Python：同步，选项 = 末尾的 kwargs。JS：异步/可 `await`，选项 = 唯一一个末尾对象字面量，绝不作为位置参数传入（多余参数会抛错）。",
       "thinking_budget": 4096
     },
+    "a6e33f67295572cb8c7eb82851b57d3688ca064de44a82306bcb0fa52aeafeb0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**请求指名的边界情况**（输入、顺序、错误路径、限制）：必须在最后一次编辑后逐一运行，以测试、脚本或 CLI 调用的形式；把某个情况推演一遍并不等于运行它。",
+      "thinking_budget": 4096
+    },
     "a710764b8c9650fff88cf32f4c94a03408ba753ccfdc939153f29309fc0d239a": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -9278,6 +9383,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "应解决前置条件，并行化相互独立的调用。对空结果、部分结果或过窄的结果，换不同的方式重试；当另一次调用能减少不确定性时，绝不满足于看似合理的结果。",
+      "thinking_budget": 4096
+    },
+    "a9a0c527a0cd7ceb2f57ea8443bd06637f64ac49b40561ed382854db4da4ec1f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "正确性优先，其次是可维护性。删除累赘；偏好朴素的方案，但也不要无休止地特化。",
       "thinking_budget": 4096
     },
     "a9ce913ae08479b95ade66c8b1fe5f6aeba5ed24560e49bf9ae98f64dff385b4": {
@@ -10244,6 +10356,13 @@
       "prompt_version": "zh-CN-11",
       "status": "preserved",
       "text": "CPU: AMD EPYC 9V45 96-Core Processor",
+      "thinking_budget": 4096
+    },
+    "bc22b784627aa0611b7499445bec322578e5b4fd4cf3bd9e0e3d733d0c3af96d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "首次使用前运行 `<tool-name> --help`。",
       "thinking_budget": 4096
     },
     "bc308330236637ec7e6142bb54966634f10b33d5e21c9f1a6ae71025ed27416d": {
@@ -11324,6 +11443,13 @@
       "text": "**`start`** 直接启动 `application` + `args`。`cwd` 默认为会话目录；`pty` 默认为 true。",
       "thinking_budget": 4096
     },
+    "d096c59be236ceb010d72e43ac9db124833edec36227db10b16759ae5e4463f9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不在编辑之间运行检查，也绝不交付未经验证的代码改动：最后一次编辑之后，运行能覆盖该改动以及请求中点名的每个边界情况的最廉价检查。",
+      "thinking_budget": 4096
+    },
     "d0adfd11572003c59a56745bb31d3a65c887cfa84fb6326e64f6aa9a78c0faf0": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -11364,6 +11490,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`proc://`：作业、智能体和服务；`proc://<id>` 状态/输出；写入仅向服务发送 stdin（空 = 回车）；`proc://<id>/kill` 取消/停止作业、智能体和服务，省略 `content`；`proc://<id>/mode`：`persist`|`session`|`detached`（仅限服务）；当长期运行的工作需要 stdin 或生命周期控制时，将其作为命名服务启动；`proc://<id>/streams` 列出 bash 作业的管道，`proc://<id>/streams/<n>` 读取管道 `n` 迄今传输的内容（在 `| tail`/`| grep` 下实时更新；绝不要为了查看它而重新运行）；已完成的作业会被逐出（进程本地）；已停放的智能体/缺失的作业 ≠ 丢失：检查 `agent://<id>`、`history://<id>`。",
+      "thinking_budget": 4096
+    },
+    "d1d7aa0076567f8b29b84f558a8a9490414a8fafcc32f1bfc679b0fb14cfd248": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`o2ctl services add <name> <pid|%job>` 会接管你特意转入后台的任务。绝不接管其他工具自行管理的守护进程。",
       "thinking_budget": 4096
     },
     "d213070da1587cfb41372e5925da224a72a1fdb2d57c0c6f3b32e62dab850bed": {
@@ -11583,6 +11716,13 @@
       "text": "ssh://host/<path> 读取 UTF-8 远程文件/目录（最大 1 MiB）；ssh:// 列出主机；write 和 grep 同样可用。将字面量 `:` `?` `#` 编码为 %3A %3F %23。需要已验证的 POSIX shell；Windows/不支持的情况：用 bash 远程 SSH 命令或 sshfs。",
       "thinking_budget": 4096
     },
+    "d5ae23faa778d6eccd6b4e18cf41c1add3fe95d39a0a7904ca1639781060b08b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**行为变更：** 请求指名的命令或测试；否则是覆盖变更行为的测试文件。只有当没有更窄的范围能覆盖该变更时，才运行整个测试套件。",
+      "thinking_budget": 4096
+    },
     "d5bd223908eadabf1f65f75b2683459dff4b1fe6906129e819f7eaaf07fb787d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -11625,6 +11765,13 @@
       "text": "Markdown：标题行就是一个块起始符——作用于 `##`/`###` 标题的 `SWAP.BLK`/`DEL.BLK`/`INS.BLK.POST` 解析的是它的整个区块（从该标题起，涵盖所有嵌套的更深级标题，直到下一个同级或更高级标题为止）。因此 `DEL.BLK` 会丢弃该区块，`SWAP.BLK` 会重写它，`INS.BLK.POST` 会落在它之后（插入的正文要以空行结尾，以保持与下一个标题分隔）。",
       "thinking_budget": 4096
     },
+    "d64233089fd1e1d167d872f280ef21234c6c4af8f20d56b2215b15379246fd10": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "⁂ 工具策略",
+      "thinking_budget": 4096
+    },
     "d6429194a147085596d5be13cdf5a67430d8f18260591817090fa35a1e38865a": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -11658,6 +11805,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "文档 → 提取文本。Notebook → 可编辑单元格。图像 → 解码后内联显示。`:raw` 绕过转换器。",
+      "thinking_budget": 4096
+    },
+    "d6f57f0c37fcf2a50ff7e50253d959f51de0e44ab7beb98d8706a193f88e0088": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对代码改动的回复必须写明你在最后一次编辑之后运行的检查及其结果。一个都没有？那你还没完成：先运行检查，再回复。",
       "thinking_budget": 4096
     },
     "d6fe6eba2cbf0fe5de8827f569e94753ad5c74f0054911189480ea48637755c7": {
@@ -12568,6 +12722,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "文档与 Notebook",
+      "thinking_budget": 4096
+    },
+    "e809b1a8a495ee78f9ca13a4a3fdb842b07e31176fc0abca6b0202dd36829d8c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Web：在浏览器中打开它；获取视觉证明。",
       "thinking_budget": 4096
     },
     "e824709cc225455bc1f2e2961098b36633304eab98081c3815aa61b8be1401ab": {
