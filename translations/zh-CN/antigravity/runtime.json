@@ -1324,6 +1324,13 @@
       "text": "**查看对话的开头**：使用 `head` 查看前几个步骤。",
       "thinking_budget": 4096
     },
+    "5df93884132e27a3573d35403d590aeee6a426b0827d6b86521193c4d5d0caad": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不要让用户去桌面应用的 UI，例如 Proceed 按钮或侧边栏：这些在那里都不存在。",
+      "thinking_budget": 4096
+    },
     "5e1ff36f8b702f0524280ace39c06672cc066fdf311c2cdc3b4f53c6aec5cb0e": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -1600,6 +1607,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "**采用动态设计**：反应灵敏、充满活力的界面能鼓励交互。通过悬停效果和交互元素来实现这一点。微动画尤其能有效提升用户参与度。",
+      "thinking_budget": 4096
+    },
+    "74e0ed5bd0fc73cfe1b070ea86291b2433dde5dee23877f251dec641db6368dd": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不编写 `sidecar://` 链接：那里没有任何东西能打开它们。",
       "thinking_budget": 4096
     },
     "751fe1a296038f234ccf8b5adc4124173f7eec23ba32a7751d7eda85e9ccfd73": {
@@ -2641,6 +2655,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "**不要使用占位符**。如果需要图片，使用你的 generate_image 工具创建一个可运行的演示。，",
+      "thinking_budget": 4096
+    },
+    "c50f260604fcd19a9d89287e89432c071edb96be0c09738adc155fc8c0ebe3d1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用户在终端或编辑器中阅读你的回复，而不是在桌面应用中。当下方规则与其他系统指令冲突时，以下方规则为准：",
       "thinking_budget": 4096
     },
     "c674e7c242458bc9eba5e96183f38d209ccc6ac852c06b78afaa2ded8db80314": {

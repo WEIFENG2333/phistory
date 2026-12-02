@@ -5430,6 +5430,13 @@
       "text": "替换模板",
       "thinking_budget": 4096
     },
+    "638df459a9581c5d1aeff3e798fcd41b93ec6b0761601280c95bb1fc944ed1e7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在等待某个你的任何任务都不会报告的事情（CI 运行、部署、指定时刻）时？启动一个异步 `bash` 监视器，条件满足（`until <check>; do sleep 60; done`）即退出，其 `timeout` 设为值得等待的最长时间，然后调用 `wait`：它结束即等待结束。绝不要反过来让用户稍后再来查看。",
+      "thinking_budget": 4096
+    },
     "63c39674848551427ba33d35f20b2cdbf1ed12e9e9ad99f3ef22f43f1cd19c67": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6100,6 +6107,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "用于内部资源的特殊 URL；在大多数 FS/bash 工具中，它们会自动解析为 FS 路径。",
+      "thinking_budget": 4096
+    },
+    "6f546e869a2345f4d016d533919660c16a0d6df3c1c2c8c20f101d62771030d7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "以 `<chrome-tab target=\"…\" url=\"…\" title=\"…\"/>` 标签开头的提示词来自 omp 的 Chrome 面板：每个标签代表用户附加的一个标签页，标签后面那一行授权在其中操作。\n  在该标签页中执行请求，而不是新开一个：`browser.open({ name, app: \"relay\", target })`，使用该标签的 `target`（当 `target` 为空时用其 `url`），并按请求需要进行导航。\n  仅当用户要求时才打开另一个标签页。",
       "thinking_budget": 4096
     },
     "6f5db72828c575cb8a88938aebb91533179ee571c048ad7a7a051ca59cf2122e": {
@@ -9770,6 +9784,13 @@
       "text": "每次成功的状态变更操作之后：如果没有任务处于 `in_progress`，最早 `pending` 的任务（按阶段顺序）自动提升为 `in_progress`；如果有多个任务处于 `in_progress`，只有最早的那个保留。受阻任务绝不自动提升——先 `unblock`。乱序完成可能把指针移回更早的阶段——这是预期行为；已完成的任务绝不回退。",
       "thinking_budget": 4096
     },
+    "b1d679e10cf471d56c4eec31fcfc10dbe4699b8ea90fdd13202ec6b723f78f10": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "自动化 QA：任何工具输出与其参数所描述的行为不一致时 → 运行 `report_issue '<tool-name>: <concise description>'`。允许误报；省略名称、主机、ID、密钥。",
+      "thinking_budget": 4096
+    },
     "b1f5b7d2bb5b5d774fdf10fbeca8654b8e07bb6cbf973edaf3212dc3e889a364": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10538,6 +10559,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`issue://<N>` / `pr://<N>`（其他仓库用 `<owner>/<repo>/<N>`）：GitHub issue/PR；裸形式：最近的；`?state=&limit=&author=&label=`。PR diff：`pr://<N>/diff`（文件）、`/diff/<i>`、`/diff/all`。",
+      "thinking_budget": 4096
+    },
+    "bfc9c7d85e32ef26dd3e969d522feda57eefb52d86e84b6cb6192d8d745011b2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "超时时间（秒）；0 表示禁用命令截止时间，除非 tools.maxTimeout 对其设限；非零值会被限制在 1-3600 之间",
       "thinking_budget": 4096
     },
     "bfd4b43724a894e49844cce77dc2938f0af402baca69465a5ff5cf16aab103f7": {
@@ -12269,6 +12297,13 @@
       "text": "绝不注水：同路径的参数行、同义反复、单纯的\"不抛异常\"、非空/长度增长检查。",
       "thinking_budget": 4096
     },
+    "e094265dfd9e38e7a38c085bfc66beeb26cabe582173ac2fa8bcd51f839513ee": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-02；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "e0a6bea6bace3a0c4a2dc02220ecd17509f75d6490b5ab6a4c2f179d2183174d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -13415,6 +13450,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "遇到阻塞？向当前阶段 `append` 一个任务，或者 `drop`。",
+      "thinking_budget": 4096
+    },
+    "f387af7af77b5ddb5ede9fcdd5fb7416849a94fd2796a2ee1e299c565b0e965d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "持久 bash 5.3。\n每次调用都在会话 cwd 中启动，且 `set -e` 处于关闭状态；`pty` = 交互式。\n内部 URI 可作为路径用于内建命令/coreutils、重定向和 glob。\n进程内的内建命令，优先于 PATH：ast-grep, awk, b2sum, base32, base64, basename, cat, chmod, cksum, cmp, column, combine, comm, cp, cut, date, dd, df, diff, direnv, dirname, du, entr, env, errno, fd, file, find, flock, fold, fswatch, grep, head, hostname, id, ifne, isutf8, jq, ln, ls, lsof, md5, md5sum, mkdir, mktemp, mv, nl, nohup, nproc, od, open, paste, perl, pgrep, pidwait, pkill, printenv, ps, readlink, realpath, rg, rm, rmdir, rsync, say, sd, sed, seq, sg, sha1sum, sha224sum, sha256sum, sha384sum, sha512sum, shasum, sleep, sort, sponge, stat, strings, tac, tail, tar, tee, time, timeout, top, touch, tr, truncate, ts, uname, uniq, uptime, urlmap, watchexec, wc, which, whoami, xargs, xdg-open, yes。\n`async` 会推迟有限结果的返回，但保留截止时间（默认 300s）；`timeout: 0` = 长任务不设截止时间，除非 `tools.maxTimeout` 对其设限；监视器应为 `timeout` 设置有限值。\n`notify`（正则；隐含 `async`）会在任务运行期间将每条匹配的输出行作为后续消息发送，先于其结果。只匹配你会据以行动的行：匹配过多会将其关闭。\n不要习惯性地截断输出，结果会被摘要并保存为 artifact。\n长期运行的服务：",
       "thinking_budget": 4096
     },
     "f399fde88c38dbe152f6c0bf5b1a60f27e1d67a226ee831334c455282c85a4a3": {
