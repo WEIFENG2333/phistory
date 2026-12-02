@@ -25,6 +25,13 @@
       "text": "调查来自过去对话或 @ 提及对话的上下文。",
       "thinking_budget": 4096
     },
+    "019eb0547859b1a260c06ed997c027615946f52023276ea2214a04b9f769741e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "只需一处修改时，设置 Target 和 Replacement。要修改同一文件中的多个不同位置，请改为将 Edits 设置为 {Target, Replacement} 对的列表，并在一次调用中完成全部修改。",
+      "thinking_budget": 4096
+    },
     "01a627bc30b10efd0ebde82a42810c7243936a4ba03385a2964ad256b757235f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -288,6 +295,13 @@
       "text": "要管理的任务 ID。当 Action 为 'kill'、'status' 或 'send_input' 时必填。",
       "thinking_budget": 4096
     },
+    "10ab40fe2ea1e680c5e763ce46da658577a6c7ed6aee92945df4cd5707cd5f38": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要被替换的确切字符串，包括空白字符。文件中的每一处出现都会被替换。",
+      "thinking_budget": 4096
+    },
     "10ade77fc99d6562771831c2ae51d6f1922224ce4610275e4d3be8329217179f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -407,6 +421,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "用户是否可以选择多个选项。",
+      "thinking_budget": 4096
+    },
+    "1852899b958ee1cc00acc3afdaae73879bb1e8a10706ba43e6c2291927c276a0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要在一次调用中对此文件进行的若干处修改，用于代替 Target 和 Replacement。每个 Target 都是在本次调用前的文件内容中定位的，因此各处修改不得重叠。如果任何一处修改失败，则不会应用任何修改，并会报告每一处失败的修改。",
       "thinking_budget": 4096
     },
     "196216c8217ceaeab85966fe8fe8e8fbcdacdeb1abc92998aa624553b792e093": {
@@ -568,6 +589,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "保存文件的简短描述性名称。",
+      "thinking_budget": 4096
+    },
+    "23e817c3232a0c64a26c36c63296ff01afcc50e4a79309fb7c81ae7b6b14e7b7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用于替换此 Target 的内容。使用空字符串可将其删除。",
       "thinking_budget": 4096
     },
     "2400273d03a218f2e1ad5d603d1a8af66849e97ea0ef4993967a7968e177dc29": {
@@ -970,6 +998,13 @@
       "text": "验证结果",
       "thinking_budget": 4096
     },
+    "3e595bd2c4e5f40ea7e9a64e689199b7c71d134633f190930eb6ec24422a6691": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "斜杠命令是仅限用户使用的聊天快捷方式：你自己无法运行它们。当某个命令适合当前任务时，请按名称推荐它（例如，\"你可以使用 `/goal` 来……\"）。",
+      "thinking_budget": 4096
+    },
     "3f14624e303be557df21fe194ba4c7886a54d4f54234bbb4d40a6abe1391a09f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -1343,6 +1378,13 @@
       "text": "**references/** - 包含智能体在需要时可以阅读的额外文档",
       "thinking_budget": 4096
     },
+    "60c60f7e0313ab3ad44e5d03099dc426707a8f9b4adbe24582b49030507c8de4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用于替换 Target 的内容。使用空字符串可删除 Target。除非设置了 Edits，否则此参数为必填。",
+      "thinking_budget": 4096
+    },
     "60cf3ccd178e3ad3ca8442e650eed586bc40a574771e4a1337994c4f297ff6dc": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1532,6 +1574,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "如果不确定用户的意图，请请求澄清，而不是自行假设。",
+      "thinking_budget": 4096
+    },
+    "70863ce85c1e1fa7c507e53543d60680682d87c50f71ad2f29194226f55f8ec3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**草稿文件：** 将一次性脚本、临时数据和中间输出放在 `<appDataDir>/brain/<conversation-id>/scratch/`（持久保存）。",
       "thinking_budget": 4096
     },
     "70c68ee11d13444bb9a08b9bd559facd11ce2b10330acd40317d25f8a6491703": {
@@ -2059,6 +2108,13 @@
       "text": "提议一条代表用户运行的命令。操作系统：linux。Shell：bash。\n**绝不提议 cd 命令**。\n如果你拥有此工具，请注意你确实有能力直接在用户的系统上运行命令。\n务必完全按照在 shell 中实际运行的原样指定 CommandLine。\n如果该步骤没有返回命令输出，就意味着该命令已作为任务转入后台。命令运行时，你会收到带有其输出的消息。要与运行中的命令交互，请使用 manage_task 工具。使用 `send_input` 发送 stdin，使用 `kill` 终止命令，使用 `status` 查看当前状态。重要：不要在 `status` 上轮询或循环以等待完成。命令结束时，系统会自动通过消息通知你。启动命令后，只需继续处理其他工作或停止调用工具。\n命令将以 PAGER=cat 运行。对于通常依赖分页且可能包含很长输出的命令，你可能需要限制输出长度（例如 git log，使用 git log -n <N>）。\n重要：Cwd（工作目录）必须位于用户的工作区内。不要使用 /tmp、/home 或任何工作区之外的路径。如果需要临时目录，请使用你的 Artifact 目录中的 scratch/ 目录。",
       "thinking_budget": 4096
     },
+    "94c9f207b6d311e4b1a7c2342a7bc42f03e56df08c9e9f8d7463a7fdfc976967": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Edits 中的每个 Target 都是在调用前的文件内容中定位的，因此各处修改不得重叠，也不能以彼此的结果为基础；要修改相邻的文本，请将其放入同一个修改中。如果任何一处修改失败，则不会应用任何修改，并会报告每一处失败的修改。",
+      "thinking_budget": 4096
+    },
     "94ced37404bb44871fafb89cde386be681854ff983b5d416b23a00940b7bbae9": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -2557,6 +2613,13 @@
       "text": "代码与 Diff",
       "thinking_budget": 4096
     },
+    "bb0ba84d5c61544d1be4c1e55a572125ecec57ea6e7d1d6925849368c07fe350": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要被替换的确切字符串，包括空白字符。如果它在文件中出现多次，则每一处都会被替换。除非设置了 Edits，否则此参数为必填。",
+      "thinking_budget": 4096
+    },
     "bcc9e6b2db6502e5cef7c77a6665a9dc80d2aac9868c6d4acf8e7acf6c58324d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -3022,6 +3085,13 @@
       "text": "Artifact 是一种特殊的 markdown (.md) 文档，你可以创建它来向用户呈现结构化信息。\n所有 artifact 都应写入 artifact 目录：`<appDataDir>/brain/<conversation-id>`。你不需要自行创建该目录，它会在你创建 artifact 时自动创建。",
       "thinking_budget": 4096
     },
+    "dd8b72f5d147b2a99fc97b5a09fa95493c8b2516f0d3640356a88f44ea998be7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果 Target 在文件中出现多次，则每一处都会被替换。要只修改其中一处，请包含足够的上下文行，使该 Target 唯一。",
+      "thinking_budget": 4096
+    },
     "df5735ea89707b78ce55b3ed5f491d986ea197f77ae99c3e8252029fc99a9349": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -3146,6 +3216,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "你可以在回复中通过对话链接里的 ID 来引用某个对话。使用 `conversation://` URI 方案的 markdown 链接\n语法：",
+      "thinking_budget": 4096
+    },
+    "e722740b43a231e20c1ee275db0f5ea3c4889fde577b3543a0b9167099e6ac0c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "向另一个智能体（父智能体、子智能体或同级智能体）发送消息。这不是面向用户的通道。",
       "thinking_budget": 4096
     },
     "e78ec485700e4fc45e8d4cc2d57316e6d022826085ba0f7381bc811e6eefafc4": {
@@ -3395,6 +3472,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "务必为 artifacts 起描述性的文件名：",
+      "thinking_budget": 4096
+    },
+    "fc2bedda40e16d714b1201eea600f0322aa70451caafdf60bca8294cf4147539": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Target 必须与文件中的现有文本完全匹配，包括空白字符。Replacement 必须是可直接原位替换 Target 的完整内容。无需行号。",
       "thinking_budget": 4096
     },
     "fc75b5506192f8c3c9217739bbe588a9de91ee76abf7e5a6ac9e34824a2e7098": {
