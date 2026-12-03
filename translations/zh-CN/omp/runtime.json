@@ -4884,6 +4884,13 @@
       "text": "`timeout`（秒）限制实际运行时长；时间用尽时进程会被杀死。",
       "thinking_budget": 4096
     },
+    "58e5cfc524af61be2ab0b69ba37a056432d8e4fd8dd47e2ba7f6baca9dbb09d1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "操作系统：linux 7.0.0-1018-aws",
+      "thinking_budget": 4096
+    },
     "58ef47f217aefaa3d64f593ed5e2ea9602caf44743b103efc703a2406b80b309": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5876,6 +5883,13 @@
       "prompt_version": "zh-CN-11",
       "status": "preserved",
       "text": "hub(i=\"…\", op=\"logs\", name=\"web\", follow=True, cursor=1842, timeout=30)",
+      "thinking_budget": 4096
+    },
+    "6b8e010f47f76dedb8d7f96ed5d8574594cf1c0b2a5e6d73e635adea7bb87987": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "local://<name>.md：共享工件。\nlocal://<N>.log：溢写内容（截断的工具输出，经整形的原始内容），全宽行；分页用 :N-M 或 :raw:N-M。",
       "thinking_budget": 4096
     },
     "6b92ab6f08656a817f0ca7914557cb58249221bd9779c5699262a678ad262506": {
@@ -7388,6 +7402,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "Markdown：标题本身就是块的开头——作用于 `##`/`###` 的块操作会解析整个小节（贯穿更深层的嵌套标题，直到下一个同级或更高级的标题为止）。在小节之后使用 `PUT >N*:`：让正文以空行结尾，以保持下一个标题分隔开。",
+      "thinking_budget": 4096
+    },
+    "87d7aee2fa0ca47a5b9bea7318ab9d4e7658b5a5734756bc67a65ec054cd9737": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天：2026-12-03；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
       "thinking_budget": 4096
     },
     "87ea9d04c9e80665e3245f1fee5eaac84cbf51212fa2d31bbb063159307bff59": {
@@ -8956,6 +8977,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`omp://`：Harness 文档；除非用户询问 Harness，否则避免使用。",
+      "thinking_budget": 4096
+    },
+    "a2696a8e1108160e742d0e9dcedfadbbd3c4e9832cbcdc8285da858bd4aa4965": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "内联引用：用户标记的 `<TAG id=\"N\" …/>`（`IMG`、`VID`、`ATT`、`MDL`、`SEC`）会变成 `$$<TAG><N>$$`（例如 `<IMG id=\"1\" …/>` → `$$IMG1$$`、`<MDL id=\"1\" …/>` → `$$MDL1$$`）。仅以裸 `$$<TAG><N>$$` 标记引用。",
       "thinking_budget": 4096
     },
     "a288e467e11a5d5dc35d1de37100e51682d65d6d22dc112d80f7d1bc2ae8ed98": {
@@ -13494,6 +13522,13 @@
       "text": "`mcp://<uri>`：MCP 资源；`omp://`：harness 文档，除非被要求，否则避免使用。",
       "thinking_budget": 4096
     },
+    "f40ee0432163888762f20992d83b1edb81021520ac98d6e0a4b69d5671187759": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`o2ctl mcp mount <name>` 连接已配置但被禁用的服务器；`o2ctl mcp unmount|status|reconnect <name>`、`o2ctl mcp list`。\n超过 60 秒（或 `timeout` 前 1 秒，以先到者为准）仍在运行的非 `pty` 调用通常会转入后台作业（名称取自命令，例如 `cargo-test`）并继续运行到 `timeout`。\n当客户端终端运行该命令或达到作业上限时，不转入后台。\n结果会作为后续消息自动送达。绝不轮询。",
+      "thinking_budget": 4096
+    },
     "f42d91c4b34e379d7f9975e23331f8edc7dbaedf293660f010fc17d1734741d7": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -13639,6 +13674,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`path`：一个 glob、文件或目录。传入以分号分隔的列表（`src/**/*.ts; test/**/*.ts`）即可同时搜索多个。",
+      "thinking_budget": 4096
+    },
+    "f7330c48d120f7584db21f7d03981f40f7bebbe3ea99b009bd31e5785bcd7cbc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "机密信息：将 `$$SEC<N>$$`（或旧式带键占位符）原样传给工具；在工具执行时替换——绝不猜测、检查或解码它们。",
       "thinking_budget": 4096
     },
     "f758fead0c88695a4fe98fe6872c7e9f882a7b47bacb61bf9609de506738a076": {

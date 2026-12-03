@@ -8,7 +8,7 @@ Open the web viewer to compare prompt snapshots across versions and see how agen
 
 **Start here:** [phistory.cc](https://phistory.cc/)
 
-> Checks for new releases hourly. Archive last updated: **2026-12-02 21:58 UTC**.
+> Checks for new releases hourly. Archive last updated: **2026-12-03 21:47 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,25 +73,25 @@ python -m http.server --directory .phistory-cache/site
 
 ## Capture Status
 
-Last capture update: 2026-12-02 21:58 UTC
+Last capture update: 2026-12-03 21:47 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
-| Claude Code | [2.1.334 - 2026-12-01](captures/claude-code/2.1.334/variants/default/prompt.md) | 464 | 815 | 2026-12-02 00:13 UTC |
+| Claude Code | [2.1.336 - 2026-12-03](captures/claude-code/2.1.336/variants/default/prompt.md) | 465 | 818 | 2026-12-03 21:45 UTC |
 | Codex CLI | [0.173.0 - 2026-12-02](captures/codex/0.173.0/variants/default/prompt.md) | 116 | 206 | 2026-12-02 21:57 UTC |
 | DeepSeek Harness | [0.2.2-rc.5 - 2026-11-18](captures/dsh/0.2.2-rc.5/variants/default/prompt.md) | 17 | 93 | 2026-11-19 08:50 UTC |
-| Antigravity CLI | [1.5.22 - 2026-12-02](captures/antigravity/1.5.22/variants/default/prompt.md) | 94 | 94 | 2026-12-02 21:57 UTC |
+| Antigravity CLI | [1.5.23 - 2026-12-03](captures/antigravity/1.5.23/variants/default/prompt.md) | 95 | 95 | 2026-12-03 21:45 UTC |
 | Claude Tag | [2026-10-18 - 2026-10-18](captures/claude-tag/2026-10-18/variants/default/prompt.md) | 4 | 4 | 2026-10-18 08:57 UTC |
 | Grokbot | [2026-10-20 - 2026-10-20](captures/grokbot/2026-10-20/variants/default/prompt.md) | 1 | 1 | 2026-10-20 18:10 UTC |
-| Grok Build | [1.0.98 - 2026-12-01](captures/grok/1.0.98/variants/default/prompt.md) | 151 | 151 | 2026-12-02 21:57 UTC |
-| Kimi Code | [2.8.1 - 2026-11-26](captures/kimi-code/2.8.1/variants/default/prompt.md) | 94 | 94 | 2026-11-26 13:03 UTC |
+| Grok Build | [1.0.100 - 2026-12-02](captures/grok/1.0.100/variants/default/prompt.md) | 152 | 152 | 2026-12-03 21:45 UTC |
+| Kimi Code | [2.9.0 - 2026-12-03](captures/kimi-code/2.9.0/variants/default/prompt.md) | 95 | 95 | 2026-12-03 21:45 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 08:42 UTC |
-| OpenClaw | [2026.12.1 - 2026-12-02](captures/openclaw/2026.12.1/variants/default/prompt.md) | 100 | 100 | 2026-12-02 21:58 UTC |
+| OpenClaw | [2026.12.2 - 2026-12-03](captures/openclaw/2026.12.2/variants/default/prompt.md) | 101 | 101 | 2026-12-03 21:46 UTC |
 | Hermes Agent | [v0.22.4 - 2026-10-21](captures/hermes/v0.22.4/variants/default/prompt.md) | 37 | 37 | 2026-10-21 19:31 UTC |
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-21 17:12 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-11-17 13:47 UTC |
-| Pi | [1.7.0 - 2026-11-27](captures/pi/1.7.0/variants/default/prompt.md) | 64 | 64 | 2026-11-27 22:53 UTC |
-| Oh My Pi | [19.4.1 - 2026-12-01](captures/omp/19.4.1/variants/default/prompt.md) | 177 | 177 | 2026-12-02 00:15 UTC |
+| Pi | [1.8.0 - 2026-12-03](captures/pi/1.8.0/variants/default/prompt.md) | 65 | 65 | 2026-12-03 21:47 UTC |
+| Oh My Pi | [19.4.2 - 2026-12-03](captures/omp/19.4.2/variants/default/prompt.md) | 178 | 178 | 2026-12-03 21:47 UTC |
 
 ## Project Trend
 

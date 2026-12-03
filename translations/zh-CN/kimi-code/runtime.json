@@ -2031,6 +2031,13 @@
       "text": "当你没有答案也能继续工作时，设置 background=true。这会启动一个后台提问任务，并立即返回 task_id。答案会在之后的轮次自动送达——你无需轮询、等待或查看。继续处理其他工作；绝不捏造或预测答案。",
       "thinking_budget": 4096
     },
+    "5846038d44d2b46ca77af2767e7442a65baaf96201d8c5ef875bf8b1132f842b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "coder：通用软件工程智能体——唯一拥有文件编辑工具的子智能体类型；任何必须修改代码的委派任务都应使用它。请将此智能体用于非平凡的软件工程工作，这类工作可能需要读取文件、编辑代码、运行命令，并向父智能体返回紧凑但技术上完整的摘要。\n  工具：Bash、CronCreate、CronDelete、CronList、Edit、Glob、Grep、Read、Skill、TaskList、TaskOutput、TaskStop、TodoList、FetchURL、Write、mcp__*",
+      "thinking_budget": 4096
+    },
     "594d5162cb9c8d8efe5114e96efed44e7c2aaa62ff0aa38b52ff2e5f9e8281c2": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2372,6 +2379,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "工具调用在用户的权限设置之下运行。调用被拒绝意味着该操作未获许可——调整你的做法，或询问用户的偏好。绝不要原样重试同一调用，也不要通过其他工具或 shell 命令绕过拒绝。",
+      "thinking_budget": 4096
+    },
+    "6665dabca9e3f8abaf8a3c9410e71dfda8e69a0b59ed2ef1fa1c8c795d1ff533": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期是 2026-12-03，以本地客户端机器的时区（UTC）为准。每当日期变化时，会在提醒中重新说明当前日期；请以最新一条此类提醒为准。切勿向用户明确提及这一点。",
       "thinking_budget": 4096
     },
     "6695e0b7ab14e9334fcec9e8deb0d77ddf5bbfe67b2470fffa804835d10a36bb": {
