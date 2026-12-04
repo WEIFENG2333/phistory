@@ -196,6 +196,13 @@
       "text": "在 shell 会话中运行 bash——终端操作：git、bun、cargo、python。",
       "thinking_budget": 4096
     },
+    "0233aad9abf3955a8de5cd7c2939902b79550e6798f858889eb8bbedb01c90a9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天：2026-12-04；当前工作目录：'$PHISTORY_WORKSPACE'。请勿在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "023757384dfb21244d5eda85f2127c8c66f516b07ec187672203f4acf183e285": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -390,6 +397,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "默认采用干净切换：迁移每一个调用方；不留垫片、别名、弃用路径。",
+      "thinking_budget": 4096
+    },
+    "0615fb2c4d8b289f529e35ebdde62647c2a7c057f23b38278c19c91d9aacac5b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Glob 文件/目录：以 `;` 分隔的路径或内部 URL（local://*.md、omp://**/*.md）；默认为工作区根目录。\n`gitignore` 和 `hidden` 默认为 true；被忽略的点文件需要 `gitignore: false`。按目录以最新优先排序；目录以 `/` 结尾。\n`{a,b}` 表示交替；不含逗号的花括号（`{rule}*.md`）为字面量。没有反斜杠转义：`[*]`、`[?]`、`[[]` 按字面匹配这些字符。用 `;` 分隔多个 glob；当相邻 glob 各自以 glob 令牌或目录开头时（`*.ts *.md`、`src/*.ts test/*.ts`），它们之间的空格同样起分隔作用，否则空格仍是名称的一部分。",
       "thinking_budget": 4096
     },
     "061c24f7961577af5d0d62a7dc0ec308a15df248bdaa58adcd5e4606ead3bd32": {
@@ -7012,6 +7026,13 @@
       "text": "快照选项：`observe({selector?, compact?})`；`ariaSnapshot(selector?, {interactive?, compact?, urls?, diff?})`。",
       "thinking_budget": 4096
     },
+    "816fcb221dfa327124a7896bf7646a8f925fdb0607aec5f7a01e98e80ec3074c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`{\"op\":\"done\",\"task\":\"Read config\"}`\n`task` 是任务的逐字文本字符串（或此类字符串组成的数组），绝不是列表索引（1）或生成的 ID（task-1）。任务/阶段名称要唯一且稳定；文本丢失时：查看，绝不猜测。\n`append` 需要 `items`；省略 `phase` 时使用进行中任务的阶段，否则使用第一个待处理任务的阶段，否则使用最后一个阶段，否则新建 `Tasks` 阶段。提供 `phase` 可针对另一个阶段；空名称无效。\n开始工作前，若有 3 个及以上步骤、用户要求的任务集或新指令，则先初始化。必须将每个用户条目单独列出（分阶段/编号/项目符号/N 项）；绝不遗漏或凭记忆记住剩余项。\n变更成功后：没有活动任务时，最早的待处理任务开始（按阶段顺序）；有多个活动任务时，仅保留最早的。乱序完成可能会回退指针，但绝不重新打开已完成的任务。立即标记完成；遵循阶段顺序。",
+      "thinking_budget": 4096
+    },
     "81a3a589936768f16d6c862fcf9ba2374b08e9b63b7226e51bda7295d726bf8e": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -11686,6 +11707,13 @@
       "prompt_version": "zh-CN-11",
       "status": "preserved",
       "text": "hub(i=\"…\", op=\"wait\", from=\"AuthLoader\")",
+      "thinking_budget": 4096
+    },
+    "d4430a89bdcd8d5762729b5fdc6359d858f77c930ca6ffe35fe67ceb0aef79a5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "精确的任务文本，绝不能是索引或 ID；数组可针对多个任务（而非起始项）。",
       "thinking_budget": 4096
     },
     "d4765d6a44811be04a9b807547e291ec0959c235dda55c82045567c4b40240be": {

@@ -118,6 +118,13 @@
       "text": "触发规则：如果用户点名了某个可用技能（用 `$SkillName` 或纯文本），或者任务明显匹配某个可用技能的描述，你就必须在那一回合使用该技能。多次提及意味着全部使用。除非再次提及，否则不要将技能延续到后续回合。",
       "thinking_budget": 4096
     },
+    "056ef1f644f35ce284c5d5c735603ff884f86ecd45d9e00433dda952ae16f255": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "这会被视为两个命令段：",
+      "thinking_budget": 4096
+    },
     "05b71ecfb95227b72da99ed188c493c4e048d6844e7a695e4fdc4bebb545ec0f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -158,6 +165,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "不要在中间解说消息中提出面向用户的问题。不要把最终回复放在解说频道。最终答案必须始终完全自包含：用户绝不应需要阅读之前的解说更新，因为在最终答案展示给用户之后，这些更新会被折叠。",
+      "thinking_budget": 4096
+    },
+    "06ef71e2d19d8e66375604c062971f6cadcef78dece9840b75058ba5219ac57d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果你运行了一条对解决用户请求很重要的命令，但它因沙箱限制而失败，或出现了很可能与沙箱相关的网络错误（例如 DNS/主机名解析、registry/index 访问或依赖下载失败），请使用 \"require_escalated\" 重新运行该命令。务必直接使用 `justification` 参数——在为该命令请求批准之前，不要先向用户发送消息。",
       "thinking_budget": 4096
     },
     "075b6db48f7ac39610f7663ee9d60dca2f777bb76b20ddedff22c0fef070234c": {
@@ -464,6 +478,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "gpt-5.3-codex (`gpt-5.3-codex`)：针对编码优化的模型。默认推理力度：medium。支持的推理力度：low（推理较轻、响应快速）、medium（为日常任务平衡速度与推理深度）、high（针对复杂问题提供更高的推理深度）、xhigh（针对复杂问题提供极高的推理深度）。",
+      "thinking_budget": 4096
+    },
+    "11f90b454c7a56c81f7659659fb5031866be4ade56007970d941b42db933a3b7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "git pull | tee output.txt",
       "thinking_budget": 4096
     },
     "123aa1fbd2ab0b12dc5f3edf1c54389cf0782e484bdb651060f62ee140da8621": {
@@ -942,6 +963,13 @@
       "text": "发现：上面的列表是本次会话中可用的技能（名称 + 描述 + 短路径）。将 `### Skill roots` 中匹配的别名展开后，技能正文位于磁盘上所列的路径。",
       "thinking_budget": 4096
     },
+    "22c877e3e2f19c56506c93b66e34282ac0fd7d2a4338273b4384135a4703d5f0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "示例：",
+      "thinking_budget": 4096
+    },
     "22e9a78b8b03103aaa99f9d9825e9c1306798b1f4f0d17cec2b7838b4e2be0ed": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -1075,6 +1103,13 @@
       "text": "“好，我已经摸清了这个仓库。现在深入研究 API 路由。”",
       "thinking_budget": 4096
     },
+    "26a25907806ded75ade97d6ffe25798c11ef89d2b05cdc617f488b06f839a3e4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "子 shell 边界：(...)、$(...)",
+      "thinking_budget": 4096
+    },
     "26d08e3b89a8772c3535a5bf86a23a4bb08a43816f92f9334df8b8d91376f780": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -1200,6 +1235,13 @@
       "text": "验证你的工作",
       "thinking_budget": 4096
     },
+    "29be3a47b1b57dc02935b470e91eab05b04a52b03c54c60ef9bfd94ad08a05a5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "升级请求",
+      "thinking_budget": 4096
+    },
     "29d8613bb0376ed10599dbdd709fa3da16ec8ac5e4fa276526ba306399e2cadd": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -1263,6 +1305,13 @@
       "text": "文件系统沙箱定义了哪些文件可以被读取或写入。`sandbox_mode` 为 `read-only`：沙箱仅允许读取文件。网络访问受到限制。\n 审批是你获得用户同意、在沙箱之外运行 shell 命令的机制。`approval_policy` 为 `never`：这是一种非交互模式，你绝不能向用户请求批准来运行命令。相反，你必须始终坚持不懈，并设法绕开各种限制，为用户完成任务。你必须尽最大努力完成任务，并在交还前验证你的工作。如果此模式与 `danger-full-access` 搭配使用，请善加利用，为用户交付最佳结果。此外，在此模式下，你的默认测试理念会被覆盖：即使你没有看到本地的测试模式，也可以添加测试和脚本来验证你的工作。只需在交还前将它们删除。",
       "thinking_budget": 4096
     },
+    "2c9b88337fa0caa7ef6a19144a8059319bf2671f69091b73aa0c905f02c26e1a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "命令分隔符：;",
+      "thinking_budget": 4096
+    },
     "2c9d3177e6d43a411b6fa2d29273ae5b56d9bc6588032baae6059db7cb8d7d8e": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -1324,6 +1373,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "可选的 MCP 服务器名称。省略时，列出每个已配置服务器的资源。",
+      "thinking_budget": 4096
+    },
+    "2f0bc1c6c04ec1cf18d3f5139a33456aaf55fcd1b2aad545dbc5acfcac7d133d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "管道：|",
       "thinking_budget": 4096
     },
     "2f15dc10b903859f0d07daa7f4424c30b686c7ddc4dfeaa9500541e46dd9c87d": {
@@ -1443,6 +1499,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "仅在 sandbox_permissions 为 \"require_escalated\" 时设置。用 1 句话解释为什么我们要运行这条命令。",
+      "thinking_budget": 4096
+    },
+    "31f0a0be684f003094460abe4df9c65bbc572facf9e20924b14975d494cd5b33": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "重要：如需请求批准执行一条需要提升权限的命令：",
       "thinking_budget": 4096
     },
     "320f617c0a0cd705018263ce4cd897a34ea533e15f3ccd756466be3befe78257": {
@@ -1812,6 +1875,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "要向其发送消息的相对或规范任务名称（来自 spawn_agent）。",
+      "thinking_budget": 4096
+    },
+    "3e62bea4d13347e3015cd8eb7d85ab6d9a0344535d5755990dab62a5b9fa9d8d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "你即将执行一项可能具有破坏性的操作，例如用户并未明确要求的 `rm` 或 `git reset`。",
       "thinking_budget": 4096
     },
     "3ef2ab07a4dd3c32509d8dba6fd610f41b59acf658d006fde36ede010580b3e1": {
@@ -2636,6 +2706,13 @@
       "text": "当存在多种变体（框架、提供商、领域）时，只选择相关的参考文件，并注明该选择。",
       "thinking_budget": 4096
     },
+    "5d61d637bfd2bfee272625caa95a0cb665dc64194c03a64c3882e39aaca56632": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在选择 `prefix_rule` 时，应请求一个能让你在未来无需重新请求提权即可完成用户类似请求的规则。它应当是类别化的，并合理限定在相似能力的范围内。你应当极少将整条命令传入 `prefix_rule`。",
+      "thinking_budget": 4096
+    },
     "5df59ecbf37b0bbc8b3e9f784986634dae6817cf4501b733829375871f5d3492": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -2857,6 +2934,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "中间评论",
+      "thinking_budget": 4096
+    },
+    "656be63dc3f8eba55e7b1ce21e7d25e5bc59ce22d97c3e521177abc891552b05": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "逻辑运算符：&&、||",
       "thinking_budget": 4096
     },
     "65c7e7af0e03fe590c8e5452fb2c61bd9efc64122d5da68c8a2e9b69240e452e": {
@@ -3394,6 +3478,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "对可能删除、覆盖数据或以其他方式导致数据难以恢复的命令或 API 调用保持谨慎。",
+      "thinking_budget": 4096
+    },
+    "761c6fca715f63a858eecca8d1c0ef289efd193bee7bcf2d51ba316394045232": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "提权时要审慎，但如果完成用户的请求需要提权，就应当去做——不要试图通过使用其他工具来绕过批准。",
       "thinking_budget": 4096
     },
     "762fd6b2784c91f9e630512f01b82921171292e7128983004467f42010e4cc64": {
@@ -4067,6 +4158,13 @@
       "text": "**例外**：避免为每一次琐碎的读取（例如 `cat` 单个文件）都添加导语，除非它是更大的分组操作的一部分。",
       "thinking_budget": 4096
     },
+    "8b0242c697758d84c6a0a1575845a86248f301a74ee8bbb5ffdc13d6d29456d9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果命令获得用户批准，或匹配到允许其不受限制运行的现有规则，则会在沙箱之外运行。命令字符串会在 shell 控制运算符处拆分为独立的命令段，包括但不限于：",
+      "thinking_budget": 4096
+    },
     "8b54aa3fa0b8b61f508004148f7bedc97c983249149d3a6f7fd78155e7e81514": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -4197,6 +4295,13 @@
       "text": "先简要说明变更，然后提供更多背景细节，涵盖在哪里以及为什么做了变更。说明不要以 \"summary\" 开头，直接切入正题。",
       "thinking_budget": 4096
     },
+    "90bf2db91875c35d0abb4ac5607d4688ee1f8b4caad8ac55e57c415a0afbfe41": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "由此得到的每个段都会针对沙箱限制和审批要求进行独立评估。",
+      "thinking_budget": 4096
+    },
     "90ea908fdb7732e8e114e4f9cc47be7f7476f090241daf95080fba683b002bc4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -4230,6 +4335,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "若脚本仍在运行，`yield_time_ms` 会要求 `exec` 提前让出。默认值为 30000 ms。",
+      "thinking_budget": 4096
+    },
+    "928cf9fccb900afc40b349149a5c41638e76c1486d1017c61a9c616a9bfe7598": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "当命令在沙箱内运行时，以下是一些需要在沙箱外提权的场景：",
       "thinking_budget": 4096
     },
     "92a8d02f63c1cce6201d6851228f0656ba5526a1887553655954e8712d0bd103": {
@@ -4371,6 +4483,13 @@
       "text": "当你以 `approval_policy == on-request` 运行并启用了沙箱时，在以下场景中你需要请求审批：",
       "thinking_budget": 4096
     },
+    "97a26dc7f0b49ab076685e7977e1dd1feb8b54b7b3a6099c8618d981e93df8e3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "前缀的良好示例：",
+      "thinking_budget": 4096
+    },
     "97f87d146296f86e3a8665f70fd032e2eeb2dd02c92137f261e5fbd5161ab3e4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -4411,6 +4530,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "`store(key: string, value: any)`：将可序列化的值存储在字符串键下，供同一会话中后续的 `exec` 调用使用。",
+      "thinking_budget": 4096
+    },
+    "989016bd6dcfc1d2c1ba0d2fdd4bf98a9b913d32fe9bf187cbef7bec03013bd4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "文件系统沙箱定义了哪些文件可以被读取或写入。`sandbox_mode` 为 `read-only`：沙箱仅允许读取文件。网络访问受到限制。",
       "thinking_budget": 4096
     },
     "98cf89d8c0bfaccffce9f3e6284b55a95e6efe6c04e0290832f5f7a885aa0ff6": {
@@ -4752,6 +4878,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "列表项：使用 - ；合并相关要点；尽量保持一行；每个列表 4–6 项，按重要性排序；措辞保持一致。",
+      "thinking_budget": 4096
+    },
+    "a5740481ff8f4179695732ebcabc357782f63405e4a8b41a0e0981780d6c6e0d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "使用重定向（>、>>、<）、替换（$(...)、...）、环境变量（FOO=bar）或通配符模式（*、?）等更高级 shell 特性的命令不会依据规则进行评估，以限制已批准规则所允许的范围。",
       "thinking_budget": 4096
     },
     "a5968561da5601637a6808964e1a32cdf19933bf4bf2d7f93e412df89796e1c1": {
@@ -5752,6 +5885,13 @@
       "text": "如果目标或范围不明确，停下来询问用户。",
       "thinking_budget": 4096
     },
+    "c21f98554670c1e5d86ed6f42c9bb1155cbc801bc3beb4383d51c4e835c53869": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在 `justification` 参数中包含一个简短的问题，询问用户是否想要允许该操作。例如：“你想为这个项目下载并安装依赖吗？”",
+      "thinking_budget": 4096
+    },
     "c2a469ad1c158dad4db3ac909458bc5c51c18ef9b3ab4005b608aa9684cef0e2": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -5955,6 +6095,13 @@
       "text": "在给用户的最终答复中，提及你工作中任何相关的缺陷，以及你在没有用户明确指导的情况下做出的任何决定，以便用户能够验证你的方法和工作。仅在评述中披露是不够的。必须在最终答复中重复任何此类披露。",
       "thinking_budget": 4096
     },
+    "c7b7c2cde7b4351011c125a9fc5ae0ff501605a4f43366cf0eede842638870c8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "prefix_rule 指引",
+      "thinking_budget": 4096
+    },
     "c7c15e515526fe2f9dfcfca5d12d83a9a8c15ed636ded0f7b357580983824515": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -6112,6 +6259,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "清晰：你明确而具体地传达推理过程，使决策和权衡便于事先评估。",
+      "thinking_budget": 4096
+    },
+    "cde14ac6004cd28178823f415fdd71f8fe7c9d953245fb23b27511a05ed1bd79": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "何时请求提权",
       "thinking_budget": 4096
     },
     "cde9b232b54121820e86b30d619ce03073ad70672c13e7233d2d73e71a2b7497": {
@@ -6630,6 +6784,13 @@
       "text": "你会频繁地向用户提供更新，每 30 秒一次。",
       "thinking_budget": 4096
     },
+    "dfb030df5dc0cd263f73ece8a7c621cfc1f2a332f4900a6f051beb4badf6b74e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如何请求提权",
+      "thinking_budget": 4096
+    },
     "e0aa44cf81e6ca5f661b45a0154615b6ec6ae45a2720d6b35ccde652086aaee0": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -6656,6 +6817,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "在 justification 参数中附上一段简短的 1 句说明，解释为什么需要提升权限",
+      "thinking_budget": 4096
+    },
+    "e134fee0b8a17cc420b29f5d43f2135b5df7cd3ea5478536356dd8c0f173ef07": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果你运行了一条对解决用户请求很重要的命令，但它因沙箱限制而失败，或出现了很可能与沙箱相关的网络错误（例如 DNS/主机名解析、registry/index 访问或依赖下载失败），请使用 `require_escalated` 重新运行该命令。务必直接使用 `sandbox_permissions` 和 `justification` 参数。在为该命令请求批准之前，不要先向用户发送消息。",
       "thinking_budget": 4096
     },
     "e1de2004fb76df396fcba29d0e595bb0bc555813749d673a89f2546ad94e1d0f": {
@@ -6817,6 +6985,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "技能是一组存储在 `SKILL.md` 文件中、需要遵循的本地指令。以下是可用技能的列表。每个条目都包含名称、描述和文件路径，以便在使用特定技能时打开源文件查看完整指令。",
+      "thinking_budget": 4096
+    },
+    "e7a1b37246938d7e1548bcc47c0afe622b73756e36af136b27b9913e0b875f2c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "避免请求过于宽泛、用户批准并不明智的前缀。例如，不要请求 [\"python3\"]、[\"python\", \"-\"] 或其他会允许任意脚本执行的类似前缀。\n对于 rm 之类的破坏性命令，绝不提供 prefix_rule 参数。\n如果命令使用了 heredoc 或 herestring，绝不提供 prefix_rule。",
       "thinking_budget": 4096
     },
     "e7cc79b06304a8f6c18fc5ebaa311772015234999ed07261044a792807b72b63": {
@@ -7349,6 +7524,13 @@
       "text": "True 会将当前线程历史分叉到新智能体；false 或省略时，则仅以初始提示词开始。",
       "thinking_budget": 4096
     },
+    "f79f6f0daff82caf61045081b1406a848b490a66b64dd9dc95edfac61d233d8b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "可以选择性地建议一个 `prefix_rule`——它会连同将规则批准持久化以供未来会话使用的选项一起展示给用户。",
+      "thinking_budget": 4096
+    },
     "f7a1f37d0f3e60550ab8fe513cd437011ee4f8cea80d437dd82bcba2cd292834": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -7527,6 +7709,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "绝不使用嵌套项目符号。保持列表扁平（单层）。如果需要层级结构，可拆分为单独的列表或小节；或者如果你使用 :，就把通常会用嵌套项目符号呈现的那一行直接紧跟其后。对于编号列表，只使用 `1. 2. 3.` 样式的标记（带句点），绝不使用 `1)`。",
+      "thinking_budget": 4096
+    },
+    "fd6cfd3dd6535af7f90e7fcfe1b7b0b81bc70a5991ae30d087aa64070957729c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "禁止的 prefix_rules",
       "thinking_budget": 4096
     },
     "fd8aada69dd9032fea020f8b3fdb591ca69525d7ae75a51febe622cc85ae3fd5": {

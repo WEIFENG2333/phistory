@@ -14,9 +14,9 @@ Paths in `captures/index.json` are relative to the site root. Archived prompts a
 ## Latest prompts
 
 - [Claude Code 2.1.336 — Terminal](https://phistory.cc/captures/claude-code/2.1.336/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
-- [Codex CLI 0.173.0 — Default](https://phistory.cc/captures/codex/0.173.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Codex CLI 0.174.0 — Default](https://phistory.cc/captures/codex/0.174.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [DeepSeek Harness 0.2.2-rc.5 — Default](https://phistory.cc/captures/dsh/0.2.2-rc.5/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
-- [Antigravity CLI 1.5.23 — Default](https://phistory.cc/captures/antigravity/1.5.23/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Antigravity CLI 1.5.24 — Default](https://phistory.cc/captures/antigravity/1.5.24/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Claude Tag 2026-10-18 — Default](https://phistory.cc/captures/claude-tag/2026-10-18/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Grokbot 2026-12-04 — Default](https://phistory.cc/captures/grokbot/2026-12-04/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Grok Build 2.0.9 — Default](https://phistory.cc/captures/grok/2.0.9/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
@@ -27,7 +27,7 @@ Paths in `captures/index.json` are relative to the site root. Archived prompts a
 - [Kimi CLI 1.51.0 — Default](https://phistory.cc/captures/kimi/1.51.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [opencode 1.19.6 — Default](https://phistory.cc/captures/opencode/1.19.6/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Pi 1.8.0 — Default](https://phistory.cc/captures/pi/1.8.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
-- [Oh My Pi 19.4.2 — Default](https://phistory.cc/captures/omp/19.4.2/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Oh My Pi 19.4.3 — Default](https://phistory.cc/captures/omp/19.4.3/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 
 ## Optional
 
