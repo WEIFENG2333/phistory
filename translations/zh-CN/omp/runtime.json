@@ -3103,6 +3103,13 @@
       "text": "`tab.id(n)` / `tab.ref(\"e5\")` 返回 `BrowserElement` 句柄，支持 `click`、`type`、`fill`、`press`、`hover`、`focus`、`select`、`uploadFile`、`scrollIntoView`、`boundingBox`、`isVisible`、`isHidden` 和 `evaluate`。传递给 `BrowserElement.evaluate` 的字符串是一个函数表达式，会以该元素作为第一个参数被调用。",
       "thinking_budget": 4096
     },
+    "3716af8915789cdd56638be66a5f1366b9022481832dae3506743fbe05b66592": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Hashline 修补现有文件；新文件：`write`。每个文件：`[PATH#TAG]`、`TAG`，需要取自最新 `read`/`grep` 的 4 位十六进制快照。编号：使用原始 `LINE:TEXT`，绝不进行 hunk 偏移。",
+      "thinking_budget": 4096
+    },
     "371c00b207cdf5c45febc16b108b61fe00c0672bea13cce03facca1afe832a9a": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
