@@ -1,0 +1,37 @@
+{
+  "agent_id": "grokbot",
+  "agent": "Grokbot",
+  "version": "2026-12-04",
+  "variant": {
+    "id": "default",
+    "label": "Default",
+    "dimensions": {
+      "surface": "model-self-report"
+    }
+  },
+  "requested": {
+    "surface": "model-self-report"
+  },
+  "observed": {
+    "provider": "anthropic",
+    "model": "Grok Bot",
+    "tool_count": 13
+  },
+  "published_at": "2026-12-04T03:03:23Z",
+  "captured_at": "2026-12-04T03:03:23Z",
+  "target": "model self-report",
+  "trace_redacted": true,
+  "redactions": [
+    "authorization and transport identifiers",
+    "organization, workspace, Slack, and user metadata",
+    "private memory content, session links, and email addresses",
+    "local home, memory, and scratchpad paths",
+    "captured user, assistant, tool-result, and response content",
+    "private agent profiles, teammate rosters, runtime context, and UUIDs"
+  ],
+  "redacted_history_message_count": 0,
+  "source": {
+    "kind": "model-self-report",
+    "sha256": "2055137ddaa8dc51ca8d91e478ae6b1f8b1d9cd367697b81cd1e8bfbba198541"
+  }
+}

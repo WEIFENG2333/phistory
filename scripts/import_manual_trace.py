@@ -153,6 +153,29 @@ def sanitize_record(record: dict) -> tuple[dict, int]:
     return result, history_count
 
 
+def redact_self_report_context(text: str) -> str:
+    """Remove prose-form session data as well as tagged runtime context."""
+    for start, end in (
+        ("Agent profile:", "Your profile is a JSON config file"),
+        ("Currently connected —", "## Teammates"),
+        ("The live directory,", "## Shared user memory"),
+        ("The memory_context visible", "## Your setup"),
+        ("## user_info (session snapshot", "## Dynamic / progressive tool catalog"),
+        ("Namespaces and tool counts last fully listed", "A later system reminder"),
+        ("## Skills catalog (names as listed", "End of captured live system prompt"),
+    ):
+        text = re.sub(
+            rf"(?ms)^{re.escape(start)}.*?(?=^{re.escape(end)}|\Z)",
+            "[PRIVATE CONTEXT REDACTED BEFORE PUBLICATION]\n\n",
+            text,
+        )
+    return re.sub(
+        r"(?m)^(?:Your owner is |The user lives in |\[Capture note[,:]|End of captured live system prompt,).*",
+        "[PRIVATE CONTEXT REDACTED BEFORE PUBLICATION]",
+        text,
+    )
+
+
 def import_trace(
     source: Path,
     target: Path,
@@ -168,6 +191,9 @@ def import_trace(
         raise ValueError("manual source must contain a JSON object")
     sanitized, history_count = sanitize_record(record)
     if self_report:
+        for block in sanitized["request"]["body"]["system"]:
+            if isinstance(block.get("text"), str):
+                block["text"] = redact_self_report_context(block["text"])
         sanitized["provenance"] = {"kind": "model-self-report", "captured_from_network": False}
         sanitized.pop("response", None)
         sanitized.pop("request_id", None)

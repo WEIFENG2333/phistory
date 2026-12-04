@@ -1,7 +1,7 @@
 {
   "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi.",
   "site": "https://phistory.cc/",
-  "updated_at": "2026-12-03T21:47:12.688106Z",
+  "updated_at": "2026-12-04T03:03:23Z",
   "agents": [
     {
       "agent_id": "claude-code",
@@ -51,11 +51,11 @@
     {
       "agent_id": "grokbot",
       "agent": "Grokbot",
-      "latest_version": "2026-10-20",
-      "latest_published_at": "2026-10-20T18:10:56Z",
-      "latest_captured_at": "2026-10-20T18:10:56Z",
-      "versions": 1,
-      "snapshots": 1
+      "latest_version": "2026-12-04",
+      "latest_published_at": "2026-12-04T03:03:23Z",
+      "latest_captured_at": "2026-12-04T03:03:23Z",
+      "versions": 2,
+      "snapshots": 2
     },
     {
       "agent_id": "grok",
@@ -24515,6 +24515,28 @@
       "trace": "captures/claude-tag/2026-09-22/variants/default/trace.jsonl",
       "meta": "captures/claude-tag/2026-09-22/variants/default/meta.json",
       "trace_redacted": true
+    },
+    {
+      "agent_id": "grokbot",
+      "agent": "Grokbot",
+      "version": "2026-12-04",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {
+        "surface": "model-self-report"
+      },
+      "observed": {
+        "provider": "anthropic",
+        "model": "Grok Bot",
+        "tool_count": 13
+      },
+      "published_at": "2026-12-04T03:03:23Z",
+      "captured_at": "2026-12-04T03:03:23Z",
+      "prompt": "captures/grokbot/2026-12-04/variants/default/prompt.md",
+      "trace": "captures/grokbot/2026-12-04/variants/default/trace.jsonl",
+      "meta": "captures/grokbot/2026-12-04/variants/default/meta.json",
+      "trace_redacted": true,
+      "self_report": true
     },
     {
       "agent_id": "grokbot",

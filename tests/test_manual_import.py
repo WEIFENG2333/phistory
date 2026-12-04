@@ -120,6 +120,8 @@ def test_self_report_redacts_private_context_and_preserves_instructions(tmp_path
         "Teammates you can message right now:\n- Secret Teammate\n</teammates>\n"
         "<agent_profile_update>\nPrivate custom instructions\n</agent_profile_update>\n"
         "Read /home/box/agents/12345678-1234-1234-1234-123456789abc/profile.json.\n"
+        "The memory_context visible in this session included:\n- Private prose fact\n"
+        "## Your setup\n"
         "Keep tool selection rules."
     )
     source = tmp_path / "source.json"
@@ -141,6 +143,7 @@ def test_self_report_redacts_private_context_and_preserves_instructions(tmp_path
         "Private Owner",
         "Private memory",
         "Secret Teammate",
+        "Private prose fact",
         "Private custom",
         "12345678-1234",
         "/home/box",

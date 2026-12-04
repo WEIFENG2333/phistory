@@ -13,9 +13,13 @@ capture or independently verified official system prompt. Its supplied timestamp
 is `2026-10-20T18:10:56Z`. The request envelope is a display format; it does not
 establish the actual provider protocol or model identity.
 
-The source contains two system text blocks and twelve structured tool definitions.
+The October source contains two system text blocks and twelve structured tool definitions.
 Tool definitions also appear inside the supplied system text; both representations
 are retained rather than silently rewriting the reported prompt.
+
+The `2026-12-04` self-report contains two system text blocks and thirteen direct
+tool schemas. Private memory, channel connections, the teammate directory and
+account-specific catalog details were also supplied as prose and are redacted.
 
 Private profiles, teammate rosters, user context, identifiers and local paths are
 redacted with the shared importer. The original file stays outside Git, and
