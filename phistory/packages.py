@@ -13,6 +13,7 @@ from http.client import IncompleteRead, RemoteDisconnected
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 
+from phistory import grok_unified
 from phistory.models import AgentSpec, VersionInfo
 from phistory.subprocesses import run
 
@@ -22,6 +23,8 @@ INSTALL_TIMEOUT_SECONDS = 1800
 
 
 def latest_version(agent: AgentSpec) -> VersionInfo:
+    if agent.source == "grok-unified":
+        return grok_unified.latest()
     if agent.last_supported_version is not None:
         for version in all_versions(agent):
             if version.version == agent.last_supported_version:
@@ -39,6 +42,9 @@ def latest_version(agent: AgentSpec) -> VersionInfo:
 
 
 def all_versions(agent: AgentSpec, *, include_prerelease: bool = False) -> list[VersionInfo]:
+    if agent.source == "grok-unified":
+        legacy = _npm_versions(agent, include_prerelease=include_prerelease)
+        return [item for item in legacy if grok_unified.is_legacy(item.version)] + [grok_unified.latest()]
     if agent.source == "npm":
         return _npm_versions(agent, include_prerelease=include_prerelease)
     if agent.source == "pypi":
@@ -51,7 +57,14 @@ def all_versions(agent: AgentSpec, *, include_prerelease: bool = False) -> list[
 
 
 def versions_between(agent: AgentSpec, start: str, end: str, *, include_prerelease: bool = False) -> list[VersionInfo]:
-    versions = all_versions(agent, include_prerelease=include_prerelease)
+    if agent.source == "grok-unified":
+        if start == end and not grok_unified.is_legacy(start):
+            return [grok_unified.release(start)]
+        if not all(grok_unified.is_legacy(bound) for bound in (start, end)):
+            raise ValueError("Grok unified has no historical version index; backfill one exact 2.x version at a time")
+        versions = _npm_versions(agent, include_prerelease=include_prerelease)
+    else:
+        versions = all_versions(agent, include_prerelease=include_prerelease)
     if end == "latest":
         end = agent.last_supported_version or versions[-1].version
     start_idx = _index_of(versions, start)
@@ -68,7 +81,13 @@ def version_info(agent: AgentSpec, version: str) -> VersionInfo:
     return VersionInfo(version=version)
 
 
-def install_agent(agent: AgentSpec, version: str, install_dir: Path) -> Path:
+def install_agent(agent: AgentSpec, version: str | VersionInfo, install_dir: Path) -> Path:
+    info = version if isinstance(version, VersionInfo) else VersionInfo(version)
+    version = info.version
+    if agent.source == "grok-unified":
+        if grok_unified.is_legacy(version):
+            return _install_npm(agent, version, install_dir)
+        return grok_unified.install(info if info.sha256 else grok_unified.release(version), install_dir)
     if agent.binary_release_repo:
         return _install_binary_release(agent, version, install_dir)
     if agent.source == "npm":

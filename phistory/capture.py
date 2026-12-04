@@ -53,8 +53,10 @@ def capture_target(
     tap_output_dir = (variant_dir / ".tap").resolve()
 
     try:
-        bin_dir = packages.install_agent(target.agent, target.version.version, install_dir)
+        bin_dir = packages.install_agent(target.agent, target.version, install_dir)
         binary_version = _binary_version(target, bin_dir)
+        if target.version.sha256 and (binary_version or "").split()[:2] != [target.agent.id, target.version.version]:
+            raise ValueError(f"downloaded binary reports {binary_version!r}, expected {target.version.version}")
         with (
             TemporaryDirectory(prefix="phistory-home-", ignore_cleanup_errors=True) as home_dir,
             TemporaryDirectory(prefix="phistory-work-", ignore_cleanup_errors=True) as work_dir,
@@ -94,7 +96,8 @@ def capture_target(
             {
                 "agent_id": target.agent.id,
                 "agent": target.agent.display_name,
-                "package": target.agent.package,
+                "package": target.agent.source if target.version.sha256 else target.agent.package,
+                **({"sha256": target.version.sha256} if target.version.sha256 else {}),
                 "version": target.version.version,
                 "variant": {
                     "id": target.variant.id,

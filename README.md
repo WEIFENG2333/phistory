@@ -8,7 +8,7 @@ Open the web viewer to compare prompt snapshots across versions and see how agen
 
 **Start here:** [phistory.cc](https://phistory.cc/)
 
-> Checks for new releases hourly. Archive last updated: **2026-12-04 03:03 UTC**.
+> Checks for new releases hourly. Archive last updated: **2026-12-04 09:25 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -61,7 +61,7 @@ python -m http.server --directory .phistory-cache/site
 - Codex CLI (`@openai/codex`)
 - DeepSeek Harness (`@deepseek-ai/dsh`)
 - Antigravity CLI (`google-antigravity/antigravity-cli`)
-- Grok Build (`@xai-official/grok`)
+- Grok Build ([unified stable](https://x.ai/cli/unified/latest), 0.x/1.x: `@xai-official/grok`)
 - Kimi Code (`@moonshot-ai/kimi-code`)
 - MiMo Code (`@mimo-ai/cli`)
 - OpenClaw (`openclaw`)
@@ -73,7 +73,7 @@ python -m http.server --directory .phistory-cache/site
 
 ## Capture Status
 
-Last capture update: 2026-12-04 03:03 UTC
+Last capture update: 2026-12-04 09:25 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
@@ -83,7 +83,7 @@ Last capture update: 2026-12-04 03:03 UTC
 | Antigravity CLI | [1.5.23 - 2026-12-03](captures/antigravity/1.5.23/variants/default/prompt.md) | 95 | 95 | 2026-12-03 21:45 UTC |
 | Claude Tag | [2026-10-18 - 2026-10-18](captures/claude-tag/2026-10-18/variants/default/prompt.md) | 4 | 4 | 2026-10-18 08:57 UTC |
 | Grokbot | [2026-12-04 - 2026-12-04](captures/grokbot/2026-12-04/variants/default/prompt.md) | 2 | 2 | 2026-12-04 03:03 UTC |
-| Grok Build | [1.0.100 - 2026-12-02](captures/grok/1.0.100/variants/default/prompt.md) | 152 | 152 | 2026-12-03 21:45 UTC |
+| Grok Build | [2.0.9 - 2026-12-03](captures/grok/2.0.9/variants/default/prompt.md) | 153 | 153 | 2026-12-04 09:25 UTC |
 | Kimi Code | [2.9.0 - 2026-12-03](captures/kimi-code/2.9.0/variants/default/prompt.md) | 95 | 95 | 2026-12-03 21:45 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 08:42 UTC |
 | OpenClaw | [2026.12.2 - 2026-12-03](captures/openclaw/2026.12.2/variants/default/prompt.md) | 101 | 101 | 2026-12-03 21:46 UTC |

@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Literal
 
-PackageSource = Literal["npm", "pypi", "github-release", "github-release-asset"]
+PackageSource = Literal["npm", "pypi", "github-release", "github-release-asset", "grok-unified"]
 GitHubReleaseInstall = Literal["wheel", "editable"]
 CaptureDriver = Literal["oneshot", "dsh-web", "pty"]
 HomeProfile = Literal[
@@ -97,6 +97,7 @@ class VersionInfo:
     version: str
     published_at: str | None = None
     tarball_url: str | None = None
+    sha256: str | None = None
 
 
 @dataclass(frozen=True)

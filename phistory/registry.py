@@ -233,6 +233,7 @@ GROK = AgentSpec(
     id="grok",
     display_name="Grok Build",
     package="@xai-official/grok",
+    source="grok-unified",
     tap_client="grok",
     fake_env={
         "XAI_API_KEY": "phistory-fake-api-key",
