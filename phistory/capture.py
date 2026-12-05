@@ -19,6 +19,8 @@ from phistory.sanitize import sanitize
 from phistory.storage import copy_trace, is_captured, latest_trace, prepare_version_dir, remove_if_exists, write_meta
 from phistory.subprocesses import run
 
+_CODEX_MEMORY_SUMMARY = "This is a synthetic memory summary for the Phistory capture."
+
 
 def capture_target(
     target: CaptureTarget,
@@ -81,6 +83,10 @@ def capture_target(
                 raise RuntimeError(f"capture produced no trace ({result.returncode}): {exc}\n{detail}") from exc
         try:
             snapshot = snapshot_from_trace(working_target.trace_path)
+            if target.variant.dimensions.get("memory") == "synthetic" and not any(
+                block.kind == "developer message" and _CODEX_MEMORY_SUMMARY in block.text for block in snapshot.system
+            ):
+                raise ValueError("Codex did not include the synthetic memory in its developer instructions")
             missing = set(target.variant.required_tools) - {tool.name for tool in snapshot.tools}
             if missing:
                 raise ValueError(
@@ -174,6 +180,12 @@ def _capture_env(
         path.mkdir(parents=True, exist_ok=True)
     if target.agent.fake_chatgpt_auth:
         _write_fake_chatgpt_auth(home)
+        if target.variant.dimensions.get("memory") == "synthetic":
+            codex_home = home / ".codex"
+            (codex_home / "config.toml").write_text("[features]\nmemories = true\n", encoding="utf-8")
+            memories = codex_home / "memories"
+            memories.mkdir(exist_ok=True)
+            (memories / "memory_summary.md").write_text(_CODEX_MEMORY_SUMMARY + "\n", encoding="utf-8")
     if target.agent.home_profile == "claude":
         _write_claude_config(home, work_dir, code_mode=target.variant.dimensions.get("mode") == "code")
     if target.agent.home_profile == "antigravity":

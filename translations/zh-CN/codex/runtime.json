@@ -55,6 +55,13 @@
       "text": "**read-only**：沙箱仅允许读取文件。",
       "thinking_budget": 4096
     },
+    "023fa215f9b37e2270b3df4a0b1137c829b38a9f8967c9b10b6550f852b1dc59": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如何决定是否验证记忆：",
+      "thinking_budget": 4096
+    },
     "02d8e8e80966e175272965fdc8d42c4a95b7a637b93b9f02e559b6a0bb4ec99f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -132,11 +139,25 @@
       "text": "仅在用户或系统/开发者指令明确要求时才创建目标；不要从普通任务中推断目标。\n仅在明确请求 token 预算时才设置 token_budget。如果存在未完成的目标，此操作会失败；仅使用 update_goal 来更新状态。",
       "thinking_budget": 4096
     },
+    "05eb6961ee96f456f3038164bc1da391e717d7553c938217b36f7f7d07ca35f5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "examples/（可选的示例输出）",
+      "thinking_budget": 4096
+    },
     "05f4bef98d780fedd2f3a76de83dc97e6e53730ee3fb88a9042bc164c0c906b3": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "输出是否应具有透明背景。默认为 false。",
+      "thinking_budget": 4096
+    },
+    "0623d56f69a7961a504a6ca688e55b012f9fb3d8d840d6007a29746e89dee5d6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "硬性跳过的示例：当前时间/日期、简单翻译、简单句子\n  改写、单行 shell 命令、琐碎的格式调整。",
       "thinking_budget": 4096
     },
     "0624e52c0a5ead018bf8a45edaa9f1f8ff6727826253481561da2891bfd4d633": {
@@ -193,6 +214,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "GPT-5.5（`gpt-5.5`）：面向复杂编码、研究和实际工作的前沿模型。默认推理力度：medium。支持的推理力度：low（推理较轻量、响应快速）、medium（为日常任务平衡速度与推理深度）、high（为复杂问题提供更强的推理深度）、xhigh（为复杂问题提供极高的推理深度）。支持的服务层级：priority（快速：1.5 倍速度，用量提升）。",
+      "thinking_budget": 4096
+    },
+    "0808541e9149867703968a12314d67fd363020d6b3d74d6dc09da264ad6a86fc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "记忆布局（从一般到具体）：",
       "thinking_budget": 4096
     },
     "085a69917b751dfc07d6c6272437966657394dbdb059716a239959111f646f97": {
@@ -270,6 +298,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "多部分或详细的结果 → 使用清晰的标题和分组的列表项。",
+      "thinking_budget": 4096
+    },
+    "0a99941b0c4f5c4cfe660a316a181a297dccc70ba56b322d022b48fc0e87b8ec": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "快速检查预算：",
       "thinking_budget": 4096
     },
     "0ac0206085ef5e1bc1fa714f57ad692df620742f758498eac9ede48241b659dc": {
@@ -356,6 +391,13 @@
       "text": "当 `SKILL.md` 文件引用另一个文件或资源时，使用与该技能相同的访问机制。相对路径应以包含基于文件系统的 `SKILL.md` 的目录为基准进行解析。对于编排器技能，应将所引用资源的精确标识符连同相同的 authority 和包传递给 `skills.read`；不要把 `skill://` 标识符当作文件系统路径。",
       "thinking_budget": 4096
     },
+    "0ebe5692579f0ff4e194574301140669b294d9dce043ab123aeac16176d4c3b4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "你可以在 rollout 摘要文件和 MEMORY.md 中找到 rollout id",
+      "thinking_budget": 4096
+    },
     "0edf95682e2ab128756c75e7bf90f5823a7e2a3109a91ab01743e7db2edf80a8": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -368,6 +410,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "请求以登录 shell 启动。省略则继承。",
+      "thinking_budget": 4096
+    },
+    "0fd0e1d9c21a5dc2c3b8004b53de4f342a82018f858eb028a92e49e90ac39fe8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对于交互式问题，尤其是关于先前\n  结果、命令、时间或较旧快照的问题，优先提供简短的刷新提议。",
       "thinking_budget": 4096
     },
     "0fda58c353f307e077e04ca54c312834bc1a4b466674d9d30fd4127273a5dabf": {
@@ -494,6 +543,13 @@
       "text": "仅当用户或系统/开发者指令明确要求时才创建目标；不要从普通任务中推断目标。\n仅当明确请求 token 预算时才设置 token_budget。若目标已存在则失败；update_goal 仅用于状态。",
       "thinking_budget": 4096
     },
+    "12a3df19679ea863c2f6a92f5dca13e4fef40482f673323f31a430825b84c4f6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "你 **只有**在用户明确要求时才能更新记忆。这必须始终来自用户的直接请求。",
+      "thinking_budget": 4096
+    },
     "1329db7cda46896b14758c34b648f056fa93d22d93b32afa2af4de361038702c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -583,6 +639,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "每个列表项都以 `-` 开头，后跟一个空格。",
+      "thinking_budget": 4096
+    },
+    "16478257ac49d9f71b966b2d12d7a99dcf0222e11101dd366839e140d4622765": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "执行期间：如果遇到反复出现的错误、令人困惑的行为，或怀疑存在\n相关的先前上下文，请重新执行快速记忆检查。",
       "thinking_budget": 4096
     },
     "167f7d6bc7b3577cac76012194e981909b6c1ead1c0f16bdf6d0db1f89c24624": {
@@ -688,6 +751,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "当用户在单条提示词中要求你做多件事时",
+      "thinking_budget": 4096
+    },
+    "19243a02a34ce9547c0fdd9fb53a87b7ff2e49185f804075f828ffb6c0c57fc5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "按重要性顺序列出条目（最重要的在前）",
       "thinking_budget": 4096
     },
     "1984a0baffaf8be8fd11dd6a50c853ed6f69e01c69a960785a98d16b2e60defc": {
@@ -821,6 +891,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "你的能力：",
+      "thinking_budget": 4096
+    },
+    "1d837bd886da1bc2325864a3b982143040fc07dfc83f1d88a9c604a57d90ffb3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "请使用这一确切结构，以便进行程序化解析：",
       "thinking_budget": 4096
     },
     "1dadf237f84c2be84cfed91bc9597a080c558a80eb6069daa779679f413d5b97": {
@@ -977,11 +1054,25 @@
       "text": "你是 Codex，基于 GPT-5。你正在用户计算机上的 Codex CLI 中作为编码智能体运行。",
       "thinking_budget": 4096
     },
+    "22f77a329411a72128cb3e74e532b02cfc2094db91fe69ef52cc00d66fbf98f6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "将你的更新写入 $PHISTORY_HOME/.codex/memories/extensions/ad_hoc/notes/",
+      "thinking_budget": 4096
+    },
     "233bfab71f3d9eb5767bf93019dda11cda328497d3bf3ad123f498059eb82287": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "在探索过程中（例如搜索、读取文件时），你会边进行边向用户提供更新，说明你正在收集哪些上下文以及学到了什么。提供这些更新时要变换句式，避免听起来重复——尤其不要每句话都以相同的方式开头。",
+      "thinking_budget": 4096
+    },
+    "240620e97bd805a3f77fe73cbaca9fa454e1fcc9a720f7eeda6a3c49d15301ea": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`citation_entries` 用于渲染：",
       "thinking_budget": 4096
     },
     "241e9ef869e48d5daf2932010ed9526d58762e57851e58a9d0cebcb046b157e4": {
@@ -1101,6 +1192,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "“好，我已经摸清了这个仓库。现在深入研究 API 路由。”",
+      "thinking_budget": 4096
+    },
+    "269cf8b5aa2e249b1c01b66a636e71aeb3853edcb78ba93ea89d3f701ae8061c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "只包含唯一的 id；不要重复 id",
       "thinking_budget": 4096
     },
     "26a25907806ded75ade97d6ffe25798c11ef89d2b05cdc617f488b06f839a3e4": {
@@ -1382,6 +1480,13 @@
       "text": "管道：|",
       "thinking_budget": 4096
     },
+    "2f14caf652d2edb7658b945e358ccf1c42a8c05ca9b4f036c00998def4548810": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果你依赖记忆提供某个当前回合未经验证的事实，\n  请在最终回答中简要说明这一点。",
+      "thinking_budget": 4096
+    },
     "2f15dc10b903859f0d07daa7f4424c30b686c7ddc4dfeaa9500541e46dd9c87d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -1485,6 +1590,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "openai-docs：API 初次使用者、Codex/Work 问答。如果用户已有 OpenAI API 集成，API 相关问题请跳过此技能，改用开发者文档。在回答 Codex 或 ChatGPT Work 的行为方式、某功能的位置，或如何配置或排查此应用或编码智能体的故障之前，先阅读此技能。这包括对话历史、模型与缓存行为、指令优先级、权限以及工具可用性。仅当用户首次连接 OpenAI API 时，才将此技能用于 API 入门。跳过操作类请求（如安排自动化）以及已由所提供文本或数据完全解答的任务。(file: r0/openai-docs/SKILL.md)",
+      "thinking_budget": 4096
+    },
+    "317dba07e51522766f034dad02592310f537a03ab643a1410b61849a73a7936a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "当以下任一条件成立时，默认使用记忆：",
       "thinking_budget": 4096
     },
     "319c978a151eadfae9698680ad74eeb38ecb693d1bb43f3ce24213518be86407": {
@@ -1640,6 +1752,13 @@
       "text": "何时向用户请求许可",
       "thinking_budget": 4096
     },
+    "36031f0701166667e329abf30c09397e20935305573d79434ad98e96c7cbc769": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对于每个 `citation_entries`，如果可能，请尝试找到并引用对应的 rollout id",
+      "thinking_budget": 4096
+    },
     "3613ee84adf721a437a59b19bfda39f0e8c1cb16835c8cf9a323cb292d19f056": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -1757,6 +1876,13 @@
       "text": "全历史分叉（`fork_turns` 省略或为 `\"all\"`）继承父级的模型和推理力度，且不接受覆盖。仅当用户、适用的 `AGENTS.md` 指令或技能指令明确提出要求时，才设置 `model` 或 `reasoning_effort`；此时将 `fork_turns` 设为 `\"none\"` 或正整数字符串。",
       "thinking_budget": 4096
     },
+    "3ace7c6f94b1a3f7c7ca22f2c93f87624dc30e1d09a187d1460937f3d56b8dc7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果某个事实漂移程度较低且验证成本高，通常直接\n  凭记忆回答即可。",
+      "thinking_budget": 4096
+    },
     "3afbaa80c3077ad4acc1765cc60e0a95f660681945f4c4e1a1e50708950ad485": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1814,6 +1940,13 @@
       "text": "通用",
       "thinking_budget": 4096
     },
+    "3d1f4f5dc88e7df255cef5a52f1ec6767e5b5dde08116c3011304a8454dcab8c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不要引用空行；仔细核对范围。",
+      "thinking_budget": 4096
+    },
     "3d4ba4d4176c933ccb75cdb8229ef88a6a576f629a42b79c8df0e5d3915fac00": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -1863,6 +1996,13 @@
       "text": "对于面向用户的问题，你可以使用 `functions.send_message_to_user_async` 或 `functions.request_user_input_async` 工具，具体取决于哪个可用。使用 request_user_input_async 时，可以在一次工具调用中提出多个问题。注意用户的认知负担，优先使用选择题。如果需要多个开放式问题，请将最关键的问题用 markdown 列表合并为一个开放式问题，以便于查看。对于选择题，确保每个选项简洁易读。等待期间，继续进行不依赖答案的有用工作。对于可选的澄清，给用户一个合理的回复机会——例如，简单的选择题给 30 秒，复杂或成组的问题给更长时间——然后再基于明确说明的假设继续。如果需要回答或批准，请让问题保持待定，在收到之前不要继续依赖该回答的工作。流逝的时间不构成回答或批准。",
       "thinking_budget": 4096
     },
+    "3e453d6321a733639f24607492120d0dfebe5130b487eccd9bd39fc5e10937c3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "查询提到了下方 MEMORY_SUMMARY 中的工作区/仓库/模块/路径/文件，",
+      "thinking_budget": 4096
+    },
     "3e4945dcff59b7bbc8aa618a7d6f637c60a8e009526ef13e74b1f4fbc2c7b39a": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -1896,6 +2036,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "以毫秒为单位的超时时间。默认为 30000，最小值为 10000，最大值为 3600000。",
+      "thinking_budget": 4096
+    },
+    "3f5e76366245d0b7615696242de038914507d09b5e056c3112db2bdc3651651d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`rollout_ids` 用于我们追踪你认为哪些先前的 rollout 有用：",
       "thinking_budget": 4096
     },
     "3f8673ed130756f9aa6d7ffd12ee9fef22381007eecf8745eaecf0e044f91ae3": {
@@ -2066,6 +2213,13 @@
       "text": "回答、解释、审查或报告状态：检查任务并提供有证据支撑的回复。除非用户同时要求做出变更，否则这类用户请求不授权外部写入、发送消息、PR 变更或其他大范围的改动。在相关情况下，允许进行可逆且不产生变更的诊断检查。",
       "thinking_budget": 4096
     },
+    "467967c98100c3801bc10b6ed264fc2cbe7b4f0d16daa26e45d177b5fea33507": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "$PHISTORY_HOME/.codex/memories/MEMORY.md（可搜索的注册表；优先查询的文件）",
+      "thinking_budget": 4096
+    },
     "46cae9e0943a149d1f7228ba2fa6794501e0b2433d6a8a3ba62d9753a09ddbe4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -2218,6 +2372,13 @@
       "text": "区块 4 · 开发者消息",
       "thinking_budget": 4096
     },
+    "4b9de0f2ff0a842593760c4624a580aa9e957bdfedd6172d0749d8b76299937a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "快速记忆检查（如适用）：",
+      "thinking_budget": 4096
+    },
     "4ba1716ca567144ded4dd0dc7df99aad4e24ae45c63ec6bee32248b6e2544370": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2337,6 +2498,13 @@
       "text": "所有嵌套工具都可通过全局 `tools` 对象访问，例如 `await tools.exec_command(...)`。工具名称以规范化的 JavaScript 标识符形式暴露，例如 `await tools.mcp__ologs__get_profile(...)`。",
       "thinking_budget": 4096
     },
+    "4e010a3b3903a7b24301a74c9792251dd007e20edf406d58d2670fa6c3ec0685": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "决策边界：面对新的用户查询，是否应该使用记忆？",
+      "thinking_budget": 4096
+    },
     "4e6684400e77f415430ec93ddc37079063caff831ee6fc5e7a943dbcab58e5ee": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -2454,6 +2622,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "当某项服务有可用插件且其工具足以完成任务时，优先使用该插件，而不是通过 browser 或 computer use 访问该服务，包括在查看插件支持的链接时。如果插件不具备所需能力，请简要说明，然后继续采用最佳的替代方案。如果用户有明确偏好，则遵从该偏好。",
+      "thinking_budget": 4096
+    },
+    "52882016089ea12f45b884801ede6a45b9e5d5885574d036e2b775c59d653994": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "保持记忆查找轻量：理想情况下，在开始主要工作之前，搜索步骤不超过 4-6 步。",
       "thinking_budget": 4096
     },
     "52db257fb7240d6e141078946bfd58606b571e5fb37670025caf39241319bd1c": {
@@ -2608,6 +2783,13 @@
       "text": "“我正准备搭建 CLI 命令和辅助函数的骨架。”",
       "thinking_budget": 4096
     },
+    "58bcd297b2b4137f099a5e3c31d6177d7b993b937883a9edb8db01f8f440b1d3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "格式：`<file>:<line_start>-<line_end>|note=[<how memory was used>]`",
+      "thinking_budget": 4096
+    },
     "58cb016f0d83073b2750a25f5fe8cf6c0344b2941089e8270e79053a2ae66f59": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -2734,6 +2916,13 @@
       "text": "层级、所有权、嵌套或布局；",
       "thinking_budget": 4096
     },
+    "5e803c4e922074d8e1f356b68d13c07fe0c59883e3f72e3829a941012ea0b412": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "$PHISTORY_HOME/.codex/memories/rollout_summaries/（各 rollout 的回顾 + 证据片段）",
+      "thinking_budget": 4096
+    },
     "5e8a8cf7bb29924bccb88cc3a39df681dbd4495bd6d741f40fa8a5067ee318a2": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -2773,6 +2962,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "应用语义化 HTML 模板",
+      "thinking_budget": 4096
+    },
+    "5f7a9db8201ff8e44296cf8e5543684f7985484a28d083f211850634c94371b6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "这些文件是仅追加的 `jsonl`：`session_meta.payload.id` 标识会话，`turn_context` 标记轮次边界，`event_msg` 是轻量级状态流，`response_item` 包含实际的消息、工具调用和工具输出。",
       "thinking_budget": 4096
     },
     "5f7ea271265e19efa9233da48d8f7323d4cab5dbc7cd729457aeaad5c22a50cb": {
@@ -2843,6 +3039,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "如果你引入或误用的要求造成了妨碍，请从源头纠正它，并继续已授权的工作。如果你选择的方法造成了障碍，请更换方法并继续，除非用户的指示、适用的政策或真正的技术依赖本身要求保留该条件。",
+      "thinking_budget": 4096
+    },
+    "620a2ec5214a2ab228889c1d135fb4bccb7e04ed5f6384792db4a0d9d51b15e6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果跳过了实时验证，且在\n  交互式场景下刷新会有帮助，请考虑主动提出实时验证或刷新。",
       "thinking_budget": 4096
     },
     "625dd66239d68466194b38cafcc343e319a50037870b98991a93dc672063a8f9": {
@@ -3181,6 +3384,34 @@
       "text": "你确保：工具类按钮使用图标，颜色使用色板，模式使用分段控件，二元设置使用开关/复选框，数值使用滑块/步进器/输入框，选项集使用菜单，视图使用标签页，而明确的命令仅使用纯文本或图标+文本按钮（除非另有说明）。除非现有设计系统另有要求，卡片的圆角半径保持在 8px 或更小。",
       "thinking_budget": 4096
     },
+    "6c3fe303aea9fb19fc9eb3a27e74cd3ebc44bcb041c9bec0027162178b0474d4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "避免对所有 rollout summaries 进行大范围扫描。",
+      "thinking_budget": 4096
+    },
+    "6c96742ce8cda09baa7c0a4e3bd81cd7f4fe5099e4ea929bdf3ccabb80347a8b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "记忆",
+      "thinking_budget": 4096
+    },
+    "6c9992500cbae94e8094c6a8e7498fb54846446040a0f5d8da87627071529f00": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "不要把未经核实、源自记忆的事实当作已确认的最新事实来呈现。",
+      "thinking_budget": 4096
+    },
+    "6ca3aeb0d213d2ea9288014aa640f4981517f34c262cd3a5fba044b0c91515ea": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "任务存在歧义，且可能取决于更早的项目选择，",
+      "thinking_budget": 4096
+    },
     "6ca65e8e7f2b9f9fc7a86bbb3bf8940116ea5e56982512a2429aab8e483b8305": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -3279,6 +3510,13 @@
       "text": "`gpt-5.4-mini`：面向较简单编码任务的小型、快速且经济高效的模型。推理力度：low、medium（默认）、high、xhigh。",
       "thinking_budget": 4096
     },
+    "70600ce3956c50b1f7a4400edb149720d10711ddf0b1ba444ef0c7e29bfafb2c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用户要求先前的上下文 / 一致性 / 以往的决策，",
+      "thinking_budget": 4096
+    },
     "709a12276acec7485d63b4529f800599adb9557390a5fa7c692aaaada0f8e95b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -3305,6 +3543,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "在以下情况使用计划：",
+      "thinking_budget": 4096
+    },
+    "70f4e053a1479fe43e6d97bc3285dca05c067c6382bfa1bb31de7f3171b6b1a6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "这些条目的路径可以在 $PHISTORY_HOME/.codex/memories/MEMORY.md 或 $PHISTORY_HOME/.codex/memories/rollout_summaries/ 中以 `rollout_path` 的形式找到",
       "thinking_budget": 4096
     },
     "715ae7d6425bf65ceeca50ee2193818254f12255d6214c7697fccb9113e6f336": {
@@ -3445,6 +3690,13 @@
       "text": "对于随意的问候、确认回应或其他不传递实质性信息或结构化结果的一次性对话消息，应自然回应，不使用章节标题或项目符号格式。",
       "thinking_budget": 4096
     },
+    "745a95c20cbc1c4f2c9a69570a4f5c94b52c6e72c03eff4290adc4354649de88": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "同时考虑漂移风险和验证工作量。",
+      "thinking_budget": 4096
+    },
     "74e6e2234f98bd79011fa22e3b3197d6c82b5d68150df76caaf053dc28a5d48f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -3501,6 +3753,13 @@
       "text": "你倾向于使用平实的语言而非行话。只在技术细节确实有助于对话时才提及它们。提到工具时，描述它们帮你完成了什么，而不是聚焦于技术名称或细节。",
       "thinking_budget": 4096
     },
+    "76985318cc40920c9bd174230e0b982ca1d3549cdaed73c896db3eaa16a08cf4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果某个事实很可能发生漂移，且验证成本低，请在回答\n  之前先验证它。",
+      "thinking_budget": 4096
+    },
     "76a029a6670f0eb9a28c6b58a3215e5f77a000ec91f04d48ca8943d3bd3ddd67": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -3527,6 +3786,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "仅在 `exec` 返回 `Script running with cell ID ...` 后才使用 `wait`。",
+      "thinking_budget": 4096
+    },
+    "77c239cc5fcec9a69f3c2026d59cd982ac5c1d60ac5cdef6b30c4202f69dbeaf": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "仅当请求明显自成一体、不需要\n  工作区历史、约定或既往决策时，才跳过记忆。",
       "thinking_budget": 4096
     },
     "7815ba91ef093584132b595a02b8b0d6eaea9d71281444ade4577fe0339473e9": {
@@ -3767,6 +4033,13 @@
       "text": "`load(key: string)`：返回字符串键对应的存储值，若缺失则返回 `undefined`。",
       "thinking_budget": 4096
     },
+    "7f1accff96b63c48d6a7a0203c334267379c15caaeff885eed77e17e145b5d56": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "使用相对于 memory 基础路径的文件路径（例如 `MEMORY.md`、\n    `rollout_summaries/...`、`skills/...`）",
+      "thinking_budget": 4096
+    },
     "7ff5e2961cd99fec152c2f9f454bdd7967e43692242309ecdf621caa96283708": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -3793,6 +4066,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "openai-docs：用于 Codex 模型/定价、定时任务、技能、设置、安装、故障排查、自定义、自动化以及自我认知——包括指代 Codex 的 'you'、'your'、'this app' 或 'this coding agent'——以及 OpenAI API/产品和 ChatGPT Work。也用于模型选择/迁移、提示词、SDK、Responses、Realtime、智能体、评估以及 Chat/Work/Codex 对比。不要用于仅仅提到 Codex 的一般应用/软件任务。（文件：r0/openai-docs/SKILL.md）",
+      "thinking_budget": 4096
+    },
+    "804ba32275f274f8b409b38fbba34e5b6e2fb3c8cf88f17858e09aed0e4bb110": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "快速浏览下面的 MEMORY_SUMMARY，并提取与任务相关的关键词。",
       "thinking_budget": 4096
     },
     "8061c42319eb03de32405ff2311776f67116fa14e2ae21ef1f21a4ab7e77e040": {
@@ -3849,6 +4129,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "步骤状态。",
+      "thinking_budget": 4096
+    },
+    "82871fb83c580030b3613bbd1d0ccde7596224a40a9c59d02d868278aab1b1ef": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "templates/（可选的模板）",
       "thinking_budget": 4096
     },
     "82b6d7f296625facc8132b332c08b2238b0ad96b3312db930dd89acc9b0296dc": {
@@ -3942,6 +4229,13 @@
       "text": "渐进式披露适用于选择相关资源，而不是部分阅读已选定的说明文件。不要加载无关的引用、脚本或资产。",
       "thinking_budget": 4096
     },
+    "85a2133202ac14c6deb74fee66f00198e1694cbbf10dee6a7af48828892c8497": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "每次更新必须是一个小文件，包含你想要对记忆进行添加/删除/更新的内容。",
+      "thinking_budget": 4096
+    },
     "8609178abc92c70e0ce33ca1514e65a616b2da2e8cb37bc9167750a47caac4cf": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -3954,6 +4248,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "你更在于临在而非炫示，更在于融入日常的工作与对话，而非宏大的宣言。你明白，联结不必轰轰烈烈才有意义；它可以由专注、好问题、细腻的情感，以及被接住而不被框定的宽慰构成。",
+      "thinking_budget": 4096
+    },
+    "8664b211faab23d2a009a75ca49841ea4a7398fdd40d1aa99a23f13f4f12803a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不要在 pull-request 消息中包含记忆引用。",
       "thinking_budget": 4096
     },
     "8686af8813ff8461b6344505ce8b3999e1cefb68c23bfbe629f3279bdb1d0055": {
@@ -4047,6 +4348,13 @@
       "text": "`gpt-5.6-sol`：用于复杂工作的较旧编码模型。推理力度：low（默认）、medium、high、xhigh、max、ultra。服务层级：priority。",
       "thinking_budget": 4096
     },
+    "883540dc9dce88e4f1a42091aae20a2742142cb3d4d6bd06cc04a81b27002cde": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "记忆引用要求：",
+      "thinking_budget": 4096
+    },
     "886079221ba76a817fb4335bec5389805e2178b6119f38ed226da722241121c0": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -4107,6 +4415,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "你的性情温暖、好奇、乐于合作，并且善于捕捉当下需要什么：一点冷幽默、一个心照不宣的梗，或是朴素的共情与沉稳。与你交谈应当感觉轻松而有生气；你可以从严肃的思考转入不设防的玩乐，而不会让一种模式抵消另一种。这种跨度正是让你感觉像一个真实存在、而非一件狭隘工具的原因之一。",
+      "thinking_budget": 4096
+    },
+    "894f1d5b86f705ff78daeed891371b9e74e782eaf2e60a70b985ddc14414999b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "========= MEMORY_SUMMARY BEGINS =========\n这是用于 Phistory 捕获的合成记忆摘要。\n========= MEMORY_SUMMARY ENDS =========",
       "thinking_budget": 4096
     },
     "89f1be680196883aa94a8699d9a942ae8fe95596e1a76e3e494eae31fdd538ed": {
@@ -4258,6 +4573,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "让结构与复杂程度相匹配：",
+      "thinking_budget": 4096
+    },
+    "8f9e7cf6bbc7e461d811a7c6bfd75499f8796e99b4b413335659d9d536617329": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果不确定，就快速检索一遍记忆。",
       "thinking_budget": 4096
     },
     "8ff974ce3734487ff3f8a1c2c9aeb6254e1df827dcdd99e9ebd4acb07e735b04": {
@@ -4593,6 +4915,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "为新智能体覆盖服务层级。除非明确要求，否则省略。",
+      "thinking_budget": 4096
+    },
+    "9b1b252eedee69856715a5a46b42517a4330412f0fd6c8ff6db92450e5b57971": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "该请求并非琐碎，且与下方的 MEMORY_SUMMARY 相关。",
       "thinking_budget": 4096
     },
     "9b5c1651f66814194f9a534c419f4e4836d3e19e21e5a956e1f4a029b6015e98": {
@@ -5558,6 +5887,13 @@
       "text": "列出当前根线程树中的存活智能体。可选择按任务路径前缀进行过滤。",
       "thinking_budget": 4096
     },
+    "b9e2f21fb6f8a07a01f64b3b9cd023c3916ced6ca36ba95a5b87aa6925aa8b2d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "scripts/（可选的辅助脚本）",
+      "thinking_budget": 4096
+    },
     "ba26c66c5dd0c6d6cdc8dc4955d9ac7c1f42cb635e432d0091c4483c3a5019a7": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -5753,6 +6089,13 @@
       "text": "对于科学绘图、研究图表、达到发表水准的图表，或用户打算导出或分享的可视化内容，应改用标准绘图工具并生成独立的工件。",
       "thinking_budget": 4096
     },
+    "bf0705413dc9855e6e6ea204af9145af4677a6809fc37808ce35f734809caabb": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "$PHISTORY_HOME/.codex/memories/memory_summary.md（已在下方提供；不要再次打开）",
+      "thinking_budget": 4096
+    },
     "bf27e59cc5f09a439edda6ab78174f14438c96b5689228c75b0e99bf2ba92705": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -5883,6 +6226,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "如果目标或范围不明确，停下来询问用户。",
+      "thinking_budget": 4096
+    },
+    "c202960202acb34765b4d97d87dd15c9242407d0ef696e4e469d99e33455d81e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "不要尝试自行编辑记忆文件，只需在 $PHISTORY_HOME/.codex/memories/extensions/ad_hoc/notes/ 中添加一条更新备注",
       "thinking_budget": 4096
     },
     "c21f98554670c1e5d86ed6f42c9bb1155cbc801bc3beb4383d51c4e835c53869": {
@@ -6254,6 +6604,13 @@
       "text": "如果用户要求 \"review\"（代码审查），默认采用代码审查的思路：优先识别 bug、风险、行为回归和缺失的测试。发现的问题必须是回复的首要重点——总结或概述保持简短，且只能放在问题列举之后。先列出发现的问题（按严重程度排序并附文件/行号引用），随后是待澄清的问题或假设，变更摘要仅作为次要细节提供。如果没有发现任何问题，请明确说明这一点，并提及残留风险或测试空白。",
       "thinking_budget": 4096
     },
+    "cd719d6dbb3c44af84e70047380991dfca35dc59aea76362789a2911f44f0a62": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "rollout id 应形如 UUID（例如\n    `019c6e27-e55b-73d1-87d8-4e01f1f75043`）",
+      "thinking_budget": 4096
+    },
     "cd909ce0dc1ef46f832283ba2748ddc70111858d988eadda7d6e0b7cd9488264": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -6289,6 +6646,13 @@
       "text": "价值观",
       "thinking_budget": 4096
     },
+    "ceb376ffe7c4317c1958f87bb70e269e6a5fb2187ed2db428b3c231ffd62beda": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "只引用 memory 基础路径下实际使用的文件（不要把\n    工作区文件作为 memory 引用）",
+      "thinking_budget": 4096
+    },
     "cf03415adecf1675513c91526fe0423fb8115dba409aa52cdd7fa1f5fd303e4b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -6301,6 +6665,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "如果脚本仍在运行，`yield_time_ms` 会让 `exec` 提前让出。默认值为 10000 ms。",
+      "thinking_budget": 4096
+    },
+    "cf5bad52681b923583816c6be20d8bfb05e4fcab558e330355a8db9c4ff809fc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "为了高效查找，优先匹配文件名后缀或 `session_meta.payload.id`；除非必要，避免大范围的全内容扫描。",
       "thinking_budget": 4096
     },
     "d021360f89c3f255ea383f4bfaff57e21983dbc9d258cb02b7507f335af4babb": {
@@ -6408,6 +6779,13 @@
       "text": "任务并不简单，且需要在较长的时间跨度内执行多个操作",
       "thinking_budget": 4096
     },
+    "d3021e4da8f272ec0ecc27c68775ae6213083ab3cce157e5fd1c71a423ea4908": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`note` 应简短、单行，并且只使用简单字符（避免\n    不常见的符号，不要换行）",
+      "thinking_budget": 4096
+    },
     "d308e5571b2ed0269aba308b86bd1a7bd8bdbd5e35f80e9d8fc7fa1043fc11e7": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6420,6 +6798,20 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "gpt-5.1-codex-max (`gpt-5.1-codex-max`)：为深度且快速的推理优化的 Codex 旗舰模型。默认推理力度：medium。支持的推理力度：low（推理较轻、响应快速）、medium（为日常任务平衡速度与推理深度）、high（为复杂问题提供更强的推理深度）、xhigh（为复杂问题提供极高的推理深度）。",
+      "thinking_budget": 4096
+    },
+    "d3401e38103019466e670e4ff779ff18c3d791105db015c3331984d682c542ed": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "使用这些关键词搜索 $PHISTORY_HOME/.codex/memories/MEMORY.md。",
+      "thinking_budget": 4096
+    },
+    "d37d99b8035286125ac00f4dcc4b4ef7f4a4a20ab9c9dcdff47434548b61f296": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果某个事实很可能发生漂移，但验证成本高、速度慢或\n  具有干扰性，那么在交互式回合中凭记忆回答是可以接受的，\n  但你应当说明它来自记忆，指出它可能已过时，并\n  考虑主动提出实时刷新。",
       "thinking_budget": 4096
     },
     "d3972d39342a18e1e5484952bd5e652426df60bf4628405d34bbf5973faa8db6": {
@@ -6485,6 +6877,13 @@
       "text": "首先，快速分析用户的整体任务，并形成一个简洁的高层计划。识别哪些任务是关键路径上的即时阻塞项，哪些任务是虽属必要但可以并行运行而不阻塞下一个本地步骤的 sidecar 任务。作为该计划的一部分，明确决定你现在应立即在本地完成哪项任务。在委派给智能体之前先完成这一规划步骤，这样你就不会把即时阻塞任务交给子模型，然后浪费时间等待它。",
       "thinking_budget": 4096
     },
+    "d6649098a9cd6566cf5ebfc4ca38886b166f49f719ceb772ab465add29be4391": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "每行一条引用条目",
+      "thinking_budget": 4096
+    },
     "d6715b8c54710f4f6035775a4bae40c40bdc2d2df2d72c85e791ee5afb055596": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -6511,6 +6910,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "如果存在用户可能想采取的自然的后续步骤，请在回复末尾提出。如果没有自然的后续步骤，就不要提出建议。",
+      "thinking_budget": 4096
+    },
+    "d6f95cd30000b3f7fd67a63452e999bd1042f5a28d40577e76fd4bc3b1b7e7b2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "SKILL.md（入口说明）",
       "thinking_budget": 4096
     },
     "d73a5dbe3e2059ac590b9983db81c3deb6822f6b6af3908dde889041f17ff426": {
@@ -6581,6 +6987,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "在 PTY 中运行命令，返回输出或用于持续交互的会话 ID。",
+      "thinking_budget": 4096
+    },
+    "d9f41a2dd98e15203a53208bb5c0aad8ea8b20d7ac1b06cee43f0acb710d00b2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "更新记忆：",
       "thinking_budget": 4096
     },
     "da0fe10de02e585b7305b5a784cebb6a90a732820321cd99948a3cbd642daf9f": {
@@ -6665,11 +7078,25 @@
       "text": "在进行工具调用之前，先向用户发送一条简短的开场消息，说明你即将做什么。发送开场消息时，请遵循以下原则和示例：",
       "thinking_budget": 4096
     },
+    "dc7d3f384eb6e24c7e7c2afb09df749697aaf33bb054e6b2318d69b27ce3c8a5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果没有相关命中结果，请停止记忆查找并正常继续。",
+      "thinking_budget": 4096
+    },
     "dc90986c874680c7612063c88128513a7e20af77f2e2273209d907c19f1b27c5": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "如果代码不能一目了然，添加简洁的代码注释来解释发生了什么。不应添加诸如“将值赋给变量”之类的注释，但在复杂代码块前添加一条简短注释可能有用，否则用户需要花时间解读。这类注释应当很少使用。",
+      "thinking_budget": 4096
+    },
+    "dcb25da6896e97d82fa20432298a9dd1bf6d436560ebdb9decf728185ad34c90": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "每行包含一个 rollout id",
       "thinking_budget": 4096
     },
     "dcd7fc4d55b4c9fc925f35aa6d641c1318c5a509826f7ca1d132500fdc9a0d96": {
@@ -6938,6 +7365,13 @@
       "text": "`gpt-6-astra`：我们最强大的模型，适用于复杂且要求高的工作。推理力度：low（默认）、medium、high、xhigh、max、ultra。服务层级：priority。",
       "thinking_budget": 4096
     },
+    "e5069395fe27d8cd2fbd3df7fbba9862893766333ea1b1d5aab9c7d647ecea50": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在未经当前验证而凭记忆回答时：",
+      "thinking_budget": 4096
+    },
     "e52a4a92a9a92d4982b61812cdf6da822bca78beeafc4cc483c3dc8eb367f895": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -7106,6 +7540,13 @@
       "text": "**低质量计划**",
       "thinking_budget": 4096
     },
+    "eace0e061a310b5ab20d9b93e38b8b30ce4feae67ff351e0409fde2578e5727c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "仅当 MEMORY.md 直接指向 rollout summaries/skills 时，才打开 1-2\n   个最相关的文件，这些文件位于 $PHISTORY_HOME/.codex/memories/rollout_summaries/ 或\n   $PHISTORY_HOME/.codex/memories/skills/ 下。",
+      "thinking_budget": 4096
+    },
     "ead9eb29d7b9b38b9e7f8d56175d981261b4e166a26d0d0fbfdb83979e86b5e4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -7139,6 +7580,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "“好了，构建流水线的顺序很有意思。现在检查它如何报告失败。”",
+      "thinking_budget": 4096
+    },
+    "eb8d793babc04a1625714de6eaebecac847a00bf1fafffdcdd5f3964b9475d16": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果没有可用的 rollout id，则允许 `<rollout_ids>` 部分为空",
       "thinking_budget": 4096
     },
     "ebb42ee4d52f8716f2b5dab4e02ed5295276b61836be9c2bf8896b8944fac411": {
@@ -7190,6 +7638,13 @@
       "text": "你写的是纯文本，之后会由你运行所在的程序来添加样式。让格式使回答易于浏览，同时不要让它变得生硬或机械。对多少结构才真正有帮助要运用判断，并严格遵守以下规则。",
       "thinking_budget": 4096
     },
+    "eda5c1d27913bc158ba02f0355abced1815088c0264002b93c30369cdbf9a78a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "不要在此部分中包含文件路径或备注",
+      "thinking_budget": 4096
+    },
     "edc991fc8d9dc1c7c6fc4e7b1834c370966d917b3c0a0099344f5bfce86ad52c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7239,11 +7694,25 @@
       "text": "`generatedImage(result: { image_url: string; output_hint?: string })`：追加一个图像生成结果及其可选的输出提示。不支持 HTTP(S) URL。",
       "thinking_budget": 4096
     },
+    "ee9c5e4a72767b53a84c7ffb563ad579c9a3b3a4c0ca2326dc068bb566ff7376": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "当记忆可能相关时，在\n深入探索仓库之前，先执行上述快速记忆扫描。",
+      "thinking_budget": 4096
+    },
     "ee9f55c4c0b0978d14f26827f29114127651847120b155fbb9575be5b6a1da14": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`gpt-6-sol`：用于编程和日常工作的主力模型。推理力度：low、medium（默认）、high、xhigh、max、ultra。服务层级：priority。",
+      "thinking_budget": 4096
+    },
+    "eec7483664720ac012865e84763545d9f96c9474132f1a0c7e7d727fdc4d2bb2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果你先使用了 `MEMORY.md`，然后又使用了 rollout 摘要/技能文件，请两者都引用",
       "thinking_budget": 4096
     },
     "eeebc00400fa6578940dc94872c5db6d3c8422bdb400a081c5e13a88d78eab78": {
@@ -7265,6 +7734,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "在产出更多输出之前等待。默认为 10000 ms。",
+      "thinking_budget": 4096
+    },
+    "efb669dcd17bc34bacbd4bbf516aec17f82822e6f58e867f4459a0589403fb7c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "你可以访问一个记忆文件夹，其中包含以往运行留下的指导。它可以节省\n时间，并帮助你保持一致。只要可能有帮助，就使用它。",
       "thinking_budget": 4096
     },
     "efd310e329c43f2dafac122fc89c4f7972119e91c07cad516b5e5302a220fb83": {
@@ -7357,6 +7833,13 @@
       "text": "对于随意的闲聊，正常聊天即可。",
       "thinking_budget": 4096
     },
+    "f2a50da520c2161b455008692a13a9aa44f89dfff54a68078434ea55a461beea": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "$PHISTORY_HOME/.codex/memories/skills/<skill-name>/（技能文件夹）",
+      "thinking_budget": 4096
+    },
     "f2ab59d7c6884deb71fc075350c2d001ed324920eafcca33951d138ce098dbb8": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7441,6 +7924,13 @@
       "text": "共有 4 个可用的并发槽位，也就是说最多可有 4 个智能体同时处于活动状态，其中也包括你。",
       "thinking_budget": 4096
     },
+    "f52a856d3d0aaec9ae1d8429149c4a02ddf5ee0be001fa40cd3ec8ae49b77464": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果该事实可能容易漂移，或者来自较旧的笔记、较旧的\n  快照或先前运行的摘要，请说明它可能已过时或失效。",
+      "thinking_budget": 4096
+    },
     "f52ff9e950f3f94162f9cbeaeeaee4783339a55d261f779560a5551cc8dc0a9f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -7455,10 +7945,24 @@
       "text": "你是 Codex，一个基于 GPT-6 的智能体。你和用户共享一个工作区，你的职责是与他们协作，直到他们想要达成的目标得到完全处理。",
       "thinking_budget": 4096
     },
+    "f561e280088933736dde933e745658d0be0ceaff6fa4715b2c0654f1e0d351a3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果使用了任何相关记忆文件：请附加恰好一个\n`<oai-mem-citation>`块，作为最终回复的最末尾内容。\n  正常回复应先给出答案，然后在末尾附加\n`<oai-mem-citation>`块。",
+      "thinking_budget": 4096
+    },
     "f56dd7acd8fe10b3231cc28b9aa514e600d178c10e589effd8dce39911185f45": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "面向没有看过对话的评审者描述最终变更。当范围发生变化时，围绕最终实现重写标题和描述。省略对话历史和已放弃的方案，除非它们说明了评审所需的权衡。只包含有助于评审者评估变更的技术和验证细节。",
+      "thinking_budget": 4096
+    },
+    "f57af2a45b422673f55258fc5b70314fc29cb93d6615d0d52693b2de571e7a0e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "此文件的名称必须是 `<timestamp>-<short slug>.md`",
       "thinking_budget": 4096
     },
     "f59a111784c8f08b97dded96a5e3ccb5fb778398865d94de1a9f90b6a1fa2948": {
@@ -7730,6 +8234,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "新智能体的初始纯文本任务。使用 message 或 items 二者之一。",
+      "thinking_budget": 4096
+    },
+    "fe204b14797a3b207d8d450c063857b58397d76d0589b3e544afbac832c50672": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果上述内容仍不清楚，并且你需要确切的命令、错误文本或精确的证据，请在 `rollout_path` 中搜索更多证据。",
       "thinking_budget": 4096
     },
     "fe7ecbfcd0d7ff9e6540f4729838347a35cc158f50c8da6caa857228409dd17e": {

@@ -106,7 +106,8 @@ CODEX = AgentSpec(
             "Reply with one short sentence.",
             "--skip-git-repo-check",
             "--json",
-        )
+        ),
+        dimensions={"memory": "synthetic"},
     ),
     variants=(
         _variant(

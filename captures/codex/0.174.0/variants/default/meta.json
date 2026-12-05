@@ -6,9 +6,13 @@
   "variant": {
     "id": "default",
     "label": "Default",
-    "dimensions": {}
+    "dimensions": {
+      "memory": "synthetic"
+    }
   },
-  "requested": {},
+  "requested": {
+    "memory": "synthetic"
+  },
   "observed": {
     "provider": "openai-responses",
     "model": "gpt-6.2-sol",
@@ -17,11 +21,11 @@
   "published_at": "2026-12-04T02:12:08.941Z",
   "tarball_url": "https://registry.npmjs.org/@openai/codex/-/codex-0.174.0.tgz",
   "binary_version": "codex-cli 0.174.0",
-  "captured_at": "2026-12-04T09:32:08.583743+00:00",
+  "captured_at": "2026-12-05T04:17:04.165162+00:00",
   "tap_client": "codex",
   "target": "claude-tap capture-only",
   "client_exit_code": 0,
-  "duration_seconds": 5.728,
+  "duration_seconds": 2.541,
   "command": [
     "python",
     "-m",

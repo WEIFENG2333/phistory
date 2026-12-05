@@ -83,7 +83,7 @@ Do not call model providers during capture. The capture boundary is `claude-tap`
 Current agents are defined in `phistory/registry.py`:
 
 - `claude-code`: npm package `@anthropic-ai/claude-code`, tap client `claude`. `default` drives the interactive terminal through the `pty` driver; `sdk` archives the `-p` headless surface. The two differ in identity line, entrypoint header and tool set, so both are kept.
-- `codex`: npm package `@openai/codex`, tap client `codex`, fake ChatGPT auth enabled; archives default, GPT-5.5, and GPT-5.6 variants.
+- `codex`: npm package `@openai/codex`, tap client `codex`, fake ChatGPT auth enabled; Default enables memories with a fixed synthetic summary in the isolated home; archives default, GPT-5.5, and GPT-5.6 variants.
 - `dsh`: npm package `@deepseek-ai/dsh`, tap client `dsh`, isolated DSH home and forward capture mode; uses a Web RPC driver for default, Standard, PTC, Minimal, and Creator snapshots, plus the headless snapshot.
 - `antigravity`: GitHub release asset source `google-antigravity/antigravity-cli`, tap client `agy`, isolated Antigravity config and forward capture mode.
 - `grok`: official unified stable binary feed (historical snapshots remain browsable; backfill one exact release at a time), tap client `grok`, isolated Grok home and fake xAI API key.
