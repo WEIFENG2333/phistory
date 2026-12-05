@@ -61,7 +61,7 @@ python -m http.server --directory .phistory-cache/site
 - Codex CLI (`@openai/codex`)
 - DeepSeek Harness (`@deepseek-ai/dsh`)
 - Antigravity CLI (`google-antigravity/antigravity-cli`)
-- Grok Build ([unified stable](https://x.ai/cli/unified/latest), 0.x/1.x: `@xai-official/grok`)
+- Grok Build ([unified stable](https://x.ai/cli/unified/latest))
 - Kimi Code (`@moonshot-ai/kimi-code`)
 - MiMo Code (`@mimo-ai/cli`)
 - OpenClaw (`openclaw`)

@@ -94,7 +94,7 @@ def test_new_agents_define_install_and_capture_profiles():
     assert [variant.id for variant in dsh.variants] == ["headless", "standard", "code", "minimal", "cordis"]
 
     assert grok.source == "grok-unified"
-    assert grok.package == "@xai-official/grok"
+    assert grok.package == "grok-unified"
     assert grok.tap_client == "grok"
     assert grok.fake_env == {
         "XAI_API_KEY": "phistory-fake-api-key",

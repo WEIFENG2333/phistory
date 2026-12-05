@@ -43,8 +43,7 @@ def latest_version(agent: AgentSpec) -> VersionInfo:
 
 def all_versions(agent: AgentSpec, *, include_prerelease: bool = False) -> list[VersionInfo]:
     if agent.source == "grok-unified":
-        legacy = _npm_versions(agent, include_prerelease=include_prerelease)
-        return [item for item in legacy if grok_unified.is_legacy(item.version)] + [grok_unified.latest()]
+        raise ValueError("Grok unified has no version index; specify a single version with --from and --to")
     if agent.source == "npm":
         return _npm_versions(agent, include_prerelease=include_prerelease)
     if agent.source == "pypi":
@@ -56,15 +55,17 @@ def all_versions(agent: AgentSpec, *, include_prerelease: bool = False) -> list[
     raise ValueError(f"unsupported package source: {agent.source}")
 
 
-def versions_between(agent: AgentSpec, start: str, end: str, *, include_prerelease: bool = False) -> list[VersionInfo]:
+def exact_version(agent: AgentSpec, version: str, *, include_prerelease: bool = False) -> VersionInfo:
     if agent.source == "grok-unified":
-        if start == end and not grok_unified.is_legacy(start):
-            return [grok_unified.release(start)]
-        if not all(grok_unified.is_legacy(bound) for bound in (start, end)):
-            raise ValueError("Grok unified has no historical version index; backfill one exact 2.x version at a time")
-        versions = _npm_versions(agent, include_prerelease=include_prerelease)
-    else:
-        versions = all_versions(agent, include_prerelease=include_prerelease)
+        return grok_unified.release(version)
+    versions = all_versions(agent, include_prerelease=include_prerelease)
+    return versions[_index_of(versions, version)]
+
+
+def versions_between(agent: AgentSpec, start: str, end: str, *, include_prerelease: bool = False) -> list[VersionInfo]:
+    if start == end and end != "latest":
+        return [exact_version(agent, start, include_prerelease=include_prerelease)]
+    versions = all_versions(agent, include_prerelease=include_prerelease)
     if end == "latest":
         end = agent.last_supported_version or versions[-1].version
     start_idx = _index_of(versions, start)
@@ -74,19 +75,10 @@ def versions_between(agent: AgentSpec, start: str, end: str, *, include_prerelea
     return versions[start_idx : end_idx + 1]
 
 
-def version_info(agent: AgentSpec, version: str) -> VersionInfo:
-    for item in all_versions(agent, include_prerelease=True):
-        if item.version == version:
-            return item
-    return VersionInfo(version=version)
-
-
 def install_agent(agent: AgentSpec, version: str | VersionInfo, install_dir: Path) -> Path:
     info = version if isinstance(version, VersionInfo) else VersionInfo(version)
     version = info.version
     if agent.source == "grok-unified":
-        if grok_unified.is_legacy(version):
-            return _install_npm(agent, version, install_dir)
         return grok_unified.install(info if info.sha256 else grok_unified.release(version), install_dir)
     if agent.binary_release_repo:
         return _install_binary_release(agent, version, install_dir)

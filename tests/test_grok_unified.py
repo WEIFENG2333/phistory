@@ -25,9 +25,7 @@ def test_grok_release_channels(monkeypatch):
     agent = get_agent("grok")
     monkeypatch.setattr(grok_unified, "latest", lambda: VersionInfo("2.0.9"))
     monkeypatch.setattr(grok_unified, "release", VersionInfo)
-    monkeypatch.setattr(
-        packages, "_npm_versions", lambda *_args, **_kwargs: [VersionInfo("0.1.1"), VersionInfo("1.0.1")]
-    )
     assert packages.latest_version(agent).version == "2.0.9"
-    assert [v.version for v in packages.versions_between(agent, "0.1.1", "1.0.1")] == ["0.1.1", "1.0.1"]
+    with pytest.raises(ValueError, match="specify a single version"):
+        packages.versions_between(agent, "2.0.5", "latest")
     assert packages.versions_between(agent, "2.0.5", "2.0.5") == [VersionInfo("2.0.5")]

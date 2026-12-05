@@ -96,7 +96,7 @@ def capture_target(
             {
                 "agent_id": target.agent.id,
                 "agent": target.agent.display_name,
-                "package": target.agent.source if target.version.sha256 else target.agent.package,
+                "package": target.agent.package,
                 **({"sha256": target.version.sha256} if target.version.sha256 else {}),
                 "version": target.version.version,
                 "variant": {

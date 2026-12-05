@@ -219,7 +219,7 @@ def test_capture_env_writes_agent_profile_configs(tmp_path: Path):
     grok = AgentSpec(
         id="grok",
         display_name="Grok Build",
-        package="@xai-official/grok",
+        package="grok-unified",
         tap_client="grok",
         fake_env={"XAI_API_KEY": "fake"},
         home_profile="grok",

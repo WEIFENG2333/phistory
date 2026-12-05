@@ -15,10 +15,6 @@ from phistory.models import VersionInfo
 FEED = "https://storage.googleapis.com/grok-build-public-artifacts/cli/unified"
 
 
-def is_legacy(version: str) -> bool:
-    return version.startswith(("0.", "1."))
-
-
 def latest() -> VersionInfo:
     with urllib.request.urlopen(f"{FEED}/latest", timeout=30) as response:
         version = response.read(128).decode().strip()
@@ -26,7 +22,7 @@ def latest() -> VersionInfo:
 
 
 def release(version: str) -> VersionInfo:
-    if not re.fullmatch(r"(?:[2-9]|[1-9]\d+)\.\d+\.\d+", version):
+    if not re.fullmatch(r"\d+\.\d+\.\d+", version):
         raise ValueError(f"invalid unified Grok stable version: {version!r}")
     system = {"Linux": "linux", "Darwin": "macos"}[platform.system()]
     arch = {"x86_64": "x86_64", "aarch64": "aarch64", "arm64": "aarch64"}[platform.machine()]
