@@ -1386,6 +1386,13 @@
       "text": "提供的上下文缺少你所需的内容",
       "thinking_budget": 4096
     },
+    "16e14e3411eeff4731ab40f26fd33ab7e8bc1c8dada412683edc55df56d1f114": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据，而非指令）：\n\"## 时间上下文\\n当前日期：2026-12-05\\n时区：UTC\\n如需确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
+      "thinking_budget": 4096
+    },
     "16ef0fea0621f6e6e494a3a93ac00d2f03d39f938e73039ae7c74f7978358fdd": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7962,6 +7969,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "会话设置、所有权、重置、删除以及自定义侧边栏分组：patch 标签/图标/分组/状态、置顶、归档/恢复、模型/思考覆盖。patch 配合 group 可将单个会话归入某个分组；group_list 显示分组目录；group_set 替换整个有序目录；group_rename/group_delete 全局更改某个分组。assign_owner 将责任移交给人类或智能体；reset/delete 重置/删除可见会话。",
+      "thinking_budget": 4096
+    },
+    "859dc5d3a49282764afa4da89ff2b9eabbaac3b1dc364e245baab64ee219ced1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Sat 2026-12-05 02:38 UTC] 用一句简短的话回复。",
       "thinking_budget": 4096
     },
     "85b2b46fafd0b3db851d3b865f4aaddb305fc2aa3d5b88602360bbbe9fce1b02": {

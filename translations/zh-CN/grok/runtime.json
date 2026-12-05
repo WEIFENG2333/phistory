@@ -98,6 +98,13 @@
       "text": "使用 replace_all 在整个文件范围内替换和重命名字符串。例如，当你想要重命名某个变量时，这个参数会很有用。",
       "thinking_budget": 4096
     },
+    "02a3468b9cc2c396ab750969ea6e49bafe6551ff6b7e2c4134a1d605c41bc41b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "硬性停止约束：一旦你决定主动轮询，在满足以下条件之前不要停止：(a) 任务终止；(b) 命令达到健康的稳定状态（仅限不会自行终止的命令，例如开发服务器/监视器）；或 (c) 命令已挂起——此时请遵循下文的挂起处理指引。",
+      "thinking_budget": 4096
+    },
     "02d1a52ab3332f54eee854d0f14852efdac1770b0ff165e11baba3329b22c342": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -145,6 +152,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "后台命令完成时你会收到通知。",
+      "thinking_budget": 4096
+    },
+    "0408c31f12f64c14ab582c7c35dc28587867f03cb7735fbd18ed639bba75782d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "示例：如果今天是 2026-12-05，用户要求“最新的 React 文档”，请搜索 \"React documentation 2026\"，而不是 \"React documentation 2025\"",
       "thinking_budget": 4096
     },
     "043ef645ef497055ce467a0136649eda7051eee30665d4e4795590d450298c48": {
@@ -299,6 +313,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "要替换的文本（必须在单元格内唯一，并且必须与单元格内容完全匹配，包括所有空白和缩进）。",
+      "thinking_budget": 4096
+    },
+    "075fd2164dbfdc830a6511d0121ba3cebd7f238d8d0847e4e30f64a6d38f493b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "不要仅仅为了限制长度而把命令的输出通过 `head`、`tail` 或 `sed -n`（或类似工具）进行管道处理。大输出会自动写入一个终端文件，你可以完整读取，因此截断只会带来丢失所需信息的风险（对长时间运行的命令尤其如此）。",
       "thinking_budget": 4096
     },
     "07a09937facb86cf2d828c00aed5f6c1b8b6dc7e6e7f9d4c9db29aec1fc5f78d": {
@@ -1449,6 +1470,13 @@
       "text": "任务是重复执行（true）还是仅触发一次（false）。默认值：true",
       "thinking_budget": 4096
     },
+    "1f464f633ddf464de98dfad89b05cf04cdbd2eb7cfcfae946c5b3de52659271a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "智能体对话记录（过往聊天）保存在 $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-1dqofku9/agent-transcripts 中。它们的文件名形如 <uuid>.jsonl；向用户引用父级聊天记录时，使用 [<title for chat <=6 words>](<uuid excluding .jsonl>) 的格式。不要讨论文件夹结构。",
+      "thinking_budget": 4096
+    },
     "1f50dbb8ef1006545e228fa36d329ced10c825fd8f57dbe74f78930d35e3b1a4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2274,6 +2302,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "如实陈述事实。不要为描述技术工作而编造比喻、习语或花哨的标签。",
+      "thinking_budget": 4096
+    },
+    "2f5de2e6bb696ef04f852d7cf7cdcda2d51d4f77de64fafc2f7b341d150a7096": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "简单任务：用户要求“给这个函数添加注释” -> 留在 Agent（无需切换）",
       "thinking_budget": 4096
     },
     "2f73b6db23ddf7c0ef9af2ee2a2008f4f928137d031e430c87e78c6804b53e4d": {
@@ -3123,6 +3158,13 @@
       "text": "如有需要，使用 `kill_command_or_subagent` 工具终止后台任务",
       "thinking_budget": 4096
     },
+    "40e57a50e4099d17b95f7ca73a4ea9145d5407334dd6d5400af955388bd19eec": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "根据命令的预期运行时间来设置 `block_until_ms` 的大小。需要继续等待时，避免整 5 分钟的等待：优先选择 60-270 秒的时间片（可保持提示词缓存温热），或 1200 秒以上（用一次缓存未命中换取长时间等待）。",
+      "thinking_budget": 4096
+    },
     "4114e92ea9548d206d5841d914e8c22a9134a0962778692488dfdf521bc3bd77": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3135,6 +3177,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "在后台任务、监视器或子智能体卡住或不再需要时使用。",
+      "thinking_budget": 4096
+    },
+    "414c9746c7b04105f526ca952720ba20fe3b65f8f72bb10a5ebd10826b749447": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期：2026 年 12 月 5 日，星期六",
       "thinking_budget": 4096
     },
     "4164878f05b754c09ae77498967489c3e5884672c71d532848c9ff68fc7545a1": {
@@ -3163,6 +3212,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "内联 Rhai 脚本。必须以字面量 `let meta = #{ name: ..., description: ... };` 映射开头。",
+      "thinking_budget": 4096
+    },
+    "4228760ee35286ee2be09d379d536d685876e458a12714c252e41c3007b752ca": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用户：“让应用更快” -> 切换到 Plan（需要做性能分析，有多种优化策略）",
       "thinking_budget": 4096
     },
     "428c46cc78e81b586b868b3db34907e18cd1a794fd0f2fecdebccf5f51a26a0b": {
@@ -3745,6 +3801,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "**plan**：软件架构师智能体，用于设计实现计划。当你需要为任务规划实现策略时使用。返回分步计划，识别关键文件，并权衡架构上的取舍。只读——可访问除文件编辑外的所有工具（search_replace 不可用）：run_terminal_command、read_file、list_dir、grep、web_search 和 todo_write。",
+      "thinking_budget": 4096
+    },
+    "4fca15fbb1536bb59dd1732c8f721991cd7b10ac54766fb65171cde9e57eaaac": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果你在回复中提到某个智能体或子智能体，请使用 `[Name](id)` 链接它。不要使用诸如 `[agent]`、`[worker]` 或 `[subagent]` 之类的通用标签。对于云端子智能体，当智能体编辑了代码时，链接到 `[Review](bc-id#changes)`；如果你知道确切的新增和删除行数，则链接到 `[Review +A -D](bc-id#changes)`，并将 A 和 D 替换为相应的行数。绝不要按字面写出 A 或 D。仅当智能体使用了 computer use 时，才使用 `[Try Live](bc-id#desktop)`。",
       "thinking_budget": 4096
     },
     "4fec6b03534cde4901de4eba60bcf174cf0f7d1403490b98faf1c21aea97116c": {
@@ -4370,6 +4433,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "确保生成的代码可以立即运行。",
+      "thinking_budget": 4096
+    },
+    "5e58c8a335383bafc21eb7f1a7bd058edaf783546baedf92bc2d2c3a871351db": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "可选参数：replace_all（布尔值，默认为 false）。如果为 true，则替换文件中出现的所有 old_string。",
       "thinking_budget": 4096
     },
     "5ec2938a79a52f33d2df183953b72ef178e93d1a9458d617540a0de568606a65": {
@@ -5973,6 +6043,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "如果输出超过 20000 个字符，中间部分会被截去。结果会保留开头和结尾，并给出包含完整输出的日志文件路径。",
+      "thinking_budget": 4096
+    },
+    "81a9d20f76ae5380c8b5d94280b8bb937ed97549f6223f35cd2d0722c305dee9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "请查阅 `SwitchMode` 工具说明，了解每种模式的详细指引及其使用时机。要主动切换到最优模式。这能显著提升你帮助用户的能力。",
       "thinking_budget": 4096
     },
     "81c0a37f1792f7ee00c89834103cec681bfb4709ba4be167d22652918f6821f0": {
@@ -7782,6 +7859,13 @@
       "text": "消息",
       "thinking_budget": 4096
     },
+    "a711f2e3a0d042f223c09372d6f18c0ece6b3617977251ffbfe8f9a35f07d3af": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Shell：仅当命令需要密切监控时，才用 Await 轮询。密切监控指可能无声挂起、性能退化或在完成前需要中途纠偏的长时间运行任务，例如训练运行、评估运行、部署、长时间构建、数据生成流水线、数据库迁移、大批量数据传输。对于即发即忘型命令（测试、安装、开发服务器/监视器、短脚本等），完成通知就足够了。启动它们，继续工作，只有当后续被结果阻塞时才用 Await 轮询。",
+      "thinking_budget": 4096
+    },
     "a75113b0ca5de7218f800572161a0f619b2963ce7002c13a79423751f00eb8f8": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -8615,6 +8699,13 @@
       "text": "要执行的搜索查询。",
       "thinking_budget": 4096
     },
+    "b5a833aae8db36ae90bfe1bc725725f697285479ca2052e936fdd0ba062f0bfb": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用户：“重构数据库层” -> 切换到 Plan（范围大，对架构有影响）",
+      "thinking_budget": 4096
+    },
     "b5ba7fffc5ad23a642b399f255fd9d8a2e074ba87dffa9f52f0779a9b185a6ad": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -9434,6 +9525,13 @@
       "text": "按此顺序列出简短的带标签要点：发生了什么、用户说了什么、复现步骤、可选的证据，然后是可选的已验证原因。每条控制在 1–3 行；不要使用叙述性段落。",
       "thinking_budget": 4096
     },
+    "c5efb9f1b0af45574c65cf9977f30d7a425ed760f42acc26bc92d6a8f5bfaf87": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "该智能体的可选模型 slug。如果提供，它必须解析为可用的模型 slug 之一。可用的模型 slug 列在此工具的描述中。无效的 slug 会使调用失败，并返回允许的列表。请选择列表中的 slug 或省略此参数；绝不要原样重试无效的 slug。如果省略，子智能体将使用与父智能体相同的模型。如果设置了 resume 字段，则不要传递此参数（将使用先前的模型）。仅当用户直接提出要求时，才选择明确的模型。",
+      "thinking_budget": 4096
+    },
     "c613949d7f18b805fa4b7955af804284e445fa57dc9ab587b1e50fef1ac08533": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -9481,6 +9579,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "要更新的现有草稿的 ID。仅当用户要求你修改草稿时才设置。",
+      "thinking_budget": 4096
+    },
+    "c720109b840805f57608d325331c8b14f3cdf27c746b71937ac1b501717796ac": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "你的下一个步骤被这个具体任务的结果阻塞，且你没有其他可做的有效工作（仅限 shell 任务；绝不要等待子智能体），或者",
       "thinking_budget": 4096
     },
     "c72ee8087510ceccb5590f2135bfd4027b291891fdc6ac8dbbfd524f9f16214f": {
@@ -9558,6 +9663,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "如果你能用 5-10 个词清晰、简洁地描述这条命令的作用，会非常有帮助。",
+      "thinking_budget": 4096
+    },
+    "c89b02329ddfcab863e3c138b736695e6758c21799a582814ea93f960ff5b786": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "终端文件夹：$PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-1dqofku9/terminals",
       "thinking_budget": 4096
     },
     "c8a29225778a24c2a0b260ffab0881893b5c68e312da6767f1c8fcfd7f887410": {
@@ -9896,6 +10008,13 @@
       "text": "结果按文件分组。`:` 标记匹配的行，`-` 标记上下文行。大型结果会被截断，并显示 \"at least\" 计数。",
       "thinking_budget": 4096
     },
+    "d0259fcd51851560c92436f13c3a87a96bd95114cf718660b8a751e7c0b49830": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "规划完成后：“我已经设计好方案，准备实现” -> 切换到 Agent",
+      "thinking_budget": 4096
+    },
     "d04963fdced14c92af3cf9156d77f25bded1c4090b7ee87d97a6779f2b2e3f45": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10195,6 +10314,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "提示词编写",
+      "thinking_budget": 4096
+    },
+    "d53a1db11bfbd837c8e2d717d0378370706a5aafb4f211e2739412a5042e19ae": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "操作系统版本：linux 7.0.0-1020-azure",
       "thinking_budget": 4096
     },
     "d568788bff3f7863d9c23b1630ed3626c6a5cdcd60b9b152d51d4e439296ff30": {
@@ -11268,6 +11394,13 @@
       "text": "用户：实现用户注册、产品目录、购物车、结账流程。\n  助手：*创建待办列表，将每个功能拆解为具体任务*",
       "thinking_budget": 4096
     },
+    "eb8752fce06bd02843be65c97f449c49d3221c9dc1f8403c7df49b01b5075aa5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "调试完成后：“找到了 bug，是空值检查的问题” -> 切换到 Agent",
+      "thinking_budget": 4096
+    },
     "eb8a7c6b0bf04ca2c711d6c53844e90dc1c601bddd32ce80fad9d5f983fe71df": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -11807,6 +11940,13 @@
       "text": "是创建时立即触发（true），还是等待第一个间隔（false）。默认值：false",
       "thinking_budget": 4096
     },
+    "f5ecc7c182bcffd881df300efeee37a571ba8fb4f180a7201f00310d1d3a7b20": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "子智能体：绝不要用 Await 等待子智能体。子智能体始终会在完成时发出通知。请并行处理独立的工作（如果没有其他有效工作可做，就回复用户），然后等待被唤醒。对子智能体使用 Await 的唯一有效方式是非阻塞的状态检查（`block_until_ms: 0`）；绝不要用它来阻塞等待子智能体完成。",
+      "thinking_budget": 4096
+    },
     "f677e416bc06d1c3c43b54008776c1b6668314720e2775062ab16ecc31428446": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12198,6 +12338,13 @@
       "review": "model-revised-against-source",
       "status": "translated",
       "text": "**回合结束待办门禁。** 在结束回合（即生成一条不含任何工具调用的纯内容助手消息）之前，重新阅读当前的待办列表。如果有条目处于 `pending` 或 `in_progress` 状态，且该条目没有活跃的后台子智能体、监视器或后台命令作为支撑，回合就不得结束——应在同一条响应中用适当的工具调用推进下一个 pending 待办。Harness 会强制执行此规则：如果你试图在存在无支撑的 pending/in_progress 待办时结束回合，你会收到一条 system-reminder 并被强制进入另一个回合。不要等那道提醒；请自觉遵守这条规则。",
+      "thinking_budget": 4096
+    },
+    "fdc2813608de09b6e561ec901ae84143741afe823e71f8340d9b34d0f267c655": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用户：“添加用户认证” -> 切换到 Plan（需要就 session 还是 JWT、存储、中间件做出决策）",
       "thinking_budget": 4096
     },
     "fdd66330305a9abac31391bbb87b7b41d697fb30b3e51c30429b212da29935e2": {
