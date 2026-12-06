@@ -4071,6 +4071,13 @@
       "text": "`archive`：只读的本地历史记录：最近的项目、附带摘要的过往会话、会话全文搜索、提示词历史。→ help://eval/archive",
       "thinking_budget": 4096
     },
+    "48c16ccac315f83b7cf75de778e7135bdac621d139e61ad0839c1a3d37a4e567": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "mcp://<uri>：MCP 资源。单独的 mcp:// 会列出每个已连接服务器的资源和 URI 模板。",
+      "thinking_budget": 4096
+    },
     "4925cef0cfd4e727591a8236a1dda50bd383c33255d3c02bdc588aa4b0d52e97": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

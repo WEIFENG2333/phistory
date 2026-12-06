@@ -8,7 +8,7 @@ Open the web viewer to compare prompt snapshots across versions and see how agen
 
 **Start here:** [phistory.cc](https://phistory.cc/)
 
-> Checks for new releases hourly. Archive last updated: **2026-12-06 01:09 UTC**.
+> Checks for new releases hourly. Archive last updated: **2026-12-06 18:09 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,7 +73,7 @@ python -m http.server --directory .phistory-cache/site
 
 ## Capture Status
 
-Last capture update: 2026-12-06 01:09 UTC
+Last capture update: 2026-12-06 18:09 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
@@ -91,7 +91,7 @@ Last capture update: 2026-12-06 01:09 UTC
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-21 17:12 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-11-17 13:47 UTC |
 | Pi | [1.8.0 - 2026-12-03](captures/pi/1.8.0/variants/default/prompt.md) | 65 | 65 | 2026-12-03 21:47 UTC |
-| Oh My Pi | [19.4.5 - 2026-12-05](captures/omp/19.4.5/variants/default/prompt.md) | 181 | 181 | 2026-12-06 01:09 UTC |
+| Oh My Pi | [19.4.6 - 2026-12-06](captures/omp/19.4.6/variants/default/prompt.md) | 182 | 182 | 2026-12-06 18:09 UTC |
 
 ## Project Trend
 
