@@ -6662,6 +6662,13 @@
       "text": "使用最具体的智能体。只读调研必须只在文件未知时才使用 `scout`。优先由单个智能体负责调查+编辑。仅在默认（`task`）时省略 `agent`；绝不显式指定它。\n专家 `agent` 选择器应位于每个 `tasks[]` 条目内部；绝不把 `agent` 放在顶层。\n共享编辑需要一个集成负责人；同级智能体通过 `write agent://<id>` 协调。在 `context` 中设定接口。每个任务都必须在执行中途跳过构建/lint/测试/格式化；之后再运行一次。",
       "thinking_budget": 4096
     },
+    "78ef0dc5859571a3d48af8bee25a068d055841160f8b859173505ea1243f720d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天：2026-12-06；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "795bb1d578c287e3be3aaf018d7769549a69a3afafbb072ae014b850e64d4a78": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
