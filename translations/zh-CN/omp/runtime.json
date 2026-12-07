@@ -3602,6 +3602,13 @@
       "text": "`path`：应限定到已知路径（例如 `src`）；传入多个时使用分隔列表（`src; tests`）。可在单个文件路径后追加行选择器（例如 `src/foo.ts:50-100`）；选择器绝不会选定搜索根目录。",
       "thinking_budget": 4096
     },
+    "4184fdebb420f18a3ea14865a1ecbf01cec5c48efe41a302be5a124f92f64f2f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天：2026-12-07；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "4191d65d9c1d6e7f2437ec96c13ecbf9df46646c7644638dc304343a0e6b0bbd": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

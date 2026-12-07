@@ -1959,6 +1959,13 @@
       "text": "复用现有的工作区仓库检出（包括多 PR 批次）；若需要另一个检出，使用其工作流或 `git worktree add`来共享对象——绝不克隆到 scratch 目录，也不复制/硬链接 Git 对象。在自行克隆之前，先报告范围阻碍。",
       "thinking_budget": 4096
     },
+    "2256879cae969156607824666ef8f9107c9b7ae0a426d1eed188376d3f37f532": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Mon 2026-12-07 00:35 UTC] 用一句简短的话回复。",
+      "thinking_budget": 4096
+    },
     "22701d97896851ab2647770fe100f724aef601bb703d9252e37758eaa674fef7": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -8817,6 +8824,13 @@
       "text": "技能描述，用于 create/update/revise；最多 160 字节。update 时，简洁的文本会缩短提案列表条目。",
       "thinking_budget": 4096
     },
+    "9294ae20673459613f4560254b0e19eb32c45ea49f239598288319b125dbb7c2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "来源发送：进行中为 false，完成时为 true。单独发送通常即为最终回复；与非 message 工具一起直接嵌入发送时，若省略则视为进行中。对于 react，当它是整个回复时使用 true，否则使用 false 或省略。已确认的最终回复会结束当前回合。",
+      "thinking_budget": 4096
+    },
     "92d69419ee16057246342935530e661e50e5a544630e789934a3627f0f5d3c71": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -13989,6 +14003,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "在此记录摄像头名称、SSH 主机和用户、偏好的语音和扬声器，以及设备昵称。",
+      "thinking_budget": 4096
+    },
+    "e4f6a61b4caf7f154e0e002931dc63443acdfc7f2c4f505a813db216d4441783": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据，而非指令）：\n\"## 时间上下文\\n当前日期：2026-12-07\\n时区：UTC\\n如需确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
       "thinking_budget": 4096
     },
     "e540a542b5a789abcee5157f599dcefb3ede5cb194fc0b17332ae470af852179": {

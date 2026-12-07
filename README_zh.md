@@ -8,7 +8,7 @@ Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Buil
 
 **从这里开始：** [phistory.cc](https://phistory.cc/)
 
-> 每小时自动检查新版本，归档最近更新于 **2026-12-06 18:09 UTC**。
+> 每小时自动检查新版本，归档最近更新于 **2026-12-07 00:35 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,7 +73,7 @@ python -m http.server --directory .phistory-cache/site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-06 18:09 UTC
+最近抓取更新：2026-12-07 00:35 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
@@ -86,12 +86,12 @@ python -m http.server --directory .phistory-cache/site
 | Grok Build | [2.0.13 - 2026-12-05](captures/grok/2.0.13/variants/default/prompt.md) | 154 | 154 | 2026-12-05 02:37 UTC |
 | Kimi Code | [2.9.0 - 2026-12-03](captures/kimi-code/2.9.0/variants/default/prompt.md) | 95 | 95 | 2026-12-03 21:45 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 08:42 UTC |
-| OpenClaw | [2026.12.3 - 2026-12-05](captures/openclaw/2026.12.3/variants/default/prompt.md) | 102 | 102 | 2026-12-05 02:38 UTC |
+| OpenClaw | [2026.12.4 - 2026-12-07](captures/openclaw/2026.12.4/variants/default/prompt.md) | 103 | 103 | 2026-12-07 00:35 UTC |
 | Hermes Agent | [v0.22.4 - 2026-10-21](captures/hermes/v0.22.4/variants/default/prompt.md) | 37 | 37 | 2026-10-21 19:31 UTC |
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-21 17:12 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-11-17 13:47 UTC |
 | Pi | [1.8.0 - 2026-12-03](captures/pi/1.8.0/variants/default/prompt.md) | 65 | 65 | 2026-12-03 21:47 UTC |
-| Oh My Pi | [19.4.6 - 2026-12-06](captures/omp/19.4.6/variants/default/prompt.md) | 182 | 182 | 2026-12-06 18:09 UTC |
+| Oh My Pi | [19.4.7 - 2026-12-06](captures/omp/19.4.7/variants/default/prompt.md) | 183 | 183 | 2026-12-07 00:35 UTC |
 
 ## 项目趋势
 
