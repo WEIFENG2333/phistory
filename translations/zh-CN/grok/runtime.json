@@ -763,6 +763,13 @@
       "text": "助手推断出测试和构建需要通过，其方式是将“运行测试和构建”添加为最后一项任务",
       "thinking_budget": 4096
     },
+    "1083b22ec28188b7510d2f51be4d0054375f857ce7f092ac4f5b000a0a286b86": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "智能体对话记录（过往聊天）保存在 $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-rhijio66/agent-transcripts 中。它们的名称形如 <uuid>.jsonl；向用户引用父级聊天的对话记录时，采用 [<title for chat <=6 words>](<uuid excluding .jsonl>) 的格式。不要讨论文件夹结构。",
+      "thinking_budget": 4096
+    },
     "109c0b8cac9517d3c3a0fd43d280d8508228f1db5cd5f2930e8ae303bc613371": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2500,6 +2507,13 @@
       "text": "返回当前输出、状态，若已完成则包含退出码",
       "thinking_budget": 4096
     },
+    "33f4e9988d445cf9a66f7c7034c9505068af1b9ea4e90b7eb977e0a5a567bb50": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今日日期：2026 年 12 月 7 日，星期一",
+      "thinking_budget": 4096
+    },
     "348dc6fb1a0c944d761fdcc1d567c0743dc122601ebd7775f52fe3d4aa72e862": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2526,6 +2540,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "对于监控器，输出是脚本到目前为止打印的全部内容。",
+      "thinking_budget": 4096
+    },
+    "34f6889661c66c65c4a835ae5414661e1ab8a330d12fe525c61caa201b0e8eed": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "示例：如果今天是 2026-12-07，用户要求查找 \"latest React docs\"，则搜索 \"React documentation 2026\"，而不是 \"React documentation 2025\"",
       "thinking_budget": 4096
     },
     "36011689d7d9fd8f27429ad220007b4c8a75cb9ce72171c74cb2a5a99e40d72b": {
@@ -8228,6 +8249,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "当布局或样式发生更改时，桌面和移动视口都要检查。",
+      "thinking_budget": 4096
+    },
+    "ad292ad877f8cead008c831470c4a9c10507c24be1eeb2ca4ce46c099b69f631": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Terminals 文件夹：$PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-rhijio66/terminals",
       "thinking_budget": 4096
     },
     "ad402d819e35e3feba7f28945a4afed4758fcb74ac66d0bda726a80caae2c619": {
