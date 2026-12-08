@@ -932,6 +932,13 @@
       "text": "以静态方式工作：读取、推理、编辑。还有编辑要进行时，不要运行任何东西。最后一次编辑之后，验证一次，然后停止：",
       "thinking_budget": 4096
     },
+    "0f0bd812b3f4228c317fe390dc39c8dcc0b38f8d2aa9d085baf3b3e906f45737": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不通过 `bash` 使用 python 逐个执行编辑；必须使用 `edit`。",
+      "thinking_budget": 4096
+    },
     "0f75eb6ae6e7ed8a6997ffec3dde1b07fa1cc4d61f1e6af8eda1989958f994f3": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4735,6 +4742,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`*` 需要多行的起始行，绝不能是结束行/最后一行/内部语句；单条语句请使用 range/gap。将第一个装饰器/attribute/文档注释设为锚点以将其包含；独立注释需要显式 range。",
+      "thinking_budget": 4096
+    },
+    "5648bd5e291863fc732876bc9c7f21c7e505204fb18737c63290ff7a167a2aec": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天：2026-12-08；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
       "thinking_budget": 4096
     },
     "564d412c97e7c0d664579882440f3fbbddfa66ee914f4a725de182311b26d0e6": {
@@ -12017,6 +12031,13 @@
       "text": "无论根源在哪里都要修复；把每个直接受影响的调用方和现有断言都纳入本次编辑。",
       "thinking_budget": 4096
     },
+    "d95b247d2ec3f846545cf12886771e3712d2f42f6a6103f7686e5fc4342d604e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "每次调用一个单元格；顶层状态会持久保留，包括压缩之后。子智能体有独立的内核。\n没有 `timeout` 的单元格会在 30 秒后停止；对缓慢的子进程、网络调用或大规模扫描，请传入更大的 `timeout`。\nPython：纯 Python 子进程，不是 IPython（没有 `get_ipython()`、`obj?` 或 %matplotlib）。\n%pip、%load、%time 和 `!cmd` 等魔法命令会被改写为 Python。\n顶层 `await` 可用；`asyncio.run(…)` 也可用，但其协程运行在工作线程上，仅限主线程的 API（`loop.add_signal_handler`、`signal.signal`）会失败。\nJS：Bun（Bun.file、Bun.write、Bun.$）；顶层 `await`/`return` 可用。\n出错时，只重试失败的步骤；之前的步骤可能已经生效。\n打印图像或图形时会将其作为附件附带。",
+      "thinking_budget": 4096
+    },
     "d97fec8bb504baf0f39fbd1327d96fa83724bc13f1928ea3ee6d6156af2bf0d3": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -13793,6 +13814,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "仅在收到请求或针对不确定的边界时才编写新测试。",
+      "thinking_budget": 4096
+    },
+    "f8323e99cf137d6fc6677a5819622d3448df6c3d17ff1fa39740fc8003c5d3a4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "history://<id>：按用户轮次编号的只读对话记录。默认：完整的用户和智能体文本，每次工具调用一行，不含思考内容或结果。`?budget=4000` 会压缩以适应；`?detail=brief` 设置全局级别，`?detail=user:full,result:normal` 覆盖具名类型；`?turns=-1` 或 `3,5` 选择轮次。思考内容需要按类型显式请求，并且需要兼容的读取器。裸的 history:// 列出的是已注册且保留在磁盘上的智能体，而不是已持久化的未注册顶层会话。",
       "thinking_budget": 4096
     },
     "f881bb6341ccc97844e538dceb1175e86c20aa23229dd4520fe2b9dd14e6b193": {
