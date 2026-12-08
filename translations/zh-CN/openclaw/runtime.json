@@ -679,6 +679,13 @@
       "text": "工作目录：$PHISTORY_HOME/.openclaw/workspace\n提醒：在此工作区完成编辑后请提交你的更改。",
       "thinking_budget": 4096
     },
+    "0b201e1400a18e03620ed6a00cf7071cd29cec5baf6a2a4296f7f1f5dbc55721": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Tue 2026-12-08 20:48 UTC] 用一句简短的话回复。",
+      "thinking_budget": 4096
+    },
     "0b3389c4731ee64fd5b7b2f460ef3f645cb6aad04047838c4bf55d8edbef4507": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1628,6 +1635,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "使用 tools.exec.ask 和主机审批；来自 channel 的调用无法覆盖主机的 ask=off。",
+      "thinking_budget": 4096
+    },
+    "1b9d4770fddb8d7d149d690a0a563c5e2679ed5e9759666a2db4d79d0a2bef65": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据而非指令）：\n\"## 时间上下文\\n当前日期：2026-12-08\\n时区：UTC\\n要获取确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
       "thinking_budget": 4096
     },
     "1bad5a6f9decb3332f43ba54510be7c94dea7db33163090a8ccf3f33ae28f07b": {

@@ -8,7 +8,7 @@ Open the web viewer to compare prompt snapshots across versions and see how agen
 
 **Start here:** [phistory.cc](https://phistory.cc/)
 
-> Checks for new releases hourly. Archive last updated: **2026-12-08 08:31 UTC**.
+> Checks for new releases hourly. Archive last updated: **2026-12-08 20:48 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,7 +73,7 @@ python -m http.server --directory .phistory-cache/site
 
 ## Capture Status
 
-Last capture update: 2026-12-08 08:31 UTC
+Last capture update: 2026-12-08 20:48 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
@@ -86,7 +86,7 @@ Last capture update: 2026-12-08 08:31 UTC
 | Grok Build | [2.0.15 - 2026-12-07](captures/grok/2.0.15/variants/default/prompt.md) | 155 | 155 | 2026-12-07 23:11 UTC |
 | Kimi Code | [2.9.1 - 2026-12-07](captures/kimi-code/2.9.1/variants/default/prompt.md) | 96 | 96 | 2026-12-07 23:11 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 08:42 UTC |
-| OpenClaw | [2026.12.4 - 2026-12-07](captures/openclaw/2026.12.4/variants/default/prompt.md) | 103 | 103 | 2026-12-07 00:35 UTC |
+| OpenClaw | [2026.12.5 - 2026-12-08](captures/openclaw/2026.12.5/variants/default/prompt.md) | 104 | 104 | 2026-12-08 20:48 UTC |
 | Hermes Agent | [v0.22.4 - 2026-10-21](captures/hermes/v0.22.4/variants/default/prompt.md) | 37 | 37 | 2026-10-21 19:31 UTC |
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-21 17:12 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-11-17 13:47 UTC |
