@@ -2004,6 +2004,13 @@
       "text": "在终端文本和最终聊天中，可以使用 LaTeX 数学（`$`、`$$`、`\\text`、`\\times`）和颜色（`\\textcolor`、`\\colorbox`、`\\fcolorbox`）。",
       "thinking_budget": 4096
     },
+    "2317226dc6c07beeff26ea1a8491090ee0c53f50cfa245a91df683976d5491f2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "已流逝的等待只显示新的完整输出行：`<tail src=\"…\" offset=N>` 从源第 N 行开始。`read` 被跳过行的来源；没有 `sleep; tail` 检查。",
+      "thinking_budget": 4096
+    },
     "232d0d7471e6fd11dd336e05c66f1d6f689e38526b7bd8fa79ad2e05c4081f25": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2646,6 +2653,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`action: \"launch\"` 启动会话；`program` 必填，`adapter` 可选。Python：`program` = 目标 `.py`，解释器/脚本标志放在 `args`。Go：`program` = 包目录、`.go` 文件或已编译的二进制文件。",
+      "thinking_budget": 4096
+    },
+    "2d4659bbe3f47cc34fd4e9d802bbfc41f969bd88372d7e3c646b1bcefddf6727": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "使用 `name` 运行受监管的服务器，用 `ready` 等待其启动。没有 `timeout` 命令；pty 默认为 true。",
       "thinking_budget": 4096
     },
     "2d4d7f6905fae4b2488d98d20484df47026a6b75879038e76262b9c1d57a63c8": {
@@ -5024,6 +5038,13 @@
       "text": "`async: true` 会推迟有限时命令的结果；它不会延长 `timeout`。",
       "thinking_budget": 4096
     },
+    "5b2b237d717ce061c407ebc6e7b2e05d763c5bd69834a0e2e7dcf21564d4dc21": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "提交时，使用 eval `commit` 命名空间（`d = await commit.draft()`，然后 `await d.commit(\"subject\", [\"- body\"])`），而不是 `git add`/`git commit`：它只捕获你和你的子智能体编写的行，不影响其他智能体已暂存和未暂存的工作。若只想提交部分路径，请在 `d.commit` 之前调用 `await d.only(*globs)`。",
+      "thinking_budget": 4096
+    },
     "5b419df36a75b56bea1466a337ef2f280a1f6c8447473e5dbc80e06010f052ae": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6207,6 +6228,13 @@
       "text": "遵循惯例；确定性、隔离、对完整套件安全。",
       "thinking_budget": 4096
     },
+    "6fb3e5e461b9201afae68ca719fdb1910d3b1386badc58a5920fa603e7508741": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "等待返回后没有新内容且没有其他事可做？立即调用 `wait`，不要进行其他工具调用：它会阻塞最多 4 分钟，若有长期提示缓存则更久。\n需要在最终回答前获得某个 shell 子进程的结果？现在就 `wait`；它不会让运行保持开启。",
+      "thinking_budget": 4096
+    },
     "6fb673f6cc7c6cf4f31fb039b4b2a7186e346ea18f0adde42e97aca88075af81": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7234,6 +7262,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "使用 `read` 的 offset/limit 参数，而不是整文件读取。",
+      "thinking_budget": 4096
+    },
+    "839c3b3d136c4aaa24d5d97076096e3565c0a6c6c8d2155a6ac9de32a63f92cb": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-09；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
       "thinking_budget": 4096
     },
     "83a3348b78033474459a9ce7cb6bd4e86a947afbbba4a55d6f61acc9f447dff2": {
@@ -9168,6 +9203,13 @@
       "text": "`assignment` 字段必须遵循以下格式：",
       "thinking_budget": 4096
     },
+    "a453b65b050c850e34de3de81e7284816668d6dbb1ca55d4246c15a10130b10c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "本地任务？`wait` 会监视它，包括 `cmd &`。绝不启动 `pgrep`、`kill -0` 或 `sleep; check` 轮询。",
+      "thinking_budget": 4096
+    },
     "a4731552530b0d2d3a5964055ee9759b43ebd7b4c854fac026b17adb92107134": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -9222,6 +9264,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "问题：出了什么问题。决策：做什么以及为什么。检查：什么可能出问题以及如何验证。下一步：下一个具体行动。",
+      "thinking_budget": 4096
+    },
+    "a5446ec694cb863e9c2f5939bdb1afa8a1d0e31ab9daee254d522d50cd9f05f4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`o2ctl mcp mount <name>` 连接已配置但被禁用的服务器；`o2ctl mcp unmount|status|reconnect <name>`，`o2ctl mcp list`。\n非 `pty` 命令在超过 60 秒（或截止时间前 1 秒，以较早者为准）仍在运行时，会返回一个任务 ID，除非任务数已达上限。\n需要任务的结果？使用 `wait`，而不是 `sleep; tail` 或 `while pgrep`。遇到构建锁？直接运行构建；让它等待锁。",
       "thinking_budget": 4096
     },
     "a54e30b60375f8025b24e05369b7e16451da38405d6898d17240ec911d99fc50": {
@@ -9987,6 +10036,13 @@
       "text": "每次回复都必须推进任务。除任务完成外，不存在其他停止条件。",
       "thinking_budget": 4096
     },
+    "b357081a26df1736241d25458653c951b8eee30e6b42eb3d0e58e0d96f648c6b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "长单元格可能会自动转入后台并稍后交付结果；内核保持忙碌。\n`timeout: 0` 禁用的是单元格截止时间，而不是前台等待。",
+      "thinking_budget": 4096
+    },
     "b37bae493b09198b5f5410c94e5bb713ca42aa24a50220de3869890f5a1cd5a7": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10223,6 +10279,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "选择器接受 CSS 以及 Puppeteer 的 `aria/…`、`text/…`、`xpath/…`、`pierce/…`、`label/…`、`placeholder/…`、`testid/…`、`alt/…`、`title/…` 和 `role/<role>[name=\"…\"]` 查询处理器；在角色名称过滤器内追加 ` exact` 以实现精确匹配。",
+      "thinking_budget": 4096
+    },
+    "b7b4d3a6a420a2510cd6d389567aa325f0c7f0a91551a25ee9f7d332262749df": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "需要某个外部 PID 退出？用 `pidwait -p PID` 运行一次并设置有限的超时。远程状态请使用其阻塞式监视器（例如 `gh run watch`）；仅在没有此类监视器时，才在 bash 中做一次有界的远程检查。绝不要让用户稍后再来查看。",
       "thinking_budget": 4096
     },
     "b7b651cf53c8cc84864ee02a52648c5d1b7e729c7af2c61b7860fdbad4a801db": {
@@ -11063,6 +11126,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "代码或独立的 % 命令。",
+      "thinking_budget": 4096
+    },
+    "c7f3db558ed02c5acacfc6bb7e29d78f497e8dbd6b08d83272788d05356b48f3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`notify`（正则表达式）在服务运行期间把每条匹配的输出行作为后续消息发送。\nMCP 服务器（临时，仅本次会话）：",
       "thinking_budget": 4096
     },
     "c7f587c8e7e57d7b820242bdddc334cbebd76cf3db379bd226d3f8e816f796ce": {
@@ -13529,6 +13599,13 @@
       "text": "`:conflicts` — 每个未解决的 git merge 冲突块对应一行",
       "thinking_budget": 4096
     },
+    "f2a37250988d6807a42adac12aabc8a3c7601579eec028de022467ef1cfd3f05": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "以此名称启动长期运行的受监管服务；有限时长的命令请省略此项。1-48 个 [A-Za-z0-9._-] 字符",
+      "thinking_budget": 4096
+    },
     "f2b3724e4a9e12da2230f72f29e9ccf6f35e10645d87ab7eb0a5ca124e7627bd": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -14066,6 +14143,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "在 `pat`（`$A`、`$$$ARGS`）中捕获的元变量会代入该条目的 `out` 模板",
+      "thinking_budget": 4096
+    },
+    "fe530aba61bd951ea055399409d546f400da9c932954d01bd3d766be919ac697": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "持久 bash 5.3.\n每次调用都从会话 cwd 启动，`set -e` 关闭；`pty` = 交互式。\n内部 URI 可作为路径用于内置命令/coreutils、重定向和 glob。\n进程内内置命令，优先于 PATH：ast-grep, awk, b2sum, base32, base64, basename, cat, chmod, cksum, cmp, column, combine, comm, cp, cut, date, dd, df, diff, direnv, dirname, du, entr, env, errno, fd, file, find, flock, fold, fswatch, grep, head, hostname, id, ifne, isutf8, jq, ln, ls, lsof, md5, md5sum, mkdir, mktemp, mv, nl, nohup, nproc, od, open, paste, perl, pgrep, pidwait, pkill, printenv, ps, readlink, realpath, rg, rm, rmdir, rsync, say, sd, sed, seq, setsid, sg, sha1sum, sha224sum, sha256sum, sha384sum, sha512sum, shasum, sleep, sort, sponge, stat, strings, tac, tail, tar, tee, time, timeout, top, touch, tr, truncate, ts, uname, uniq, uptime, urlmap, watchexec, wc, which, whoami, xargs, xdg-open, yes.\n有限时长的命令直接运行（默认截止时间 300 秒）。需要立即收回前台？使用 `cmd &`。每个存活的 shell 任务都会获得一个 `proc://` ID；`nohup`/`disown` 不会隐藏它。\n省略 `timeout` 时，限制的是前台命令，而不是它留下的子进程。为有限时长的后台任务提供正的 `timeout`；`0` 会移除截止时间，除非 `tools.maxTimeout` 对其设限。\n`notify` 会在转入后台后报告匹配的输出行；它不会把调用转入后台。只匹配你会据以行动的行：匹配过多会将其关闭。\n不要习惯性地截断输出，结果会被摘要并保存为 artifact。\n长期运行的服务：",
       "thinking_budget": 4096
     },
     "fe549e19b9467cd90691185b085708235fc07403674ac8671fb7da8d419bbd34": {

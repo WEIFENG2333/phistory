@@ -26,8 +26,8 @@ Paths in `captures/index.json` are relative to the site root. Archived prompts a
 - [Hermes Agent v0.22.4 — Default](https://phistory.cc/captures/hermes/v0.22.4/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Kimi CLI 1.51.0 — Default](https://phistory.cc/captures/kimi/1.51.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [opencode 1.19.6 — Default](https://phistory.cc/captures/opencode/1.19.6/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
-- [Pi 1.8.0 — Default](https://phistory.cc/captures/pi/1.8.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
-- [Oh My Pi 19.4.9 — Default](https://phistory.cc/captures/omp/19.4.9/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Pi 1.9.0 — Default](https://phistory.cc/captures/pi/1.9.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Oh My Pi 19.4.10 — Default](https://phistory.cc/captures/omp/19.4.10/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 
 ## Optional
 
