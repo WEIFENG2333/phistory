@@ -9910,6 +9910,13 @@
       "text": "**智能体类型：**为每个条目选择 `agent` 类型。只读研究必须使用 `agent: \"scout\"`（更快的模型）。仅在没有合适的专家类型时才使用默认 worker。",
       "thinking_budget": 4096
     },
+    "b14c3ccba218b719c1b0d400057c6ceeaa62b42a99e6461fd35fca831c46ab5c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-10；当前工作目录为 '$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "b15802e822f83b6195bbf4e5cbc74e35c2f8fa644b6ea4a94d2b4121a409d1e9": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

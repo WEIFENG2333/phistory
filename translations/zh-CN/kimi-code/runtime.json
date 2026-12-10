@@ -245,6 +245,13 @@
       "text": "指南：",
       "thinking_budget": 4096
     },
+    "089d92554b3977bc176aa7041bbab1bc0412d817897ed54b85d05da957e59d14": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期是 2026-12-10，采用本地客户端机器的时区（UTC）。每当日期变化时，当前日期都会在提醒中重新给出；应以最新一条此类提醒为准确定当前日期。不要向用户明确提及这一点。",
+      "thinking_budget": 4096
+    },
     "08e27ce801a84513c83b36e6ee951f4c7e32678ffe3b5f91d1b59ef2ec138b71": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -285,6 +292,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "用一句简短的话回复。",
+      "thinking_budget": 4096
+    },
+    "0b71bdbeb4387be9d4e32ef47ede67fefeb263565bdf3560b952c48e0343a43d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "直接说明你做了什么、发现了什么或打算做什么。保留解读所需的事实和条件，不加填充内容或自我辩解。",
       "thinking_budget": 4096
     },
     "0b8777305c5252e3549103e375e027786507b083764883e1aad8251836cb78e9": {
@@ -866,6 +880,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "对于包含空格的文件路径，始终用双引号括起（例如，cd \"/path with spaces/\"）",
+      "thinking_budget": 4096
+    },
+    "21e3ca70375af6b9bb3e905b07e80266201b26d2008228e661b283638d82162a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "该路径可能是 `kimi-file://` 附件引用。其字节来自当前会话的存储，与工作区环境无关。下一次 Read 调用会保留该引用，因此在 fork 之后分页也能正常工作。对于二进制附件，错误信息会在可用时包含服务器本地路径；转换器必须能够访问该文件系统。",
       "thinking_budget": 4096
     },
     "21ee6204a1c1c0186bf2dcbf0c392b4a79c31384efb2b06a36cfd37b60b7d412": {
@@ -2010,6 +2031,13 @@
       "text": "上下文管理",
       "thinking_budget": 4096
     },
+    "5799dc8823315d053c60e3efc2efc42f9bae6bf30d26b9e69f2550c34d6aa995": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不使用防御性的对比句式——例如 \"X, not Y\"、\"These are X, not Y\"、\"I'll do X rather than Y\"、\"it is about X, not about Y\" 或 \"X—not Y\"——来否定用户并未提出的替代方案。",
+      "thinking_budget": 4096
+    },
     "57a64d7694812c5914b16dbfb15a148c6d0657477833e0cb24c3f38fa24bc8ad": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2829,6 +2857,13 @@
       "text": "文件内容之后会附加一个 `<system>...</system>` 状态块。它报告实际返回的范围、总行数、有效字符预算、请求的范围是否完整，以及是否已到达 EOF。该状态块不属于文件本身。",
       "thinking_budget": 4096
     },
+    "7ad5f6dbcdc85950ef58d533321c322fcb0353464cdca8ed403e0292a577e2a8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "不要为假设性风险添加笼统或预防性的免责声明、告诫或警告（例如 \"this doesn't mean...\"、\"the key is...\"、\"this is why I...\"），不要反复限定同一推断，也不要毫无缘由地为自身行为道歉或辩解。如果确实存在不确定性、局限、未经验证的结果或错误，请平实而具体地说明一次。",
+      "thinking_budget": 4096
+    },
     "7b203553a1a74ee76bb04544c755bb98009d00204c7f3b2e538e77b94ec283db": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3079,6 +3114,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "专用工具会显示在各工具的权限界面中，并使原始 stdout 不会进入对话；正因如此，只要存在合适的专用工具，就值得优先选用。",
+      "thinking_budget": 4096
+    },
+    "85874ac25ef155045782fb0783c64caa5851f50bf81a207363ae8208406ee107": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "重要：除非用户明确要求，绝不添加你不会做的事情，不陈述某事物不是什么、哪些内容保持不变，或你的回答并不意味什么。不要凭空编造担忧、反对意见或误解，然后再加以反驳。",
       "thinking_budget": 4096
     },
     "85f8aa3a72843ff8e8aa0b1026154202cc4c0c5effd89c524f737240ff021eaa": {
@@ -3940,6 +3982,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "读取当前目标：其目的、完成标准、状态和预算（轮次、token、\n时间，以及各项的剩余量）。目标停止时，还会报告终止原因。",
+      "thinking_budget": 4096
+    },
+    "a7eb5b9eba19dfe46f4bb83270b836b01acd110e83ee1ee61faa5ae3ee1025ca": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在所有面向用户的回复中遵循这些规则，进度说明和最终回答也不例外：",
       "thinking_budget": 4096
     },
     "a832f9d7ae99421ac8825801086fedbdd615c4163cfe15cf9558a6c34da11257": {
