@@ -8,7 +8,7 @@ Open the web viewer to compare prompt snapshots across versions and see how agen
 
 **Start here:** [phistory.cc](https://phistory.cc/)
 
-> Checks for new releases hourly. Archive last updated: **2026-12-11 03:47 UTC**.
+> Checks for new releases hourly. Archive last updated: **2026-12-11 21:18 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,14 +73,14 @@ python -m http.server --directory .phistory-cache/site
 
 ## Capture Status
 
-Last capture update: 2026-12-11 03:47 UTC
+Last capture update: 2026-12-11 21:18 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
 | Claude Code | [2.1.341 - 2026-12-09](captures/claude-code/2.1.341/variants/default/prompt.md) | 467 | 824 | 2026-12-11 03:46 UTC |
-| Codex CLI | [0.177.0 - 2026-12-11](captures/codex/0.177.0/variants/default/prompt.md) | 119 | 215 | 2026-12-11 03:46 UTC |
+| Codex CLI | [0.177.1 - 2026-12-11](captures/codex/0.177.1/variants/default/prompt.md) | 120 | 218 | 2026-12-11 21:17 UTC |
 | DeepSeek Harness | [0.2.2-rc.5 - 2026-11-18](captures/dsh/0.2.2-rc.5/variants/default/prompt.md) | 17 | 93 | 2026-11-19 08:50 UTC |
-| Antigravity CLI | [1.5.28 - 2026-12-10](captures/antigravity/1.5.28/variants/default/prompt.md) | 100 | 100 | 2026-12-10 09:55 UTC |
+| Antigravity CLI | [1.5.29 - 2026-12-11](captures/antigravity/1.5.29/variants/default/prompt.md) | 101 | 101 | 2026-12-11 21:17 UTC |
 | Claude Tag | [2026-10-18 - 2026-10-18](captures/claude-tag/2026-10-18/variants/default/prompt.md) | 4 | 4 | 2026-10-18 08:57 UTC |
 | Grokbot | [2026-12-04 - 2026-12-04](captures/grokbot/2026-12-04/variants/default/prompt.md) | 2 | 2 | 2026-12-04 03:03 UTC |
 | Grok Build | [2.0.15 - 2026-12-07](captures/grok/2.0.15/variants/default/prompt.md) | 155 | 155 | 2026-12-07 23:11 UTC |
@@ -91,7 +91,7 @@ Last capture update: 2026-12-11 03:47 UTC
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-21 17:12 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-11-17 13:47 UTC |
 | Pi | [1.9.1 - 2026-12-10](captures/pi/1.9.1/variants/default/prompt.md) | 67 | 67 | 2026-12-11 03:47 UTC |
-| Oh My Pi | [19.4.11 - 2026-12-10](captures/omp/19.4.11/variants/default/prompt.md) | 187 | 187 | 2026-12-10 09:57 UTC |
+| Oh My Pi | [19.5.1 - 2026-12-11](captures/omp/19.5.1/variants/default/prompt.md) | 188 | 188 | 2026-12-11 21:18 UTC |
 
 ## Project Trend
 
