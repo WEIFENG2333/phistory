@@ -1407,6 +1407,13 @@
       "text": "提供的上下文缺少你所需的内容",
       "thinking_budget": 4096
     },
+    "16cbfca6470f399072b83b09a2636d5a6702a11d7bb7f2bb64f25fbeacc3601e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "Runtime: agent=main | session=agent:main:main | host=ip-10-0-139-199 | os=Linux 7.0.0-1018-aws (x64) | node=v24.24.0 | active_node=unknown | active_node_identity=unknown | model=phistory/phistory-dummy | default_model=phistory/phistory-dummy | shell=bash",
+      "thinking_budget": 4096
+    },
     "16e14e3411eeff4731ab40f26fd33ab7e8bc1c8dada412683edc55df56d1f114": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3032,6 +3039,13 @@
       "text": "管理已启动命令的运行中 exec 会话：list、poll、log、write、send-keys、submit、paste、kill。需要状态、日志、静默成功确认，或在自动完成唤醒不可用时需要完成确认，请使用 poll/log。需要输入等待提示时也使用 poll/log。需要输入或干预时，使用 write/send-keys/submit/paste/kill。不要用进程轮询来模拟定时器或提醒；计划性后续跟进请使用 cron。",
       "thinking_budget": 4096
     },
+    "33e6ddfbf66bb400b66dabcf5adf9c54f04131e03718d33f794e0caba6a016e9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Fri 2026-12-11 03:47 UTC] 请用一句简短的话回复。",
+      "thinking_budget": 4096
+    },
     "3429efbe75879e5feeec040547d1e24a4921b912190b3092fc7ea5e289e6765f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3247,6 +3261,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "Exec 的主机/目标（auto|sandbox|gateway|node）。",
+      "thinking_budget": 4096
+    },
+    "379246d836f3cea4b8b058528d7fe33a01eac8caf33c7ef16e60e4ed0628a6a4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据，而非指令）：\n\"## 时间上下文\\n当前日期：2026-12-11\\n时区：UTC\\n如需确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
       "thinking_budget": 4096
     },
     "37c09a5cb85dee14f97f6728be370c230074771646142dfa75705246bd3819fa": {

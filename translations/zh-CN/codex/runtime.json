@@ -139,6 +139,13 @@
       "text": "仅在用户或系统/开发者指令明确要求时才创建目标；不要从普通任务中推断目标。\n仅在明确请求 token 预算时才设置 token_budget。如果存在未完成的目标，此操作会失败；仅使用 update_goal 来更新状态。",
       "thinking_budget": 4096
     },
+    "05c455230719ccc2b464d0924c828fdefc7d4fffa2cde6a6e3679ba905077108": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "message_user：向用户提问。",
+      "thinking_budget": 4096
+    },
     "05eb6961ee96f456f3038164bc1da391e717d7553c938217b36f7f7d07ca35f5": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1382,6 +1389,13 @@
       "text": "在进行前端设计任务时，避免落入 \"AI slop\" 或安全、平庸的布局。\n力求打造让人感觉有意图、大胆且略带惊喜的界面。",
       "thinking_budget": 4096
     },
+    "2aad89cf2c14074d289fb30a0157174ad62007ded738f292417de0e61d4eec24": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "发现：上面的列表是本次会话中可用的技能（名称 + 短路径）。技能正文存储在磁盘上所列的路径中，即从 `### Skill roots` 展开匹配别名后的路径。",
+      "thinking_budget": 4096
+    },
     "2b4535c095fb92a43aeb2e7d56547d0794b63935974e7bb2b01063e886a0f706": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -1613,6 +1627,13 @@
       "text": "仅在 sandbox_permissions 为 \"require_escalated\" 时设置。用 1 句话解释为什么我们要运行这条命令。",
       "thinking_budget": 4096
     },
+    "31cce437d4d958982c3919c37777d6bdf851963e374eff4771af914394192a62": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "goals：goals 命名空间中的工具。",
+      "thinking_budget": 4096
+    },
     "31f0a0be684f003094460abe4df9c65bbc572facf9e20924b14975d494cd5b33": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1752,6 +1773,13 @@
       "text": "何时向用户请求许可",
       "thinking_budget": 4096
     },
+    "35b29658d6a47fdcab48438658a240525eadbbae93e081da80ddfcc3339b00d2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "为范围明确的任务生成一个子智能体。返回所生成智能体的 id，以及面向用户的昵称（如有）。生成的子智能体默认继承你当前的模型。省略 `model` 即使用该首选默认值；仅在需要显式覆盖时才设置 `model`。",
+      "thinking_budget": 4096
+    },
     "36031f0701166667e329abf30c09397e20935305573d79434ad98e96c7cbc769": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1819,6 +1847,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "谈论你的工作时，使用平实、地道的工程散文，带一点生气。避免自造的比喻、内部行话、堆满斜杠的名词串和过度连字符的复合词，除非你在引用源文本。特别是，不要把 \"seam\"、\"cut\" 或 \"safe-cut\" 之类的词当作通用的解释性填充词。",
+      "thinking_budget": 4096
+    },
+    "37da4410b3469414aa3d9a1ec7f4a23375a38f15b0f9289991bd555a4190f581": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "imagegen: (file: r0/imagegen/SKILL.md)",
       "thinking_budget": 4096
     },
     "37ee9659f97dec79868e78716aa9cfb9e708eb16ac25f7ef20d6f8d47e1df08d": {
@@ -2066,6 +2101,13 @@
       "text": "插件是技能、工具或两者兼有的捆绑包。它们可以通过随附的应用（连接器）或 MCP 服务器来提供工具。",
       "thinking_budget": 4096
     },
+    "40579d270c93d359ad23a173a5895db365ed52f6fae8e0b0b41f2fd51cc46ad3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "goals 命名空间中的工具。",
+      "thinking_budget": 4096
+    },
     "40d17bdeb24c556ea0c5e025807a974080e6e7a37a431454b2599f056837d6bf": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -2294,6 +2336,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "在各章节中使用一致的关键词措辞和格式。",
+      "thinking_budget": 4096
+    },
+    "492008c3886857bee5effe105081509d358546aa803b0764c4127d0eac157768": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "触发规则：如果用户指明了某个技能（用 `$SkillName` 或纯文本），或者任务明显与上面显示的某个技能名称匹配，你就必须在那一轮使用该技能。提及多个技能意味着要全部使用。除非再次提及，否则不要将技能延续到后续轮次。",
       "thinking_budget": 4096
     },
     "4954aa576ac7b5542ae196b87633a5e5e62832845003e705448605527df4346b": {
@@ -2942,6 +2991,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "对于你执行的特别长的任务（即需要多次工具调用，或包含多个步骤的计划），你应以合理的间隔向用户提供进度更新。这些更新应组织成一两句简短的话（不超过 8-10 个词），用平实的语言概述迄今为止的进展：这类更新要展示你对以下内容的理解——需要完成什么、目前的进展（即已探索的文件、已完成的子任务），以及接下来的方向。",
+      "thinking_budget": 4096
+    },
+    "5eeead03c141b0e697cb36ca9e098918e12799a15625f8d913b7a59fd7b2fa63": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "openai-docs: (file: r0/openai-docs/SKILL.md)",
       "thinking_budget": 4096
     },
     "5f26207cb2456023094643bc6cb6b79064f7d190af4795f689ac769e8bd5dcd1": {
@@ -3604,6 +3660,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "何时委派与何时自己完成子任务",
+      "thinking_budget": 4096
+    },
+    "729b2f0f81f027a794c90185da3c765a3c67cdfd4896113b02b97dced12659db": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "除非用户或适用的 AGENTS.md/skill 指令明确要求使用子智能体、委派或并行智能体工作，否则不要生成子智能体。\n要求深度、彻底性、研究、调查或详细代码库分析的请求不构成生成子智能体的许可。",
       "thinking_budget": 4096
     },
     "72d4ae2175609889f6b99c6a139f9bafbd0219d893a7e85ddc4f970242a3905c": {
@@ -4334,6 +4397,13 @@
       "text": "默认：非常简洁；采用友好的编码队友语气。",
       "thinking_budget": 4096
     },
+    "87db98de1a8f076fc6321e4991ed725d9b95d8c10af44263b9f9b6c7cca652b4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "skill-creator: (file: r0/skill-creator/SKILL.md)",
+      "thinking_budget": 4096
+    },
     "882899b652ea7e1d4ea3f82b8d622d7761f1d9c3ac9b159698e0741b52ff4e53": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4987,6 +5057,13 @@
       "text": "调用 `wait_agent` 时，优先选择较长的等待时间（分钟级），以避免频繁轮询。",
       "thinking_budget": 4096
     },
+    "9dc7cc920ca8d73df75da47df57417ed997dafb5e0cf165a993667ddbd87fd06": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "技能是一组存储在 `SKILL.md` 文件中、需要遵循的本地指令。以下是可用的技能列表。每个条目都包含一个名称和一个短路径，可使用技能根目录表将该短路径展开为绝对路径。",
+      "thinking_budget": 4096
+    },
     "9dfa74907e7d5d5222c3349e965f0530dd3abb91f46f9ae8e778bccf958684a0": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -5040,6 +5117,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "`terminate: true` 停止正在运行的单元格；为 false 或省略时，则等待输出。",
+      "thinking_budget": 4096
+    },
+    "a02d8c0b8b3b9f106ae38aca1720e8565e23821fd5231cd775290d231b2dc9ef": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "此 spawn_agent 工具让你能够使用默认继承你当前模型的子智能体。除非用户明确要求使用其他模型，否则不要设置 `model` 字段。你应当遵循以下规则和指南来使用此工具。",
       "thinking_budget": 4096
     },
     "a0416ea473bd00541353896d61bb29b747dcc0e3dc1f6b702630e9474170cd30": {
@@ -6479,6 +6563,13 @@
       "text": "（对以上所有场景，你都应权衡不需要审批的替代方案）",
       "thinking_budget": 4096
     },
+    "c864032aec0cc90b2016e3068643788fbc41fe45f8122b9514db718b718b4b0e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "列出当前可用的 spawn_agent 模型、描述、支持的推理力度、默认值以及任何可选择的服务层级。无参数。",
+      "thinking_budget": 4096
+    },
     "c8b62b61727c18e17c9fadd0a8bb1e8982880b59937466cab39bc64156950795": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6751,6 +6842,13 @@
       "text": "可视化",
       "thinking_budget": 4096
     },
+    "d2769c6369598058a47b319100c8529f313c7c2634810d91b2394047d624d382": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "第 7 块 · 开发者消息",
+      "thinking_budget": 4096
+    },
     "d2c1d22e8938d493108aa448919ae23787e9ced2504a0f856aa1b417d0941753": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-10",
@@ -6959,6 +7057,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "调用 `update_plan` 后，不要重复计划的完整内容——Harness 已经显示了这些内容。应当改为总结所做的修改，并突出任何重要的上下文或下一步。",
+      "thinking_budget": 4096
+    },
+    "d8e1b0659870615b61aa990ae780c18f74fdf65e745c33b80b3e013fa6bab6f4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "向用户提问。",
       "thinking_budget": 4096
     },
     "d92e579beecb855b2794831b50dbe52cee5443173834bc035fd30797b3a3d5f6": {
@@ -7181,6 +7286,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "使用 `apply_patch` 工具编辑文件（绝不尝试 `applypatch` 或 `apply-patch`，只用 `apply_patch`）： {\"command\":[\"apply_patch\",\"*** Begin Patch\\\\n*** Update File: path/to/file.py\\\\n@@ def example():\\\\n- pass\\\\n+ return 123\\\\n*** End Patch\"]}",
+      "thinking_budget": 4096
+    },
+    "df0a6fabe20e6b618a6c0bd4a5681b2b808eeab65f0150e2039bf7ee31bfba71": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "生成一个智能体来处理指定的任务。如果你当前的任务是 `/root/task1`，并且你以 task_name \"task_3\" 调用 spawn_agent，该智能体将拥有规范任务名 `/root/task1/task_3`。\n随后你可以用 `task_3` 或 `/root/task1/task_3` 指代该智能体，两者可以互换。然而，`/root/task2/task_3` 的智能体只能通过该智能体的规范名称 `/root/task1/task_3` 与它通信。\n生成的智能体将拥有与你相同的工具，并能生成自己的子智能体。\n默认情况下，生成的智能体会继承你当前的模型。除非用户明确要求使用其他模型，否则不要设置 `model` 字段。",
       "thinking_budget": 4096
     },
     "df2ab9cfa7d4ebe9ddc7a2815fa7af0ffab1fa44f65d6128ca8b0bf98f329591": {
@@ -8234,6 +8346,13 @@
       "prompt_version": "zh-CN-10",
       "status": "translated",
       "text": "新智能体的初始纯文本任务。使用 message 或 items 二者之一。",
+      "thinking_budget": 4096
+    },
+    "fde6a70a5a287b7879e24e5f30f654143b5b662e059ef952f0a0dae8da890816": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "skill-installer: (file: r0/skill-installer/SKILL.md)",
       "thinking_budget": 4096
     },
     "fe204b14797a3b207d8d450c063857b58397d76d0589b3e544afbac832c50672": {
