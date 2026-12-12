@@ -95,4 +95,4 @@ Last capture update: 2026-12-11 21:18 UTC
 
 ## Project Trend
 
-![Phistory star history](https://api.star-history.com/svg?repos=WEIFENG2333/phistory&type=Date)
+![Phistory star history](https://star-history.dera.page/svg?repos=WEIFENG2333/phistory&type=Date)
