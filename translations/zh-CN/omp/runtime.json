@@ -609,6 +609,13 @@
       "text": "`agent://<id>`：最新完成的输出（未发布时为状态 + 进度）；嵌套 ID 以点号连接，`/key/index` 为 JSON 路径；write = message，`agent://all` 仅广播。",
       "thinking_budget": 4096
     },
+    "0933a7774c37a182eb2bf462ba1b23bd10aee293c68b7e3e7e2c39943d517a89": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`rev`：读取某个 git 版本（分支、标签、提交 SHA）下的文件或目录，而不是工作树。在版本下，形如选择器的后缀始终是选择器：`notes:1` 选取 `notes` 的行，而绝不会选取名为 `notes:1` 的条目。",
+      "thinking_budget": 4096
+    },
     "093e07d4500ad6d7b6b3d40c4afe30368bcbd8036626a575c1ac5706c1060dac": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -967,6 +974,13 @@
       "text": "规则",
       "thinking_budget": 4096
     },
+    "1048e635dd2c6eb0c6e0ad025a7bf5aaf10c46ad33837d79ba07fbced5b85d13": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`@@:find` 接收字面的旧文本行，随后 `@@:rep` 接收字面的新文本行。保留缩进；必要时在两侧包含有辨识度的上下文行。`@@:rep` 编辑唯一匹配处；`@@:repn` 编辑每一处匹配，裸标识符按整词匹配。替换头不带正文行时执行删除；一个空白正文行则替换为空行。",
+      "thinking_budget": 4096
+    },
     "106761d505193959b92c7d7366d13d82db065fdc4154b689ebbd470beda863c1": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1217,6 +1231,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`task` 字段必须遵循以下格式：",
+      "thinking_budget": 4096
+    },
+    "14bfd2f032357ecde2b8a644e823f689df120da1ee2c7bb309b37e4820de7d13": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "旧侧的一行字面 `…` 会捕获被省略的文本；在新侧放置 `…` 即可复用它。要在唯一锚点旁插入内容，在其 `@@:find` 正文之后跟上 `@@:before` 或 `@@:after` 以及逐字的新行。",
       "thinking_budget": 4096
     },
     "14cf42fb27724e7422c04c41a4e44e4ff9ba81ae5bdc03679e099277e6703448": {
@@ -2270,6 +2291,13 @@
       "text": "只有对等方主动发送时消息才会到达——不要向对等方查问状态。",
       "thinking_budget": 4096
     },
+    "27706481a1e69db17faa11a9c0c4a36d23034e352e4e9b2331a02eea2603aa99": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": ":raw 逐字显示（跳过显示宽度限制）；组合使用 :2-4:raw 或 :raw:2-4 可精确获取这些行。",
+      "thinking_budget": 4096
+    },
     "277e620a78e8216d4750dc88135d0182b9e77f636098ffb391820b9a990be875": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3300,6 +3328,13 @@
       "text": "`rule://<name>`：详情",
       "thinking_budget": 4096
     },
+    "3b179342a17768a9b6acb4e32f4ad1700b4d2f4e597a2abecbf059689e55e5ea": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在 `@@:open path` 之下，将字面旧行放在 `@@:find` 之下，然后将字面新行放在 `@@:rep`（单处匹配）或 `@@:repn`（所有匹配；裸标识符按整词匹配）之下。不加 diff 前缀。没有新行则执行删除；一个空白行则替换为空行。要在 Find 文本旁插入，请改用 `@@:before` 或 `@@:after`。",
+      "thinking_budget": 4096
+    },
     "3b3c955dc178cbd8fdaa6f2fa29d2152e7e85ba92414030dfd83c59919b24ea1": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3733,6 +3768,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "生成或编辑图像。",
+      "thinking_budget": 4096
+    },
+    "436bf26e4aa7a3fb9564908465f8aae89fee26e8846c7b402b7f38d5305cc6da": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`sonic`（配置的模型：`@smol` = `phistory/gpt-4.1`；若无可用模型则使用你的模型）：仅用于纯机械性更新或数据收集的低推理智能体",
       "thinking_budget": 4096
     },
     "43ae0656c6b7d40269d2e7aba24e2f7a91ce2117ada58974bf7c5bd1618c7f6a": {
@@ -4681,6 +4723,13 @@
       "text": "有语言服务器可用时，必须使用 `lsp` 处理 definition、type_definition、implementation、references 和 hover；对于重构、导入和修复，先列出代码操作，再应用其中一项。绝不使用搜索或手动编辑来获取代码智能信息。",
       "thinking_budget": 4096
     },
+    "5545d36e8b30470b14ee6c984b349bb3eb4e4e10f6957d1e7ad1bfd603b0a349": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`reviewer`（配置的模型：`@slow` = `phistory/gpt-4.1`；若无可用模型则使用你的模型）（工具：read、find、grep、glob、bash、lsp、web_search、ast_grep）：负责质量/安全分析的代码审查专家",
+      "thinking_budget": 4096
+    },
     "555685992d444e9bba763b441c4cbbfc66251eaeb4e98ab1a48e08eadb43babc": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5213,6 +5262,13 @@
       "text": "在后台运行",
       "thinking_budget": 4096
     },
+    "5e5481d264fc98a2b476ab271da20333b744392f296699be711b0e65835569ce": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要从中读取的 Git 版本（分支、标签或提交 SHA），而非工作树。",
+      "thinking_budget": 4096
+    },
     "5e65e3411e26d25502e38f3c21b4a79e5ab9aaeb00dced43c39c8783234d5575": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5498,6 +5554,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "今天：2026-08-13；当前工作目录：'$PHISTORY_WORKSPACE'。",
+      "thinking_budget": 4096
+    },
+    "63393703761b7281698282abe6146adec7ba0793853c0e8ae6ecf88bbc7593fb": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "头部从第 0 列开始。对于与头部相同（包括 `@@:open path`）的字面源行，在 Find 或操作正文中为其加上 `\\` 前缀。如果该行已有前导反斜杠，则再加一个。其他源行保持不变。",
       "thinking_budget": 4096
     },
     "633cd63bf3a8c4a8153846fcb891192d6318db6b636b14513fe1f75ccb2bd980": {
@@ -6261,6 +6324,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "解析问题 → 得到格式错误的重写结果，而不是干净的无操作。对于一次性的文本编辑，优先使用 Edit 工具。",
+      "thinking_budget": 4096
+    },
+    "705d0e42e5cafe1f00d7083a60352b91398f724bcb418290113b3c621c2b2677": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "@@:open queue.ts\n@@:find\nfunction drain() {\n  flush(1);\n@@:rep\nfunction drain() {\n  flush(2);\n@@:find\nretrunValue\n@@:repn\nreturnValue",
       "thinking_budget": 4096
     },
     "70801e734a5cf01bfa4a34927eb070bcc910241e82ad595aba5cfb02a5dc2f76": {
@@ -9602,6 +9672,13 @@
       "text": "冒烟测试：运行实际的东西，而不是测试文件；启动、执行变更路径、观察结果。",
       "thinking_budget": 4096
     },
+    "ab06b80b8e46f8ca5d954a2cd33432eeb1ad9922f4389d747df2c9245b8053df": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "git:// 概览（HEAD、工作树、分支、标签、提交）；git://status（工作树桶）；git://log[/<rev>|<a..b>]（?limit=&path=&grep=）；git://diff[/staged|/unstaged|<base>|<a..b>|<a…b>] 和 git://commit/<rev>（?stat=1&path=，大于 64 KiB 的补丁会溢出到 local://<N>.log）；git://branch/<name>；git://tag/<name>。",
+      "thinking_budget": 4096
+    },
     "ab3edfb15decaa7ca0d0cccd8e83cf3bd94040bff2993093957f07b21f651cdb": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10862,6 +10939,13 @@
       "text": "通过 stdin 驱动 REPL/调试器",
       "thinking_budget": 4096
     },
+    "c28f75901d89d93ec5fbcc7cbb689c3abbd49ca1af658862ffd2267e2eb8180c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`scout`（配置的模型：`@smol` = `phistory/gpt-4.1`；若无可用模型则使用你的模型）（只读，不做编辑）（工具：read、find、grep、glob、ast_grep、web_search）：快速侦察型智能体，适合探索性代码库调研、快速代码分析和广泛的模式搜索；返回压缩后的上下文用于交接。",
+      "thinking_budget": 4096
+    },
     "c2db2f464de0a452366f4ec96d3f7ec774386f805e716f28c10adb3557d67db5": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -11560,6 +11644,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "同一时间只能有一个活动的调试会话。",
+      "thinking_budget": 4096
+    },
+    "cf332935992fc2bf0baefa287c147d517830aa415d171151b747916636cd721d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-11；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
       "thinking_budget": 4096
     },
     "cfa93d793206e562a4bbda49516aa596e115a158ec1aaad1769add322014cf6e": {
@@ -12722,6 +12813,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "将真正的切片在同一个 `tasks[]` 批次中扇出。绝不凑数、将独立工作串行化，或派生后闲置；工作期间允许一个只读侦察。",
+      "thinking_budget": 4096
+    },
+    "e4cdb4afe7b36c5653c8396b6aec8d29c1b5a0767f001d0ce7b6d48df4a89164": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "以 `@@:open path` 开头。在其下放置一个或多个操作；要在同一次调用中编辑另一个文件，请重复该文件头。使用读取到的文本或用户引用的文本。每个 hunk 都与原始文件匹配，而不是先前 hunk 的结果。保持各 hunk 互不重叠；将重叠的改动合并到一个 hunk 中，或分开发送调用。",
       "thinking_budget": 4096
     },
     "e54066307d881db60b28059e95284d8f2638a63e18c02edba7bb1ae4ea4e4a9c": {

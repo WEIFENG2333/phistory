@@ -387,6 +387,13 @@
       "text": "claude-api：Claude API / Anthropic SDK 的参考文档 — 模型 ID、定价、参数、流式传输、工具使用、MCP、智能体、缓存、token 计数、模型迁移。\n触发 — 首先阅读，要在你回答、运行命令或打开文件之前（已经开始？现在就读）；不要因为它\"看起来是个一行命令的事\"就跳过 — 以下情况均适用：提示词以任何形式提到 Claude/Anthropic（Claude、Anthropic、Fable、Opus、Sonnet、Haiku、`anthropic`、`@anthropic-ai`、`claude-*`、`us.anthropic.*`、`[1m]`）；用户询问 LLM 相关问题（定价/模型选择/限制/缓存）— 绝不要凭记忆回答；或者任务属于 LLM 类型且未指明提供商（agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use；生成/摘要/提取/分类/改写/自然语言对话；调试拒答/知识截止/流式传输/工具调用/token）。\n跳过 — 仅当正在处理其他提供商时（此条件覆盖所有触发条件）：查询中提到 OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama；或者 `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` 在项目中有命中（如果未指明提供商，先运行这个 grep — 不要 Read 该文件；如果没有命中，则加载此技能）。",
       "thinking_budget": 4096
     },
+    "05b1a3fafcda68ae9eaf45ffbd7fd7351a3e598c433740670ef6620d8ff77081": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果你在消息中请求用户批准某个操作，请把该问题单独成段放在结尾，让用户能确切看到自己将要批准的内容。用平实的文字说明每个操作及其对象，不带链接（例如：要我把这份草稿通过电子邮件发给 Dana 吗？）。这改变的是你提问的方式，而不是提问的频率。",
+      "thinking_budget": 4096
+    },
     "061781bf38600895c716230df218eff6c1469a4fdfccf21ccbb4af1a2bc9b4d6": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2302,6 +2309,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "返回格式化为搜索结果块的搜索结果信息，其中链接以 markdown 超链接形式呈现",
+      "thinking_budget": 4096
+    },
+    "22aa38c20cea35487ec4641a099af15630b61280f5eacee1491a0542e2e731d7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "code-review：审查当前 diff，或指定的 PR 编号/分支/路径目标，查找正确性 bug（在大多数模型上，从 medium 级别起还包括违反 CLAUDE.md 规则的问题；清理类问题见 /simplify），审查采用在目标之前首先给出的努力级别（low|medium|high|xhigh|max：从少量高置信度发现到大量发现、部分不确定）；未给出级别时，复用你上次输入的级别。传入 --comment 可将发现作为行内 PR 评论发布，或传入 --fix 在审查结束后将其应用到工作树。传入 --max-findings <n> 可最多报告 n 条发现，或传入 --max-findings all 报告每一条发现。该选择会一直生效，直到你传入 --max-findings default。 - 仅当用户或 CLAUDE.md、技能等指令明确要求时才使用 max 级别，绝不凭自己的判断使用：这是开销最大的级别，会启动许多审查者子智能体。",
       "thinking_budget": 4096
     },
     "22b34fbd6f48777ba4551646f0f3284582cb259a470df61b946987adbb23b5e2": {
@@ -4574,6 +4588,13 @@
       "text": "工作目录：$PHISTORY_WORKSPACE\n是否为 git 仓库：否\n平台：linux\n操作系统版本：Linux 5.15.120.bsk.3-amd64\n今日日期：$PHISTORY_DATE",
       "thinking_budget": 4096
     },
+    "456118adce505f9a4048a0c7a778853ee4ebb7acb4e891ba0d9fb6a3e5d9a910": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`cd` 只有在主会话中才会延续到下一次调用，且要求命令成功执行并结束于工作目录之内。若结束位置在工作目录之外，shell 会返回起始文件夹；否则保持原来的位置。优先使用绝对路径——复合命令中的 `cd` 可能触发权限提示。Shell 状态（环境变量、函数）不会保留；用户 profile 中的别名和函数会被加载。",
+      "thinking_budget": 4096
+    },
     "4567091ba290c675e100b64012a273f4ca15a5dfe6c96a22fbc3f3bada924878": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4993,6 +5014,13 @@
       "text": "user: \"你能就这次迁移是否安全征求一下第二意见吗？\"\nassistant: <thinking>我会去问 code-reviewer 智能体——它看不到我的分析，所以能给出独立的判断。</thinking>\nAgent({\n  description: \"独立迁移审查\",\n  subagent_type: \"code-reviewer\",\n  prompt: \"审查迁移 0042_user_schema.sql 是否安全。背景：我们要向一个 50M 行的表添加一个 NOT NULL 列，现有行会使用回填默认值。我想就回填方案在并发写入下是否安全征求第二意见——我已经检查过锁定行为，但希望得到独立验证。请报告：这样做是否安全；如果不安全，具体会出什么问题？\"\n})",
       "thinking_budget": 4096
     },
+    "4b460fe17985c0b1545198e40fa6fdfd0e2778b367234020642ed4ed85d242dc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**如果 Claude 在该技能加载之前编写页面**，该技能的约定仍然适用。Claude 会为页面起一个 `<title>`，即一个两到四个词的名称，除非用户已给出名称，否则采用句首大写格式，绝不写成 \"Name: explainer\"，并将说明放在 `description` 中。Claude 在 `:root` 中将颜色定义为 token，在 `:root:not([data-theme=\"light\"])` 的保护下于 `@media (prefers-color-scheme: dark)` 中为暗色模式重新定义这些 token，并在 `:root[data-theme=\"dark\"]` 下再次定义，同时为 `body` 设置明确的背景。Claude 仅从 cdnjs.cloudflare.com（首选）、cdn.jsdelivr.net/npm/、unpkg.com、cdn.tailwindcss.com 或 code.jquery.com 加载外部脚本，仅从 Google Fonts 加载样式表，其余内容全部内联。每个脚本 URL 都指明一个至少已有两周历史的精确版本，例如 `react@18.3.1`，绝不使用 `react` 或 `react@18`；Claude 在本次对话之前知道的任何版本都足够旧。Claude 使布局在手机宽度下正常工作，两侧留有 16px 边距，页面不出现水平滚动。",
+      "thinking_budget": 4096
+    },
     "4b64e556e5cc0a372cb8f1cd0ec220c9599d324f938c77278aedd275a5a8e66f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -5311,6 +5339,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "何时使用",
+      "thinking_budget": 4096
+    },
+    "4f8984c4365affa3840699fdd352326d8b14c24154d368abf18e800d432ab88b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "设为 true 可在后台运行此命令。设置后，`timeout` 会限制该命令在后台可运行的时间，超时即被停止（默认 600000 ms，最大 7200000 ms）。如果命令需要更长时间，请拆分它，或先告知用户，用户可以通过 BASH_MAX_TIMEOUT_MS 提高上限。",
       "thinking_budget": 4096
     },
     "4f991030834dea61ccd501f3b42c2a23bd9eca54d0075167abf0996ffc3b0d89": {
@@ -12933,6 +12968,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "可服务的媒体类型；常见类型会根据已发布路径的扩展名推断，其余情况请显式传入。",
+      "thinking_budget": 4096
+    },
+    "ccb3d1206ba4effc363a643e16a128a7bf3c37f37871c9550655ab71ce247252": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "规范的多阶段模式——默认使用 pipeline，每个维度在其审查完成后立即验证：\n  export const meta = {\n    name: 'review-changes',\n    description: 'Review changed files across dimensions, verify each finding',\n    phases: [{ title: 'Review' }, { title: 'Verify' }],\n  }\n  const DIMENSIONS = [{key: 'bugs', prompt: '...'}, {key: 'perf', prompt: '...'}]\n  const results = await pipeline(\n    DIMENSIONS,\n    d => agent(d.prompt, {label: `review:${d.key}`, phase: 'Review', schema: FINDINGS_SCHEMA}),\n    // 每个审查者对应一个验证者，而非每条发现对应一个，因此发现更多并不意味着智能体更多。\n    ({findings}, d) => findings.length &&\n      agent(`Adversarially verify each: ${JSON.stringify(findings)}`, {label: `verify:${d.key}`, phase: 'Verify', schema: VERDICTS_SCHEMA})\n        .then(v => ({verdicts: v, findings}), e => ({error: e.message, findings}))\n  )\n  return results.filter(Boolean)",
       "thinking_budget": 4096
     },
     "ccbe0f0012b8866aff4fcf3e54f6d9261dceb1975c20c73e5f8e89428c8f6ac4": {
