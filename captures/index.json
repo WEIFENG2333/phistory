@@ -1,25 +1,25 @@
 {
   "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi.",
   "site": "https://phistory.cc/",
-  "updated_at": "2026-12-11T21:18:38.209023Z",
+  "updated_at": "2026-12-12T11:27:48.979775Z",
   "agents": [
     {
       "agent_id": "claude-code",
       "agent": "Claude Code",
-      "latest_version": "2.1.341",
-      "latest_published_at": "2026-12-09T18:20:46.534Z",
-      "latest_captured_at": "2026-12-11T03:46:04.266780+00:00",
-      "versions": 467,
-      "snapshots": 824
+      "latest_version": "2.1.346",
+      "latest_published_at": "2026-12-11T18:45:41.515Z",
+      "latest_captured_at": "2026-12-12T11:25:38.703852+00:00",
+      "versions": 468,
+      "snapshots": 827
     },
     {
       "agent_id": "codex",
       "agent": "Codex CLI",
-      "latest_version": "0.177.1",
-      "latest_published_at": "2026-12-11T05:58:30.233Z",
-      "latest_captured_at": "2026-12-11T21:17:39.815632+00:00",
-      "versions": 120,
-      "snapshots": 218
+      "latest_version": "0.177.3",
+      "latest_published_at": "2026-12-11T23:31:13.381Z",
+      "latest_captured_at": "2026-12-12T11:26:00.568627+00:00",
+      "versions": 121,
+      "snapshots": 221
     },
     {
       "agent_id": "dsh",
@@ -33,11 +33,11 @@
     {
       "agent_id": "antigravity",
       "agent": "Antigravity CLI",
-      "latest_version": "1.5.29",
-      "latest_published_at": "2026-12-11T06:57:01Z",
-      "latest_captured_at": "2026-12-11T21:17:47.485220+00:00",
-      "versions": 101,
-      "snapshots": 101
+      "latest_version": "1.5.30",
+      "latest_published_at": "2026-12-12T08:02:08Z",
+      "latest_captured_at": "2026-12-12T11:26:10.794301+00:00",
+      "versions": 102,
+      "snapshots": 102
     },
     {
       "agent_id": "claude-tag",
@@ -87,11 +87,11 @@
     {
       "agent_id": "openclaw",
       "agent": "OpenClaw",
-      "latest_version": "2026.12.8",
-      "latest_published_at": "2026-12-10T21:08:26.791Z",
-      "latest_captured_at": "2026-12-11T03:47:26.815376+00:00",
-      "versions": 107,
-      "snapshots": 107
+      "latest_version": "2026.12.10",
+      "latest_published_at": "2026-12-12T03:35:04.481Z",
+      "latest_captured_at": "2026-12-12T11:27:18.404649+00:00",
+      "versions": 108,
+      "snapshots": 108
     },
     {
       "agent_id": "hermes",
@@ -123,11 +123,11 @@
     {
       "agent_id": "pi",
       "agent": "Pi",
-      "latest_version": "1.9.1",
-      "latest_published_at": "2026-12-10T21:52:16.716Z",
-      "latest_captured_at": "2026-12-11T03:47:44.409464+00:00",
-      "versions": 67,
-      "snapshots": 67
+      "latest_version": "1.10.0",
+      "latest_published_at": "2026-12-11T22:25:19.042Z",
+      "latest_captured_at": "2026-12-12T11:27:48.979775+00:00",
+      "versions": 68,
+      "snapshots": 68
     },
     {
       "agent_id": "omp",
@@ -140,6 +140,70 @@
     }
   ],
   "captures": [
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.346",
+      "variant_id": "default",
+      "variant_label": "Terminal",
+      "variant_dimensions": {
+        "surface": "terminal"
+      },
+      "observed": {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "tool_count": 14,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-11T18:45:41.515Z",
+      "captured_at": "2026-12-12T11:25:38.703852+00:00",
+      "prompt": "captures/claude-code/2.1.346/variants/default/prompt.md",
+      "trace": "captures/claude-code/2.1.346/variants/default/trace.jsonl",
+      "meta": "captures/claude-code/2.1.346/variants/default/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.346",
+      "variant_id": "sdk",
+      "variant_label": "Headless (-p)",
+      "variant_dimensions": {
+        "surface": "headless"
+      },
+      "observed": {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "tool_count": 12
+      },
+      "published_at": "2026-12-11T18:45:41.515Z",
+      "captured_at": "2026-12-12T11:25:39.583886+00:00",
+      "prompt": "captures/claude-code/2.1.346/variants/sdk/prompt.md",
+      "trace": "captures/claude-code/2.1.346/variants/sdk/trace.jsonl",
+      "meta": "captures/claude-code/2.1.346/variants/sdk/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.346",
+      "variant_id": "code-mode",
+      "variant_label": "Code Mode",
+      "variant_dimensions": {
+        "surface": "terminal",
+        "mode": "code"
+      },
+      "observed": {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "tool_count": 2,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-11T18:45:41.515Z",
+      "captured_at": "2026-12-12T11:25:53.905295+00:00",
+      "prompt": "captures/claude-code/2.1.346/variants/code-mode/prompt.md",
+      "trace": "captures/claude-code/2.1.346/variants/code-mode/trace.jsonl",
+      "meta": "captures/claude-code/2.1.346/variants/code-mode/meta.json",
+      "mocked_bootstrap": true
+    },
     {
       "agent_id": "claude-code",
       "agent": "Claude Code",
@@ -17000,6 +17064,66 @@
     {
       "agent_id": "codex",
       "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {
+        "memory": "synthetic"
+      },
+      "observed": {
+        "provider": "openai-responses",
+        "model": "gpt-6.3-astra",
+        "tool_count": 12
+      },
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T11:26:00.568627+00:00",
+      "prompt": "captures/codex/0.177.3/variants/default/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/default/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/default/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-5.6",
+      "variant_label": "GPT-5.6",
+      "variant_dimensions": {
+        "model": "gpt-5.6"
+      },
+      "observed": {
+        "provider": "openai-responses",
+        "model": "gpt-5.6",
+        "tool_count": 18
+      },
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T11:26:04.614138+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-5.6/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-5.6/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-5.6/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.177.3",
+      "variant_id": "gpt-5.5",
+      "variant_label": "GPT-5.5",
+      "variant_dimensions": {
+        "model": "gpt-5.5"
+      },
+      "observed": {
+        "provider": "openai-responses",
+        "model": "gpt-5.5",
+        "tool_count": 11
+      },
+      "published_at": "2026-12-11T23:31:13.381Z",
+      "captured_at": "2026-12-12T11:26:02.767125+00:00",
+      "prompt": "captures/codex/0.177.3/variants/gpt-5.5/prompt.md",
+      "trace": "captures/codex/0.177.3/variants/gpt-5.5/trace.jsonl",
+      "meta": "captures/codex/0.177.3/variants/gpt-5.5/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
       "version": "0.177.1",
       "variant_id": "default",
       "variant_label": "Default",
@@ -23089,6 +23213,24 @@
       "prompt": "captures/dsh/0.0.1-rc.2/variants/headless/prompt.md",
       "trace": "captures/dsh/0.0.1-rc.2/variants/headless/trace.jsonl",
       "meta": "captures/dsh/0.0.1-rc.2/variants/headless/meta.json"
+    },
+    {
+      "agent_id": "antigravity",
+      "agent": "Antigravity CLI",
+      "version": "1.5.30",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "provider": "gemini",
+        "model": "MODEL_GOOGLE_GEMINI_2_5_FLASH",
+        "tool_count": 10
+      },
+      "published_at": "2026-12-12T08:02:08Z",
+      "captured_at": "2026-12-12T11:26:10.794301+00:00",
+      "prompt": "captures/antigravity/1.5.30/variants/default/prompt.md",
+      "trace": "captures/antigravity/1.5.30/variants/default/trace.jsonl",
+      "meta": "captures/antigravity/1.5.30/variants/default/meta.json"
     },
     {
       "agent_id": "antigravity",
@@ -29881,6 +30023,24 @@
     {
       "agent_id": "openclaw",
       "agent": "OpenClaw",
+      "version": "2026.12.10",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "provider": "openai-responses",
+        "model": "phistory-dummy",
+        "tool_count": 14
+      },
+      "published_at": "2026-12-12T03:35:04.481Z",
+      "captured_at": "2026-12-12T11:27:18.404649+00:00",
+      "prompt": "captures/openclaw/2026.12.10/variants/default/prompt.md",
+      "trace": "captures/openclaw/2026.12.10/variants/default/trace.jsonl",
+      "meta": "captures/openclaw/2026.12.10/variants/default/meta.json"
+    },
+    {
+      "agent_id": "openclaw",
+      "agent": "OpenClaw",
       "version": "2026.12.8",
       "variant_id": "default",
       "variant_label": "Default",
@@ -35151,6 +35311,24 @@
       "prompt": "captures/opencode/1.4.0/variants/default/prompt.md",
       "trace": "captures/opencode/1.4.0/variants/default/trace.jsonl",
       "meta": "captures/opencode/1.4.0/variants/default/meta.json"
+    },
+    {
+      "agent_id": "pi",
+      "agent": "Pi",
+      "version": "1.10.0",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "provider": "openai-responses",
+        "model": "gpt-4.1",
+        "tool_count": 4
+      },
+      "published_at": "2026-12-11T22:25:19.042Z",
+      "captured_at": "2026-12-12T11:27:48.979775+00:00",
+      "prompt": "captures/pi/1.10.0/variants/default/prompt.md",
+      "trace": "captures/pi/1.10.0/variants/default/trace.jsonl",
+      "meta": "captures/pi/1.10.0/variants/default/meta.json"
     },
     {
       "agent_id": "pi",

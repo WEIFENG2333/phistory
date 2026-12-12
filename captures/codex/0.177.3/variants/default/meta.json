@@ -1,0 +1,49 @@
+{
+  "agent_id": "codex",
+  "agent": "Codex CLI",
+  "package": "@openai/codex",
+  "version": "0.177.3",
+  "variant": {
+    "id": "default",
+    "label": "Default",
+    "dimensions": {
+      "memory": "synthetic"
+    }
+  },
+  "requested": {
+    "memory": "synthetic"
+  },
+  "observed": {
+    "provider": "openai-responses",
+    "model": "gpt-6.3-astra",
+    "tool_count": 12
+  },
+  "published_at": "2026-12-11T23:31:13.381Z",
+  "tarball_url": "https://registry.npmjs.org/@openai/codex/-/codex-0.177.3.tgz",
+  "binary_version": "codex-cli 0.177.3",
+  "captured_at": "2026-12-12T11:26:00.568627+00:00",
+  "tap_client": "codex",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "duration_seconds": 6.034,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "codex",
+    "--no-yolo",
+    "--export-prompt",
+    ".tap/tap-export.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--",
+    "exec",
+    "Reply with one short sentence.",
+    "--skip-git-repo-check",
+    "--json"
+  ]
+}
