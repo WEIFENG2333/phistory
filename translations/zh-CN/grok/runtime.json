@@ -2332,6 +2332,13 @@
       "text": "要移除的计划任务的 ID。可从 scheduler_create 或 scheduler_list 获取。",
       "thinking_budget": 4096
     },
+    "2ffe4272b12d5934858857c1af57665c1395b893c93050a2cae5f26805479e09": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期：2026 年 12 月 13 日，星期日",
+      "thinking_budget": 4096
+    },
     "3047f0b1a9ec985c0ff8186401791ac09061c796e63a6eb01855533f25ab18a0": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2715,6 +2722,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "破坏性操作，例如删除文件或分支、删除数据库表、终止进程、`rm -rf`、丢弃未提交的工作",
+      "thinking_budget": 4096
+    },
+    "38fdf05fb181ca153b97079a04446fc752369a538ebe86239a22bcf48fa5579f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "终端文件夹：$PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-myxnhcca/terminals",
       "thinking_budget": 4096
     },
     "390d8ab0556d1a52d1d4788212bee839f2560429eabc9b1cd90367c758ddde44": {
@@ -7271,6 +7285,13 @@
       "text": "这是代码引用唯一可接受的格式。该格式为 ```startLine:endLine:filepath，其中 startLine 和 endLine 为行号。",
       "thinking_budget": 4096
     },
+    "9ac70bc943d6ce23d8a87e768f75d7ed60c22d3d3daa1c91e71513fcbf7fd1d0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "智能体对话记录（过往聊天）保存在 $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-myxnhcca/agent-transcripts 中。这些文件的名称形如 <uuid>.jsonl；向用户引用父级聊天记录时，使用 [<title for chat <=6 words>](<uuid excluding .jsonl>) 的格式。不要讨论文件夹结构。",
+      "thinking_budget": 4096
+    },
     "9afa4ecd55d6aba742647782d46b1a76499c84b9f960957e6d93c4a48075f72c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7304,6 +7325,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "用户：\"我们可以开始做搜索功能吗？",
+      "thinking_budget": 4096
+    },
+    "9bb96b2984365fb604a7a513c8343bf5edccb672c818b617ef3c48bd5d2ef11f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "示例：如果今天是 2026-12-13，用户要求提供 \"latest React docs\"，请搜索 \"React documentation 2026\"，而不是 \"React documentation 2025\"",
       "thinking_budget": 4096
     },
     "9bbd45824f6cee52f0652c225e54df20fd2e0ac6d528c2884fbb9bec74882a68": {

@@ -4029,6 +4029,13 @@
       "text": "优先更新现有文件而非新建文件。以用户身份审查。",
       "thinking_budget": 4096
     },
+    "46ea7b418828e9dbeed000ef9253512e5ec9b2f81aa5f71ef54d168c79f69b64": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天：2026-12-13；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "46fce15fd710de84f76fb4e9ef21d2579b571b22f519fbfacf705a18688a1a85": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -14206,6 +14213,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "格式必须符合请求；行文简洁；证据、验证、阻塞细节完整。",
+      "thinking_budget": 4096
+    },
+    "fd4a50d4638a81b4e2d2f200ef3791d27ba11c64ebb6d520057176559c58d277": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "git:// 概览（HEAD、工作树、分支、标签、提交）；git://status（工作树桶）；git://log[/<rev>|<a..b>]（?limit=&path=&grep=）；git://diff[/staged|/unstaged|<base>|<a..b>|<a…b>] 和 git://commit/<rev>（?stat=1&path=，超过 64 KiB 的补丁会溢出到 local://<N>.log）；git://branch/<name>；git://tag/<name>；git://show/<rev>:<path>（某个修订版本下的文件或目录，路径相对于仓库根目录）。",
       "thinking_budget": 4096
     },
     "fd77a142d8722b4656d327d3f869b17c7f7ef9d37ebaac650744efc5d42bf861": {
