@@ -2347,6 +2347,13 @@
       "text": "带 `name` 的 **`wait`** 会阻塞，直到就绪/退出/`pattern` 或 `timeout`（秒）为止。",
       "thinking_budget": 4096
     },
+    "28569bd37267175d22256d87b77457e2c45fa0db30cf9f561cf28922c4648ce5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-14；当前工作目录为 '$PHISTORY_WORKSPACE'。请勿在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "285e6f37a0d94156c9431cc459c649fd67bbb4f43872282aa9badadcdffb2cad": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

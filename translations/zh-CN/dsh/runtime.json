@@ -423,6 +423,13 @@
       "text": "由 cordis_define 返回的稳定 Plugin ID。",
       "thinking_budget": 4096
     },
+    "20609d9a6924989c2d5873b967b41c0b6e6a2d413741b737386272e5c2e02661": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用一个补丁创建、更新、删除或移动 UTF-8 文本文件；当改动跨越多个文件或多个分散区域时，优先使用它而不是多次 edit 调用。",
+      "thinking_budget": 4096
+    },
     "20790daa2a48fd61d96576f663921ac9139df527f743c3cdcd11386364f7cb80": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -498,6 +505,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "要停止的稳定动态 Plugin ID。",
+      "thinking_budget": 4096
+    },
+    "24252795bf8d15f13ad5ff560dba5380fb3f8500b6724d4ed3e9c544a591c46e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "无参数列表中的提供商 id。",
       "thinking_budget": 4096
     },
     "24ac2a833897232439e82b34e3bf2323ae65e8c3b67ea26b668732c0761d4e51": {
@@ -597,6 +611,13 @@
       "text": "工具调用失败时，返回的 Promise 会以 `ToolCallError` 为原因被拒绝；其中 `toolName` 标识失败的工具，`message` 是供人阅读的错误信息——使用 `try/catch` 捕获并处理该错误后继续。",
       "thinking_budget": 4096
     },
+    "2b22959eda86d1e08553da703d3241f475f5e9e2180d594f8441b629c9c29090": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "以 `await tools.name(args)` 的方式调用工具——对特殊名称使用带引号的访问方式：`tools[\"my-tool\"](args)`。每次调用都会解析为其声明的值，该值可能是 Image。工具参数必须是无损的 JSON。",
+      "thinking_budget": 4096
+    },
     "2b7528952213a6209b7c060c5d33244617380e93f19119f84e190f557e31b25b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -618,11 +639,25 @@
       "text": "阻塞，直到作业达到终态或超时到期。超时的等待返回 [status: running]，并让作业继续存活。",
       "thinking_budget": 4096
     },
+    "2c989bae23689563e8354f07e64caa87607f851fe189d7a32d1dc9e9d914e529": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "列出你的整棵子智能体树：根智能体和所有可达的可继续后代，包括你自己。共享容量显示为 运行中/上限；容量受限时不要再派生更多智能体。各行包含名称、描述和状态。后代的名称是从根到它的路径，例如 reviewer/checker。你可以向子智能体树中的任何其他智能体发消息。running 表示它正在工作；inactive 表示当前没有轮次在执行；它不代表任务完成、成功或失败。corrupt、unsupported 或 unavailable 表示该行自身的后代无法读取；该行本身仍是可发消息的成员。只要你仍处于活跃状态，直接子级完成时你会收到通知；无需不断检查其状态。使用 send_message 继续对话。",
+      "thinking_budget": 4096
+    },
     "2cf05c55b03321533646823e7d7b707faff8b6607519243aee0bd7a13cd8f96b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "在继续之前需要确认、选择或缺失信息时，向用户提出简明的问题。发送一个或多个问题，每个问题带有一个稳定的 id，该 id 会在回答中回显。",
+      "thinking_budget": 4096
+    },
+    "2d1f09deca196e3c0ef33ebe8a79ca0ff98de85c2b87e160a6010d635ddf2a12": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "推理力度 id；需要 `provider` 和 `model`。省略则使用该模型的默认力度。",
       "thinking_budget": 4096
     },
     "2d21cf2293bb3795512394438094949a6a38af0435d1fb29016ad3185ae1b8c7": {
@@ -812,6 +847,20 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "nextPackageId 是正在等待批准、正在尝试、等待 Client 激活或最近一次失败的目标。",
+      "thinking_budget": 4096
+    },
+    "3a215bea865d4720afe82d6e18fb912001f677e4c6011c438f63b6e5402ad7ee": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "消息 4 · 用户 · system-reminder",
+      "thinking_budget": 4096
+    },
+    "3a34cf4029ebb3f6fecfafe3de14cc03f9598e57b71d1d8a3a4e9dc9f7ca1ecc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮、第 1 步时采样的时间：2026-12-14T08:11:35+00:00[UTC]\n本次请求的浏览器时区：不可用。请让用户澄清未另加限定的日期和时间。\n自上一条模型可见消息以来经过的时间：不可用。",
       "thinking_budget": 4096
     },
     "3b5da6554a8c9c2acbeb633acd3e90c46c84aa6d1f670b940d67c0900dcac987": {
@@ -1056,6 +1105,13 @@
       "text": "使用 read 工具——而不是 cat 之类的 shell 命令——来查看文本文件。结果包含行号。使用 offset 和 limit 继续读取大文件。",
       "thinking_budget": 4096
     },
+    "4a0178a5d1670b2d76f954bf6edf5aa0b599067aa5021a8fbf9119b890e6f494": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`run_code` 接受两个必填参数：`code`，要执行的程序；`description`，对程序功能的简短概述。下面的声明是该程序的 SDK 绑定。声明并不会使其名称成为可直接调用的工具；只有作为单独工具 schema 提供的名称才能被直接调用。当没有单独提供 `bash` schema 时，在 `run_code` 内部调用已声明的 `bash` 绑定：",
+      "thinking_budget": 4096
+    },
     "4a5868f5ecf521534eb3a9bf36cd3cc67935b06afa607f6d710c90e8f73f6f69": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -1088,6 +1144,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "不要使用 TypeScript 类型、as、装饰器、import、require 或 JSX。",
+      "thinking_budget": 4096
+    },
+    "4c38b7b3fb3c10922acafa397d5232d2e486cea8a8eaee43df7386ff13cd549a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "提供者平台。",
       "thinking_budget": 4096
     },
     "4c56b30bedea1e9bc9031adfd43b35eaf91a1aa6330b39c28a05edab03cf2c47": {
@@ -1263,6 +1326,13 @@
       "text": "请将长时间运行的命令放在后台运行，例如 'sleep 10 &'，或在后台启动服务器。",
       "thinking_budget": 4096
     },
+    "55cfb7addacd215623c362efcf73396197c2dd86fd4218e8e432a7501fae45b0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`dsh-upgrade-plugin`：在 DSH 升级后已安装的 DSH 插件停止加载时使用，或在被要求查找、修复、重新启用、升级 profile 插件，或检查 profile 插件与正在运行的 DSH 版本的兼容性时使用。",
+      "thinking_budget": 4096
+    },
     "55e36d28f59ab3642bed616eac7e90cd0c1c56bc5eb1f2c81226d54a9bd9832a": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1282,6 +1352,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "Host 和 Client 通过 Package 私有的 JSON 方法通信：Host 使用 harness.handle(method, handler)，Client 使用 host.call(method, args)。方向为 Client→Host，只有无损的 JSON 才能通过。",
+      "thinking_budget": 4096
+    },
+    "56d4228daeed33426a6ee24a61803c7af6c995d04f15288429ff52096741e6b3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮、第 1 步时采样的时间：2026-12-14T08:11:40+00:00[UTC]\n本次请求的浏览器时区：不可用。请让用户澄清未另加限定的日期和时间。\n自上一条模型可见消息以来经过的时间：不可用。",
       "thinking_budget": 4096
     },
     "56f4c821f7d4cb5433447c7fca40ef02e7c4222396dc944feb060c273880afa9": {
@@ -1679,6 +1756,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "在准备第 1 轮第 1 步时采样的时间：2026-10-19T11:10:21+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
+      "thinking_budget": 4096
+    },
+    "70c6e6b46e74c55e0125fc2b91d7b8646bb8e89a03d4386cbaecd6d4a8d11733": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "子智能体的 LLM 提供商 id。仅当任务需要特定模型时，才通过 `model` 设置它。使用 `list_subagent_models` 列出的提供商 id。",
       "thinking_budget": 4096
     },
     "7140c6c2b529fe739fd0214fff3c42f9443131b629a09b478c37249e139045ae": {
@@ -2305,6 +2389,13 @@
       "text": "你正在通过位于 http://127.0.0.1:$PHISTORY_PORT 的 DeepSeek Harness Web GUI 与用户交互。当用户提到 \"this page\"、\"this GUI\" 或 \"this app\" 而没有指名其他目标时，指的就是这个 GUI。浏览器不提供隐式的 DOM、路由或截图上下文。client-plugin 的 HMR 接收器处于活动状态，但只有当 `pnpm run dev:web` 也从这份源码运行、负责重新构建其打包产物时，client-plugin 的更改才能在不刷新页面的情况下重新加载；在承诺自动更新之前，先确认该监听进程正在运行。其他所有更改——apps/web 外壳和普通包——都需要重新构建受影响的 Web 产物，并在页面刷新后验证这个现有 URL。启动另一个服务器不会更新此 GUI。apps/web 的 Vite 入口构建的是外壳，但不是独立应用，因为只有 dsh web 会注入 window.__DSH_BOOT__。除非用户要求，否则不要启动替代服务器；如果确有需要，请使用受管理的后台任务并验证其确切 URL。",
       "thinking_budget": 4096
     },
+    "a4df14414e647c6e197899fa0e142e64cb8683d6a0765f0ffdb77c45a7562a33": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "准备第 1 轮、第 1 步时采样的时间：2026-12-14T08:11:49+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
+      "thinking_budget": 4096
+    },
     "a4fd538aae3212e75a2ad4a29ec9445ff5932f5e4eef706216698a49744e4208": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2317,6 +2408,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "Client 运行在浏览器页面中，适用于主题、布局、当前页面状态、Tool 卡片和 Slot UI。",
+      "thinking_budget": 4096
+    },
+    "a56b21cf8a8b498f53471873cb7ce878a976843be337b44b7d65f3a3dd221ddb": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "准备第 1 轮、第 1 步时采样的时间：2026-12-14T08:11:43+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
       "thinking_budget": 4096
     },
     "a69fe607e30f8d0f658b5cb6354ea2f0f830d048b38171dbaa35447a05807d96": {
@@ -2420,6 +2518,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "创建一个持久化的目标，使本会话在自动延续轮次之间持续工作。当用户的直接请求是一个长期运行的目标时使用它，即使用户没有说 \"goal\"；不用于单轮工作。",
+      "thinking_budget": 4096
+    },
+    "abc5837d4ce16219c6d6406628ae1b1c893ad8633f151a48ff402b6fd2dbcb32": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "与该方法输入 schema 匹配的参数。",
       "thinking_budget": 4096
     },
     "ac9e1e4472397d4daf695031b69edd0a5f98f08f7ffc084b6b521e8f429b4fca": {
@@ -2624,6 +2729,13 @@
       "text": "对自动延续轮数的可选正安全整数上限。",
       "thinking_budget": 4096
     },
+    "ba5f38d31ff5bd07dd9f25936050afbde0811febe93417d23c69800cb52dee4f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`official-plugins`：当用户询问如何在此应用中做某事、它能否做到，或表示某项能力缺失或应当改变时，检查 DSH 的插件：输入、思考或标题显示、会话搜索、终端、工作树、桌面控制、自动化、访问、审批、徽章或签名、插件来源；或任务需要飞书、企业微信、钉钉、腾讯会议、Notion、腾讯文档或 Linear。不包括开发 DSH 的请求，即使在其仓库中也是如此：读取文件前先加载。不适用于其他任务或引用的愿望。",
+      "thinking_budget": 4096
+    },
     "bbefa576741a75450595f440457445cca695fbc77284c8a993c799e06e2d4bb4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2693,6 +2805,13 @@
       "text": "用主动语态清晰、简洁地描述该命令的作用，5-10 个词（显示在 UI 中）。示例：\"ls\" → \"List files in current directory\"；\"git status\" → \"Show working tree status\"；\"npm install\" → \"Install package dependencies\"。",
       "thinking_budget": 4096
     },
+    "c1f044e70a92b64889beeb4b84f49c805fe49238f49093d280b1ccaaade82e37": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "优先在最终回复中展示主要结果，并附上简要说明。当图像有助于解释或对比时，使用 ![Description](</absolute/path/to/image.png>)。在引用图像或列出文件时，使用 [Description](</absolute/path/to/image.png>)。将 Markdown 中的文件目标用尖括号括起来，尤其是包含空格的路径。不要仅为列出已编辑的源文件而调用 present，也不要运行命令来检查是否会出现 diff 视图。当单独访问对用户有帮助时，使用 present 发布完整的交付物，包括图像、Office 文档、电子表格和幻灯片。支持文件卡片的主机可以通过预览和打开操作展示所呈现的文件。避免重复已在内联中展示的结果，除非单独的卡片能增加有用的访问方式。在命令、配置表达式和代码块之外，将每一处对现有文件的提及（包括重复提及和表格中的提及）链接到其绝对路径；已知行号时，在目标末尾追加 #L24 或 #L24-L30。使用文件名或清晰的别名作为标签，只添加足以区分文件的父目录；不要把完整路径放进标签。默认只用名称；当精确位置重要时，追加 :24 或 :24–30，行号后缀中不带 # 或 L。",
+      "thinking_budget": 4096
+    },
     "c24f1937ca536ec81d9cf1f79f761cc1a2dba3a0eace13517309796ce3f1b094": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2749,6 +2868,13 @@
       "text": "Services、Events、Tools、处理程序、定时器、Slots、样式和主题覆盖都必须属于当前 Fiber。",
       "thinking_budget": 4096
     },
+    "c76c979bd64e8fe595292a6a92e0034a4af93de6cf8516b6f8dc9463af094ff6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "来自该目录的方法名。",
+      "thinking_budget": 4096
+    },
     "c7df290af6a389a48d89f0be577a1b39caf3ad1a28cea0a12fefaf0434b017b0": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2795,6 +2921,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "当 `path` 指向文件时，`view` 命令的可选参数。如果省略或为 null，则显示整个文件。如果提供该参数，则按指定的行号范围显示文件，例如 [11, 12] 将显示第 11 行和第 12 行。行号从 1 开始计数。设置 `[start_line, -1]` 时，将显示从 `start_line` 到文件末尾的所有行。",
+      "thinking_budget": 4096
+    },
+    "caa848e9f972d0573b69031044d0c5d35885ca23d7cf64199b0227db8c65cae0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "列出当前配置文件中的插件或捆绑包，启用或禁用它们，安装捆绑包，或移除已安装的捆绑包。每个操作都需要 danger-full-access 权限，或需要针对本次调用的批准。批准不会改变会话的权限模式。更改会影响此配置文件中的每个会话。先列出以获取准确的标识符。安装软件包时可以执行允许的构建脚本。更改结果中的 application 字段是权威依据：applied 表示更改已生效，无需重启；任何其他值都带有 nextStep，说明接下来要做什么或要告知用户什么。未满足的 DSH 版本要求（engines.dsh，否则为 DSH 的对等依赖）会阻止安装和激活。版本豁免有引发崩溃和数据丢失的风险：授予豁免前，应警告用户并就确切的插件和运行时版本获得明确许可。",
       "thinking_budget": 4096
     },
     "cace5f1da2e540347b83e2e494f38e0bb3749a405c1328e28dac629c51c48f34": {
@@ -2938,6 +3071,13 @@
       "text": "将一项自包含的任务委托给子智能体（在自身上下文中工作的独立智能体），以分担专注而独立的工作——调研、限定范围的实现、一项分析——从而不消耗本对话的上下文。子智能体返回其结果，而非中间步骤。它默认在后台运行，并返回一个子智能体 id，你可以用 `send_message` 继续操作；运行结束时你会收到通知。",
       "thinking_budget": 4096
     },
+    "d2591be070aa50470466139b94098e9df58df4a91dc939c8506631b9e26a913d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要执行的 TypeScript 程序，遵循本工具的执行说明。",
+      "thinking_budget": 4096
+    },
     "d2705030df238e4db200f68bb60153a6150d9cadfd65b9af8b25b95ed5f1da7b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2957,6 +3097,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "你的工作目录是 $PHISTORY_WORKSPACE。",
+      "thinking_budget": 4096
+    },
+    "d59fbd315ba0bed53c1cc81dccb02a7e3e170a1560ddb8419b2838741472b380": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "补丁文本：以 *** Begin Patch 开头，以 *** End Patch 结尾。使用 *** Add File: path 添加带 + 的行；使用 *** Update File: path，后面可选 *** Move to: path，并带 @@ 或 @@ 上下文行、以空格为前缀的上下文行、+ 添加行或 - 删除行；*** End of File 把最后一个 hunk 锚定到文件末尾。使用 *** Delete File: path 进行删除。路径相对于会话工作目录。",
       "thinking_budget": 4096
     },
     "d5d3ce940adc65c122f495c1d8bb3f13b3a4fdbb83c4259d82c40db835fc10a6": {
@@ -3008,6 +3155,13 @@
       "text": "如果用户点名了某个技能，或任务明显符合某项技能的描述，请在执行任务操作之前，使用确切的技能名称调用 `skill` 工具。加载所有适用的技能，然后遵循其完整指令。本目录仅包含摘要；在技能加载之前，不要推断或遵循其指令。\n用户也可以直接调用技能；此时其 <skill_content> 块会出现在本对话中。请遵循它，并且不要为该技能再次调用 `skill` 工具。",
       "thinking_budget": 4096
     },
+    "db4800640ab1d6cc7841c2d6b89d213c3ccbaf1f0da4c5c5dc73c5a9424167aa": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对于跨多个文件或分散区域的修改，优先使用 apply_patch 而不是单独的编辑调用。为每个 hunk 提供足够的周围上下文行，使其在当前文件中只匹配一处。整个补丁会先接受检查（语法、hunk 匹配、缺失文件），被拒绝的补丁不会更改任何内容；一旦开始应用，各操作会按顺序执行，在首次失败处停止，且不会回滚，因此需要重试时，请先重新读取受影响的文件。",
+      "thinking_budget": 4096
+    },
     "db5187dcdca59c1c33cc0718b3fc5fee6354f8a03db87b8af93df40eaf2a3c4e": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3049,6 +3203,13 @@
       "text": "cordis_inspect_self：检查当前 Session 的 Plugins、Packages、版本指针、源码和诊断信息。只有同时指定 pluginId 和 packageId 时才会返回源码。",
       "thinking_budget": 4096
     },
+    "dddbd921d592ae68217bfbabd2dff4c8071c16ab944593306eab454ce0575e39": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "直接检查工具结果会显示该工具调用返回的文本；例如，`inspect(await tools.read({ file_path: 'README.md' }))` 会打印其带行号的内容。",
+      "thinking_budget": 4096
+    },
     "de15a277f3b6051996b962ea5a3057492d15ccb586cf4c753f1d825748eec7ba": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3070,11 +3231,25 @@
       "text": "就地修改提醒并保留其 id。提供新的标题、提示词或最多一个定时参数；省略的字段保留其已存储的值。要更改相对延迟，请创建新的提醒。",
       "thinking_budget": 4096
     },
+    "e1884a8b3b140c92187835afbea186fd8666cb341497dc63a19090fdf3321d4c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "使用 `inspect(...values)` 展示选定的值和图像；其他所有中间结果都不会进入对话，因此只提取你需要的部分。",
+      "thinking_budget": 4096
+    },
     "e2ad8d16b112284871b04c27bca73caee1fb32a523d9ba45f22f05d4faf85d9a": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "新的提醒内容。",
+      "thinking_budget": 4096
+    },
+    "e2d06aa18f0c592edf00848e93cd092c6a1841d4deff280a95cc60bbb68abf03": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`office`：创建、读取、编辑和校验 Word、PowerPoint 和 Excel 文件；渲染 Office 文件和 PDF；进行转换或重新计算。先加载它以启用 document_render、document_convert、document_recalculate。",
       "thinking_budget": 4096
     },
     "e2e912187adf21c16b663545bda702d352178a10962072077afad55d9696932a": {
@@ -3189,6 +3364,13 @@
       "text": "子级 LLM 提供商 id。",
       "thinking_budget": 4096
     },
+    "e85f03c5d8a9ad359d0fa15942b999fe3c905b13ebd6638cfdd19a90ca461b54": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`personalized-pages`：当用户要求在此应用中获得页面、标签页、面板、工具或界面（即使只是一次性使用）、想要保留、日后重访或更新的内容、会在你的答复中持续更改数据，或想要此应用自身数据（会话、任务、日志、工作区）的实时视图时，规划一个可选页面或小工具。在读取任何文件或源代码之前先加载它；其中说明了如何提交提案。不适用于所请求的文件或代码、普通答复、现有功能问题、引用的愿望或已婉拒的提议。",
+      "thinking_budget": 4096
+    },
     "e87b64855877a36e2619f8d13172c6c4bc2df86e7ced9b9cbe3b6f323453beae": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3228,6 +3410,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "你是由 DeepSeek Harness 驱动的 AI 智能体。",
+      "thinking_budget": 4096
+    },
+    "eb7790d088d5ef1f56fdffe32536ac9764c526ef34459fa111ca2af6b16a8724": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "来自该目录的提供者 ID。",
       "thinking_budget": 4096
     },
     "eb8fa055f2ae197f3948158b63ade160ccccf224c8ff4b90170223ff368aff4d": {
@@ -3286,6 +3475,13 @@
       "text": "异步结果与恢复",
       "thinking_budget": 4096
     },
+    "f1f7c7732fdf0caefba108b7521fb9b6696ab0bd786dd273de5625e05f15f030": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "把使用 `subagent` 或 `subagent_fork` 的各个独立委派放在同一条助手消息中一起启动，并在它们运行期间继续做有用的工作。所有子智能体的并发上限为 8。当只剩下等待它们的结果时，结束你的回合，而不是休眠或轮询；下一个结果会开启新的回合。在给用户最终答复之前，先收集完成任务所需的子智能体结果。",
+      "thinking_budget": 4096
+    },
     "f24ec6c38d9fd010562bda8d701311e5e8fe6b9a501bae5fdfc6f2857cb6dcb1": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3312,6 +3508,20 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "运行时上下文给出了 DeepSeek Harness 实现的 checkout。checkout 位置与当前工作目录是两个独立的值，可能不同；绝不要从 checkout 路径推断工作目录。使用 pwd 确定当前工作目录。此 checkout 仅用于查看或扩展 DSH 本身。",
+      "thinking_budget": 4096
+    },
+    "f34df9311776ee9dd358cb8c9d095dbb25d7b931a615a8fd05c432331872c94c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在编写或配置插件之前先检查运行时 API。省略 query 可发现提供者、方法和输入 schema；然后从该目录中查询确切条目。只读：不能调用业务 Service 方法，也不能修改运行时。客户端查询需要已连接的页面。",
+      "thinking_budget": 4096
+    },
+    "f3e33af58ec6c477a17992646ff6f610ee1f4f5b5288224d8b88e57c8eecf2c1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "针对可用工具执行一个 TypeScript 程序。接受两个必填参数：`code`，要执行的程序；`description`，对程序功能的简短概述。按照系统提示词中的声明，以 `await tools.name(args)` 的方式调用工具。使用 inspect(...values) 展示选定的文本和图像。程序由 TypeScript REPL 语句组成；仅接受可擦除语法，不允许 enum 或 namespace。类型标注仅供参考。支持顶层声明和 await；不支持顶层 return。使用 inspect(...values) 显示输出。不要使用 console。仅对反斜杠必须保持原样的短文本（如正则表达式）使用模板字符串的 raw 形式；其他文本，尤其是文件内容和命令，写成普通字符串。文件内容写成带引号的字符串数组，每行一个字符串，再用换行符连接；绝不要写成一个模板字符串。程序在严格模式下运行：给未声明的名称赋值会抛出异常，因此有意创建全局变量时请使用 globalThis；eval 和 new Function 不可用。变量、函数和导入的模块会在多次调用之间为该智能体保留在内存中。每次调用在各自独立的顶层作用域中运行一个程序。程序的顶层 let、const、var、class 和 function 声明，以及它从较早程序接收到的名称，会被复制到后续程序的顶层作用域：后续程序收到的是这些变量的副本而非引用，因此它们持有的对象仍然是共享的。在同一个程序中，要么使用复制来的名称，要么重新声明它；不要既声明一个名称又使用它的复制值。给复制来的名称赋值（即使是声明为 const 的名称），只会更改本程序的副本，后续程序接收到的正是这个副本。不要在块内声明 var；块级 var 会改变后续程序复制的值。较早程序中的函数和仍在运行的代码保留其捕获的值，它们之后做出的赋值不会被复制；请把共享的可变状态保存在对象中。如果程序在某个已有名称的声明完成之前失败，后续程序保留该名称较早的值。模块使用 await import(...)；require 和 module 不可用。相对导入说明符从本环境第一个程序的工作目录解析，而 process.cwd() 和相对文件路径则跟随每个程序各自的工作目录。直接文件系统访问遵循环境启动时的沙箱策略；process.env 初始为空。超时和取消的结果会说明保留的变量是被保留还是被清除。重启、沙箱变更或进程失败会将它们清除。请重新创建缺失的变量和资源；对话历史不会恢复状态。较早的修改和工具效果不会回滚。已批准的沙箱提权使用一个全新环境，并在之后丢弃其中的变量。在程序结束前等待工具和清理操作完成；未完成的工具会 reject。完成、超时或取消之后，新的工具调用会被拒绝，已捕获的输出会被丢弃；后台工作仍可能改变状态。在程序结束前等待子进程完成；原始输出归属于当前活跃的求值。每个程序从会话的当前目录启动。运行中的程序保持其初始目录。沙箱提权仅批准该完整程序的一次执行。嵌套工具保留各自的策略和批准。仅在出现被拒绝的证据后才请求更宽的权限。较早的效果可能已经完成：在显式重试之前先检查它们。程序绝不会自动重放。",
       "thinking_budget": 4096
     },
     "f43166055de2a298c5c6224b28766a1655f28caa186f25a0d630bb74487bc538": {
@@ -3367,6 +3577,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "以毫秒为单位的正数耗时预算，包括嵌套的工具调用和审批等待。默认 120000；上限为 600000。零不会禁用截止时间。",
+      "thinking_budget": 4096
+    },
+    "f94f1c08083aa2ba11131318c615eef2b76aff04305f7f1a701112b54f91b243": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "查看可用于显式选择子智能体模型的途径。无参数：已授权的提供商。`provider`：该提供商已授权的模型。`provider` + `model`：该模型及其推理力度。",
       "thinking_budget": 4096
     },
     "f97933370c76092578e2e8a88a8fd19c62cd10cdaacbbc5432d8f1506defcf80": {
