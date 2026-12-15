@@ -1964,6 +1964,13 @@
       "text": "使用 write 工具创建文件或完全替换文件内容。现有文件会被覆盖，因此先读取现有文件（默认的 fs-observation-policy 有此要求），进行有针对性的更改时优先使用 edit。",
       "thinking_budget": 4096
     },
+    "7defc1582f5315fd9b7141e2ba7e29948a6b7b6853957a027f1589c8196cc9a0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-15T05:35:05+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未另行限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
+      "thinking_budget": 4096
+    },
     "7e09c780ba3296593b5f11ceb7258d6072f07b4878d546ad9da82a9306ffa919": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2073,6 +2080,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "1–4 个搜索查询；其结果会被合并。",
+      "thinking_budget": 4096
+    },
+    "8ca21571457a14ed8ae11ba8c9b449a26ae04cf9ea6659fd372bf8b5f3b721db": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-15T05:34:58+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未另行限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
       "thinking_budget": 4096
     },
     "8cc6e70082191a4c8dc7dcede8ce492bcbc38692603d494e314f88446e45a4e2": {
@@ -2576,6 +2590,13 @@
       "text": "一个 glob 过滤器，用于指定要搜索哪些文件（例如 \"*.ts\"、\"*.{js,jsx}\"）。不是列表；不支持取反。",
       "thinking_budget": 4096
     },
+    "ae83377af1da49eee39e838d3a186d4a99184ad204a17fe99da154dd3bc60cf3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-15T05:35:17+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未另行限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
+      "thinking_budget": 4096
+    },
     "af24f8cbb2b246562bb2fc812b6c32f455e2b9889f9754748c711d4a92e5cf4b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2900,6 +2921,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "用用户语言写成的简洁任务名称，最多 120 个字符。只命名核心动作和对象；保留必要的目标标识符，如 PR 号和分支名。不要包含执行频率（如每天、每小时）、计划的日期/时间、时区、任务状态或配置与执行细节（如只读模式、profile 标签过滤器），即使它们嵌在所请求的或现有的标题中也不要写入。不要附加括号备注。把调度信息放在时间参数中，把执行指令放在 prompt 中。",
+      "thinking_budget": 4096
+    },
+    "c9cc3faa130ce4b609d95e6f65bef5963558c04d2fa96134ea074e5f47c0ff58": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-15T05:35:10+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未另行限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
       "thinking_budget": 4096
     },
     "ca409d5fca1195aeec029e3bd6c8792f201849609a89efacb6199a2daf8ec466": {
