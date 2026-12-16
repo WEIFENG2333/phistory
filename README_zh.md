@@ -8,7 +8,7 @@ Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Buil
 
 **从这里开始：** [phistory.cc](https://phistory.cc/)
 
-> 每小时自动检查新版本，归档最近更新于 **2026-12-16 12:53 UTC**。
+> 每小时自动检查新版本，归档最近更新于 **2026-12-16 21:54 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,11 +73,11 @@ python -m http.server --directory .phistory-cache/site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-16 12:53 UTC
+最近抓取更新：2026-12-16 21:54 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
-| Claude Code | [2.1.348 - 2026-12-15](captures/claude-code/2.1.348/variants/default/prompt.md) | 470 | 833 | 2026-12-16 01:29 UTC |
+| Claude Code | [2.1.350 - 2026-12-16](captures/claude-code/2.1.350/variants/default/prompt.md) | 471 | 836 | 2026-12-16 21:54 UTC |
 | Codex CLI | [0.178.0 - 2026-12-15](captures/codex/0.178.0/variants/default/prompt.md) | 123 | 227 | 2026-12-16 01:29 UTC |
 | DeepSeek Harness | [0.3.0-rc.3 - 2026-12-16](captures/dsh/0.3.0-rc.3/variants/default/prompt.md) | 20 | 111 | 2026-12-16 12:51 UTC |
 | Antigravity CLI | [1.5.32 - 2026-12-16](captures/antigravity/1.5.32/variants/default/prompt.md) | 104 | 104 | 2026-12-16 12:52 UTC |

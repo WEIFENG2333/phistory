@@ -4,6 +4,9 @@ Full generated index of archived prompt snapshots. The short project overview li
 
 | Agent | Version | Variant | Published | Captured | Snapshot | Trace |
 | --- | --- | --- | --- | --- | --- | --- |
+| Claude Code | `2.1.350` | `default` | 2026-12-16 19:16 UTC | 2026-12-16 21:54 UTC | [claude-code 2.1.350 [default], published 2026-12-16 19:16 UTC](../captures/claude-code/2.1.350/variants/default/prompt.md) | [trace.jsonl](../captures/claude-code/2.1.350/variants/default/trace.jsonl) |
+| Claude Code | `2.1.350` | `sdk` | 2026-12-16 19:16 UTC | 2026-12-16 21:54 UTC | [claude-code 2.1.350 [sdk], published 2026-12-16 19:16 UTC](../captures/claude-code/2.1.350/variants/sdk/prompt.md) | [trace.jsonl](../captures/claude-code/2.1.350/variants/sdk/trace.jsonl) |
+| Claude Code | `2.1.350` | `code-mode` | 2026-12-16 19:16 UTC | 2026-12-16 21:54 UTC | [claude-code 2.1.350 [code-mode], published 2026-12-16 19:16 UTC](../captures/claude-code/2.1.350/variants/code-mode/prompt.md) | [trace.jsonl](../captures/claude-code/2.1.350/variants/code-mode/trace.jsonl) |
 | Claude Code | `2.1.348` | `default` | 2026-12-15 17:10 UTC | 2026-12-16 01:29 UTC | [claude-code 2.1.348 [default], published 2026-12-15 17:10 UTC](../captures/claude-code/2.1.348/variants/default/prompt.md) | [trace.jsonl](../captures/claude-code/2.1.348/variants/default/trace.jsonl) |
 | Claude Code | `2.1.348` | `sdk` | 2026-12-15 17:10 UTC | 2026-12-16 01:29 UTC | [claude-code 2.1.348 [sdk], published 2026-12-15 17:10 UTC](../captures/claude-code/2.1.348/variants/sdk/prompt.md) | [trace.jsonl](../captures/claude-code/2.1.348/variants/sdk/trace.jsonl) |
 | Claude Code | `2.1.348` | `code-mode` | 2026-12-15 17:10 UTC | 2026-12-16 01:29 UTC | [claude-code 2.1.348 [code-mode], published 2026-12-15 17:10 UTC](../captures/claude-code/2.1.348/variants/code-mode/prompt.md) | [trace.jsonl](../captures/claude-code/2.1.348/variants/code-mode/trace.jsonl) |
