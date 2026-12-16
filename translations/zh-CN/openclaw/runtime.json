@@ -5446,6 +5446,13 @@
       "text": "载荷类型",
       "thinking_budget": 4096
     },
+    "58413c0bcc4629f32b4b1203a7f2b2bc42de6f27d2a8e8b054a4de3708a0d614": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Wed 2026-12-16 12:53 UTC] 用一句简短的话回复。",
+      "thinking_budget": 4096
+    },
     "584a36e0bcc2d308928e51b21e905d1e365fc75c8b9a7d6e6cb0e5b1a041f351": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10782,6 +10789,13 @@
       "text": "可以这样开场：",
       "thinking_budget": 4096
     },
+    "aaa01d20f46e47fe7521ee95b28ccde3c6c15e2581cdedd4d1822657d8706ace": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如需持续监控并在未来收到提醒，请查看 automations 中支持的已保存 watcher。普通的后台输出无法唤醒你来报告新事件。现在就运行 shell；支持后台延续。对于在继续之前需要结果的有限时长测试/构建，使用 awaitResults=true 而非轮询。在支持的主机上，如果命令在两分钟后仍在运行，它会返回一个 process 句柄。已完成的调用直接返回命令输出。仅当 exec 报告 running 且带有 sessionId 时才使用 process；仅有输出文本并不是 process 句柄。长时间运行：在 yieldMs 时仍在运行的命令会返回句柄。如果只剩下等待，请按照 running 结果执行：结束回合以在退出时唤醒；如被指示则调用 sessions_yield；否则用 process poll 收集结果。要等待某个条件或某个时刻，运行一条循环直到条件成立、在失败状态下以非零退出并打印结果的命令。要等待由你造成的变更，请固定预期状态：例如，等待你推送的确切 commit，如果它发生了变动则以非零退出。仍在运行时的输出不会开启另一个回合。后台命令可以在回合结束后继续存在；不再需要时使用 process kill。这不是可保存、可重启的 automation。省略 host/node 以使用会话配置的主机。本对话中的一次性等待就是一条后台命令；已保存、循环执行或跨会话的后续操作使用 automations。TTY CLI/UI/编码智能体：pty=true。为包含 shell 元字符的参数加引号，包括带 `?` 或 `&` 的 URL 查询字符串。",
+      "thinking_budget": 4096
+    },
     "aac403c0106e71210972b43ba96468ff07e0fd6f1a61a3df50f0fd078ce2ae6f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -14124,6 +14138,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "任何拿不准的事情",
+      "thinking_budget": 4096
+    },
+    "dff113035df4eb9a65ddab7d5e98b2dc3df5a5a63480f9bb999f3e9785830b30": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "等待一条有限时长的命令结束。如果它在两分钟后仍在运行且 process 延续可用，请使用返回的 process 句柄。不适用于分离式服务器。",
       "thinking_budget": 4096
     },
     "e029d4522e28fec43602784737cdabc9782499f9db8936e78f716f811f55e6f0": {

@@ -577,6 +577,13 @@
       "text": "准备第 1 轮、第 1 步时采样的时间：2026-11-10T15:55:47+00:00[UTC]\n本次请求的浏览器时区：不可用。请让用户澄清未另行限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
       "thinking_budget": 4096
     },
+    "271d8ae37df2b09aa18e25973fc9b64cb5fd225c3e1b5bac546d94925d0f5992": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-16T12:51:53+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
+      "thinking_budget": 4096
+    },
     "27b4894a29c9fd6d4d25dafb7cd52ff3839ac9870337edb410de79be76ebcb77": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -1938,6 +1945,13 @@
       "text": "packageId 标识一个 Plugin 下不可变的一个 Host/Client 源码版本。要更改代码，请定义新的 Package；切勿覆盖旧版本。",
       "thinking_budget": 4096
     },
+    "7b44189126b6d99a383bf09888f261f156b784e2e02233fcf56c1ecd8a3544e2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-16T12:51:48+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
+      "thinking_budget": 4096
+    },
     "7b8bc4efe8beb73e0fc73d05eb207e2b1d6ac7813e77ef90a91bf658f04d4d98": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3022,6 +3036,13 @@
       "text": "DeepSeek Harness 的实现源码位于 $PHISTORY_INSTALL/。源码所在位置与当前工作目录是两个独立的值，可能不同；绝不要根据此路径推断工作目录。使用 pwd 确定当前工作目录。这份源码仅用于查看或扩展 DSH 本身。",
       "thinking_budget": 4096
     },
+    "ce253b5343ab9ded9816f4cd25b5845fa0242a00fd9d55cbdfa9bf2eabc2509c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-16T12:51:40+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
+      "thinking_budget": 4096
+    },
     "ce6237dfdb863b4f06e0696c6444424ba1ac8f89d8bf3a17056893f7977d1057": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3383,6 +3404,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "cordis_run 可能需要用户批准。当它返回 awaiting-approval 时，说明用户必须在 UI 中允许或拒绝该请求。不要等待、不要重试，也不要声称它正在运行。",
+      "thinking_budget": 4096
+    },
+    "e7625526181fe9eb7aa20b328c8cda66df9f6bf9368347a9a057cf2448a0c6bd": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-16T12:52:02+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
       "thinking_budget": 4096
     },
     "e76a6e49e25fc8742d9a5168620637bfdb798672538700d3e77db30fc46241f1": {
