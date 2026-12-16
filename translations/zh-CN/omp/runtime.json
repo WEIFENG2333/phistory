@@ -9469,6 +9469,13 @@
       "text": "把行范围放在 `path` 中，绝不要用单独的 range/offset/limit 参数：`{\"path\":\"notes.txt:450-455\"}` 读取第 450-455 行；`{\"path\":\"notes.txt:-5\"}` 读取最后 5 行。每次带范围的调用都要包含选择器；重复使用裸路径不会在文件中推进读取位置。",
       "thinking_budget": 4096
     },
+    "a76a3ebcc81f70d9ea768bf2eee04ddc7b24239b7ead775b62a074d8d9b12c31": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Glob 文件/目录：以 `;` 分隔的路径或内部 URL（local://*.md、omp://**/*.md）；默认为工作区根目录。\n`gitignore` 和 `hidden` 默认为 true；点文件默认被忽略，需要 `gitignore: false`。`!glob` 条目会排除所搜路径之下匹配的文件和文件夹（`src/**/*.ts;!**/*.test.ts`）。每个目录内最新优先；目录以 `/` 结尾。\n`{a,b}` 表示交替；不含逗号的花括号（`{rule}*.md`）为字面量。没有反斜杠转义：`[*]`、`[?]`、`[[]` 按字面匹配。用 `;` 分隔多个 glob；当两个 glob 各自以 glob 令牌或目录开头（`*.ts *.md`、`src/*.ts test/*.ts`）时，它们之间的空格也会起到分隔作用，否则空格仍是名称的一部分。",
+      "thinking_budget": 4096
+    },
     "a775ba074c64d55b80b6afcb68b64f2fe3cd513e90e382c28a3d824183105fa0": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10351,6 +10358,13 @@
       "text": "`close` 释放指定的工具会话。它会关闭工具自有的无头页面和自有的 cmux surface，但绝不关闭 CDP 连接浏览器或中继浏览器中的页面。派生浏览器中的页面保持打开，除非 `kill: true` 终止其进程。",
       "thinking_budget": 4096
     },
+    "b6b166837a65815d53aba00dc9aa8ae508045d466fe4175dbbe848c1b265ef86": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-16；当前工作目录：'$PHISTORY_WORKSPACE'。请勿在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "b6e5da9e40b937e0cd474ceea9fe8bc4c8eb8436c4d4d41c7d110280cf87988d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10580,6 +10594,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`name`：CamelCase，≤32 个字符，省略时自动生成；按名称称呼智能体。`outputSchema` 覆盖智能体/会话 schema。\n`solutionSpace`：描述子智能体所面临问题的开放程度：是已给出修复方案或设计，还是哪些原因或设计仍待确定。工作量大小不会扩大该范围；绝不提及兄弟智能体或协调。（`one fix: rename, names given`；`one fix: slice end in paginate`；`single-flight cache load; races easy to miss`；`several retry API shapes; error classes to choose`；`deadlock cause open, no repro`）\n`tools`：由 eval 定义，在你的内核中运行。\n`model`：选择器或有序数组，为本次 spawn 覆盖智能体的模型（`provider/model[:level]`、形如 `@smol` 的角色别名、`@default` = 父级当前使用的模型）；按 `tasks[]` 条目设置，绝不在顶层设置。除非需要特定模型，否则省略。请求的模型不可用 → 停止并报告；绝不替换为其他模型。\n`schemaMode`：默认的 permissive 在重试后发出警告；strict 则失败。\n子智能体从空白状态开始；父级通过 IRC 立即引导；大型载荷通过 `local://<path>` 传递，绝不内联。",
+      "thinking_budget": 4096
+    },
+    "bb3a981b85bce10e286235d31fd61eb70e9d80446cfea6c50e38900bbed75fc2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`{\"op\":\"done\",\"task\":\"Read config\"}`\n`task` 是任务的逐字文本字符串（或字符串数组），绝不能是列表索引（1）或生成的 ID（task-1）。任务/阶段名称要唯一且稳定；文本丢失时：查看，绝不要猜测。\n`append` 需要 `items`；省略 `phase` 时，使用进行中任务的阶段，否则使用第一个待办任务的阶段，再否则使用最后一个阶段，否则新建一个 `Tasks` 阶段。提供 `phase` 可针对另一个阶段。\n开始工作前，若步骤达 3 步以上、用户要求任务集或出现新指令，则先初始化。必须将用户的每一项单独列出（分阶段/编号/项目符号/N）；绝不遗漏，也不要凭记忆保留剩余项。\n成功变更后：没有活动任务时，最早的待办任务开始（按阶段顺序）；有多个活动任务时，只保留最早的一个。乱序完成可能会回退指针，但绝不重新打开已完成的任务。完成后立即标记；遵循阶段顺序。",
       "thinking_budget": 4096
     },
     "bb3b94b42114ec088ada02fe06409373b9800577ece309e0c68e6e5e24b569db": {

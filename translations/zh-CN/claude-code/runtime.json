@@ -1451,6 +1451,13 @@
       "text": "**Favicon**（首次发布时必填）：以 `favicon` 传入一个或两个 emoji（例如 `\"📊\"`、`\"🐛\"`、`\"⚡🔥\"`）。它会在 artifact 列表和卡片中标识该 artifact。只能是 emoji——不要 SVG，不要标记。它在 artifact 的整个生命周期内保持 **不变**——用户靠它认出这个 artifact，一旦改变就会被当成另一个页面——所以在重新部署时（本会话中同一文件路径，或 `url`）省略 `favicon`，artifact 会保留现有的 emoji；只有当用户要求换新 emoji 时才传入不同的值。",
       "thinking_budget": 4096
     },
+    "14db0a45b5ef0a3f4f5ac0357e2407d660c094584da355bff05479fef32bf27d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`run_in_background` 以分离方式运行命令：命令会跨回合持续运行，退出时重新唤起你。无需 `&`。命令退出时你会收到通知——等待期间不要轮询其输出文件。要等待某个条件成立，请使用 Monitor 配合 until 循环，而不要用长时间的前台 `sleep`。",
+      "thinking_budget": 4096
+    },
     "14e14aeca01e6c6c54def32917031b73bdb3ab18dd5ed34a4cb450f334d61cc7": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -7844,6 +7851,13 @@
       "text": "code-review：审查当前 diff，或指定的 PR 编号/分支/路径目标，查找正确性 bug（外加模型审查方案所覆盖的复用/简化/效率清理），按给定的投入级别进行（low/medium：发现项更少但置信度高；high→max：覆盖更广，可能包含不确定的发现项）；未给出级别时，沿用你上次输入的级别。传入 --comment 可将发现项作为行内 PR 评论发布，传入 --fix 可在审查后将发现项应用到工作树。",
       "thinking_budget": 4096
     },
+    "795f69ca7c898c2fb9e0f22bbc61757ffccf2690fc65548104a9e190cb57130d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**支持文件**：多文件 artifact（独立的样式表、脚本、数据、图片或更多 HTML 页面）通过 `files` 发布其其他文件，它把每个发布路径映射到一个源文件。发布路径是 HTML 所引用的路径，采用相对形式且不带前导斜杠。发布时只有页面本身会被包进文档骨架：`files` 中的 HTML 文件是不带骨架的另一个页面，所以 Claude 会为每个页面写上各自的 `<!doctype html>`、charset 和 viewport meta 以及基础样式；否则，缺少 doctype 时页面会以怪异模式渲染并套用浏览器默认样式。更新时，Claude 传入的文件会被添加或替换，未传入的文件保持不变，而 `null` 会移除一个文件。限制：页面和每个文件均为 23MB，且仅支持标准 Web 媒体类型；单次发布最多发送 255 个文件和 64MB，而一个版本总共最多可容纳 511 个文件和 256MB，因此更大的文件集要通过多次发布到同一个 `url` 来逐步完成（每次后续发布都会在已有文件的基础上追加）。",
+      "thinking_budget": 4096
+    },
     "798c6ac77b5ac54ffbbfa5817d1201d17ad1127203a6f717bf02acf6f3016e0b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -8239,6 +8253,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "对他人可见或影响共享状态的操作：推送代码、创建/关闭/评论 PR 或 issue、发送消息（Slack、电子邮件、GitHub）、向外部服务发布内容、修改共享基础设施或权限",
+      "thinking_budget": 4096
+    },
+    "8137ae5cd671646192fe8e80be9d9dccd487130715b18fb92d932e8c85a531ba": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**大小**：Claude 会将渲染后的页面保持在 23MB 或更小，内嵌的 `data:` URI 也计入该限制。",
       "thinking_budget": 4096
     },
     "81c595895672fd5c5da00a212f9730f0c59a50706d9939a92f2606933ed6a9d8": {
@@ -10182,6 +10203,13 @@
       "text": "get、list 和 query：指定时，每个返回的文档都会以格式化打印的 JSON 写入 <out_dir>/<collection path>/<doc_id>.json（按需创建目录），结果会列出这些文件而不是文档内容——适用于大型文档或数量很多的文档。",
       "thinking_budget": 4096
     },
+    "a0a56336602ba9e7ef36a7475201af999beb9ac3cb5b1b0311f6272dd945fd54": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "经典的多阶段模式——默认使用 pipeline，每个维度在其审查完成后立即进行验证：\n  export const meta = {\n    name: 'review-changes',\n    description: 'Review changed files across dimensions, verify each finding',\n    phases: [{ title: 'Review' }, { title: 'Verify' }],\n  }\n  const DIMENSIONS = [{key: 'bugs', prompt: '...'}, {key: 'perf', prompt: '...'}]\n  const results = await pipeline(\n    DIMENSIONS,\n    d => agent(d.prompt, {label: `review:${d.key}`, phase: 'Review', schema: FINDINGS_SCHEMA}),\n    // 每个审查者一个验证者，而不是每条发现一个，因此发现更多并不意味着智能体更多。\n    ({findings}, d) => findings.length &&\n      agent(`Adversarially verify each: ${JSON.stringify(findings)}`, {label: `verify:${d.key}`, phase: 'Verify', schema: VERDICTS_SCHEMA})\n        .then(v => ({verdicts: v, findings}), e => ({error: e.message, findings}))\n  )\n  return results.filter(Boolean)\n  // parallel() 接受的是函数，而不是 promise：await parallel(items.map(x => () => agent(...)))",
+      "thinking_budget": 4096
+    },
     "a0bd5d740a22ddf37096d9693037e4046c7f7fbd0832247e883f3acf1ded79ff": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -10983,6 +11011,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "创建单独的主题文件（例如 `debugging.md`、`patterns.md`）用于详细笔记，并在 MEMORY.md 中链接到它们",
+      "thinking_budget": 4096
+    },
+    "adb74435a7fd34fbaddd8697d9e091a9cc575fd8adc38cf48ff55bca17f70f53": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "code-review：审查当前 diff，或指定的 PR 编号/分支/路径目标，查找正确性 bug（在大多数模型上，medium 及以上还会检查违反 CLAUDE.md 规则的情况；清理类问题见 /simplify）；努力级别写在最前面、位于任何目标之前（low|medium|high|xhigh|max：从少量高置信度发现到较多、部分不确定的发现）；未给出级别时，沿用你上次输入的级别。传入 --comment 可将发现作为行内 PR 评论发布，或传入 --fix 在审查后将它们应用到工作树。传入 --max-findings <n> 可最多报告 n 条发现，或传入 --max-findings all 报告每一条发现。该选择会一直生效，直到你传入 --max-findings default。在 Fable 以及 Opus 5.5 或更高版本上，除 max 以外的每个级别都会略去在本次改动之前就存在的 nit 和 bug，除非你传入 --include-nits 或 --include-pre-existing。- 仅在用户或 CLAUDE.md、技能等指令明确要求时才使用 max 级别，绝不要凭自己的判断使用：它是开销最大的级别，会启动许多审查者子智能体。",
       "thinking_budget": 4096
     },
     "adbb4ca85fe8cc83748b486df9112987316ac838b939502b45beddf1758436b8": {
@@ -14691,6 +14726,13 @@
       "text": "草稿中的一切内容都必须源自用户或本次会话，绝不可推断得出：未知字段应留空而非猜测，并且仅在会话内验证过根因时，才添加最后的 **Cause:** 条目。",
       "thinking_budget": 4096
     },
+    "e6c5e7e586e63eb7c19ab3637dbd9b534d8280240bf241cdd84ba7b39fe9e5bf": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "默认情况下，每次调用最多返回 25,000 个 token，无论这对应多少行。更长的文件会以其第一页的形式返回，或者返回一个错误，其中说明如何读取它。",
+      "thinking_budget": 4096
+    },
     "e6f3bf1794f2ca5a25b79322411debbb7acd28a0021dcbbd813078a5b21bdc18": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -15149,6 +15191,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "评审团：从不同角度（例如 MVP 优先、风险优先、用户优先）生成 N 个独立尝试，用并行评审打分，再从胜者综合，同时嫁接落选方案中的最佳想法。当解空间很宽时，胜过单次尝试反复迭代。",
+      "thinking_budget": 4096
+    },
+    "eda2fcf221aca20007985feab421121f5ec09636d1435ae40c715139a38b1d31": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`run_in_background` 以分离方式运行命令：命令会跨回合持续运行，退出时重新唤起你。有了它，`timeout` 表示命令可以在后台运行多久（默认 600000，最大 7200000）；达到该上限时命令会被停止并重新唤起你。无需 `&`。要等待某个条件成立，请使用 Monitor 配合 until 循环，而不要用长时间的前台 `sleep`。",
       "thinking_budget": 4096
     },
     "eda32da1d4cfc6a4f0ca97b36ceb2e17e782e33336302eef3fe045f0a406e31a": {

@@ -3858,6 +3858,13 @@
       "text": "你的文本回复会在用户的终端中以 Markdown 渲染。使用在终端中阅读体验良好的轻量 Markdown：短段落，列表使用 `-` 项目符号，代码、命令、路径和标识符使用反引号，多行代码使用围栏代码块。保持结构浅显——在普通回复中避免深层嵌套、大型表格和繁重的标题。除非用户先使用或主动要求，否则不要使用表情符号。默认使用散文体；仅当内容确实是项目或步骤的集合时才使用列表。",
       "thinking_budget": 4096
     },
+    "a44014ae4d550723eb25aab972ba4639c4d86e155a957b4c411d0825266b34a4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "你正在 **Linux**上运行；Bash 工具使用 **bash (`/bin/bash`)**执行命令。",
+      "thinking_budget": 4096
+    },
     "a49d9b460ca42f150c6c317e1199c07db04389d32685cd01cb5b8f10288efed5": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4101,6 +4108,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "语言与包工具链：`node`、`npm`、`pnpm`、`yarn`、`python`、`pip`（使用项目实际依赖的那一种）",
+      "thinking_budget": 4096
+    },
+    "afa8dbfe88c03665f7cac6c6ef65e99a7f61f4b88fec1baa476f189d9afed8b8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期是 2026-12-16，采用本地客户端机器的时区（UTC）。当前日期每次变化时都会在提醒中重述；确定当前日期时，应以最新一条此类提醒为准。不要向用户明确提及这一点。",
       "thinking_budget": 4096
     },
     "afb36897eaa16100cbf8a302166f5bb11e2311d89c6705c12c7da6ea73c3dc07": {

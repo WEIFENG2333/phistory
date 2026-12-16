@@ -1,25 +1,25 @@
 {
   "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi.",
   "site": "https://phistory.cc/",
-  "updated_at": "2026-12-15T05:36:22.915137Z",
+  "updated_at": "2026-12-16T01:31:38.184296Z",
   "agents": [
     {
       "agent_id": "claude-code",
       "agent": "Claude Code",
-      "latest_version": "2.1.347",
-      "latest_published_at": "2026-12-14T17:01:17.947Z",
-      "latest_captured_at": "2026-12-15T05:33:52.779245+00:00",
-      "versions": 469,
-      "snapshots": 830
+      "latest_version": "2.1.348",
+      "latest_published_at": "2026-12-15T17:10:04.356Z",
+      "latest_captured_at": "2026-12-16T01:29:20.555334+00:00",
+      "versions": 470,
+      "snapshots": 833
     },
     {
       "agent_id": "codex",
       "agent": "Codex CLI",
-      "latest_version": "0.177.4",
-      "latest_published_at": "2026-12-12T22:05:14.056Z",
-      "latest_captured_at": "2026-12-13T03:12:45.417225+00:00",
-      "versions": 122,
-      "snapshots": 224
+      "latest_version": "0.178.0",
+      "latest_published_at": "2026-12-15T22:19:09.151Z",
+      "latest_captured_at": "2026-12-16T01:29:43.257356+00:00",
+      "versions": 123,
+      "snapshots": 227
     },
     {
       "agent_id": "dsh",
@@ -69,11 +69,11 @@
     {
       "agent_id": "kimi-code",
       "agent": "Kimi Code",
-      "latest_version": "2.10.0",
-      "latest_published_at": "2026-12-10T08:43:29.902Z",
-      "latest_captured_at": "2026-12-10T09:55:46.812759+00:00",
-      "versions": 97,
-      "snapshots": 97
+      "latest_version": "2.10.1",
+      "latest_published_at": "2026-12-15T14:42:27.410Z",
+      "latest_captured_at": "2026-12-16T01:29:53.804193+00:00",
+      "versions": 98,
+      "snapshots": 98
     },
     {
       "agent_id": "mimo",
@@ -87,11 +87,11 @@
     {
       "agent_id": "openclaw",
       "agent": "OpenClaw",
-      "latest_version": "2026.12.11",
-      "latest_published_at": "2026-12-14T09:53:31.012Z",
-      "latest_captured_at": "2026-12-15T05:36:22.915137+00:00",
-      "versions": 109,
-      "snapshots": 109
+      "latest_version": "2026.12.12",
+      "latest_published_at": "2026-12-15T08:39:56.228Z",
+      "latest_captured_at": "2026-12-16T01:31:02.778230+00:00",
+      "versions": 110,
+      "snapshots": 110
     },
     {
       "agent_id": "hermes",
@@ -132,14 +132,78 @@
     {
       "agent_id": "omp",
       "agent": "Oh My Pi",
-      "latest_version": "19.6.1",
-      "latest_published_at": "2026-12-14T07:27:25.852Z",
-      "latest_captured_at": "2026-12-14T08:12:50.379351+00:00",
-      "versions": 190,
-      "snapshots": 190
+      "latest_version": "19.7.0",
+      "latest_published_at": "2026-12-15T20:47:08.806Z",
+      "latest_captured_at": "2026-12-16T01:31:38.184296+00:00",
+      "versions": 191,
+      "snapshots": 191
     }
   ],
   "captures": [
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.348",
+      "variant_id": "default",
+      "variant_label": "Terminal",
+      "variant_dimensions": {
+        "surface": "terminal"
+      },
+      "observed": {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "tool_count": 14,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-15T17:10:04.356Z",
+      "captured_at": "2026-12-16T01:29:20.555334+00:00",
+      "prompt": "captures/claude-code/2.1.348/variants/default/prompt.md",
+      "trace": "captures/claude-code/2.1.348/variants/default/trace.jsonl",
+      "meta": "captures/claude-code/2.1.348/variants/default/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.348",
+      "variant_id": "sdk",
+      "variant_label": "Headless (-p)",
+      "variant_dimensions": {
+        "surface": "headless"
+      },
+      "observed": {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "tool_count": 12
+      },
+      "published_at": "2026-12-15T17:10:04.356Z",
+      "captured_at": "2026-12-16T01:29:21.624138+00:00",
+      "prompt": "captures/claude-code/2.1.348/variants/sdk/prompt.md",
+      "trace": "captures/claude-code/2.1.348/variants/sdk/trace.jsonl",
+      "meta": "captures/claude-code/2.1.348/variants/sdk/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.348",
+      "variant_id": "code-mode",
+      "variant_label": "Code Mode",
+      "variant_dimensions": {
+        "surface": "terminal",
+        "mode": "code"
+      },
+      "observed": {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "tool_count": 2,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-15T17:10:04.356Z",
+      "captured_at": "2026-12-16T01:29:36.175445+00:00",
+      "prompt": "captures/claude-code/2.1.348/variants/code-mode/prompt.md",
+      "trace": "captures/claude-code/2.1.348/variants/code-mode/trace.jsonl",
+      "meta": "captures/claude-code/2.1.348/variants/code-mode/meta.json",
+      "mocked_bootstrap": true
+    },
     {
       "agent_id": "claude-code",
       "agent": "Claude Code",
@@ -17128,6 +17192,66 @@
     {
       "agent_id": "codex",
       "agent": "Codex CLI",
+      "version": "0.178.0",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {
+        "memory": "synthetic"
+      },
+      "observed": {
+        "provider": "openai-responses",
+        "model": "gpt-6.3-astra",
+        "tool_count": 12
+      },
+      "published_at": "2026-12-15T22:19:09.151Z",
+      "captured_at": "2026-12-16T01:29:43.257356+00:00",
+      "prompt": "captures/codex/0.178.0/variants/default/prompt.md",
+      "trace": "captures/codex/0.178.0/variants/default/trace.jsonl",
+      "meta": "captures/codex/0.178.0/variants/default/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.178.0",
+      "variant_id": "gpt-5.6",
+      "variant_label": "GPT-5.6",
+      "variant_dimensions": {
+        "model": "gpt-5.6"
+      },
+      "observed": {
+        "provider": "openai-responses",
+        "model": "gpt-5.6",
+        "tool_count": 18
+      },
+      "published_at": "2026-12-15T22:19:09.151Z",
+      "captured_at": "2026-12-16T01:29:47.020666+00:00",
+      "prompt": "captures/codex/0.178.0/variants/gpt-5.6/prompt.md",
+      "trace": "captures/codex/0.178.0/variants/gpt-5.6/trace.jsonl",
+      "meta": "captures/codex/0.178.0/variants/gpt-5.6/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
+      "version": "0.178.0",
+      "variant_id": "gpt-5.5",
+      "variant_label": "GPT-5.5",
+      "variant_dimensions": {
+        "model": "gpt-5.5"
+      },
+      "observed": {
+        "provider": "openai-responses",
+        "model": "gpt-5.5",
+        "tool_count": 11
+      },
+      "published_at": "2026-12-15T22:19:09.151Z",
+      "captured_at": "2026-12-16T01:29:45.211740+00:00",
+      "prompt": "captures/codex/0.178.0/variants/gpt-5.5/prompt.md",
+      "trace": "captures/codex/0.178.0/variants/gpt-5.5/trace.jsonl",
+      "meta": "captures/codex/0.178.0/variants/gpt-5.5/meta.json"
+    },
+    {
+      "agent_id": "codex",
+      "agent": "Codex CLI",
       "version": "0.177.4",
       "variant_id": "default",
       "variant_label": "Default",
@@ -28389,6 +28513,24 @@
     {
       "agent_id": "kimi-code",
       "agent": "Kimi Code",
+      "version": "2.10.1",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "provider": "openai-chat",
+        "model": "kimi-for-coding",
+        "tool_count": 23
+      },
+      "published_at": "2026-12-15T14:42:27.410Z",
+      "captured_at": "2026-12-16T01:29:53.804193+00:00",
+      "prompt": "captures/kimi-code/2.10.1/variants/default/prompt.md",
+      "trace": "captures/kimi-code/2.10.1/variants/default/trace.jsonl",
+      "meta": "captures/kimi-code/2.10.1/variants/default/meta.json"
+    },
+    {
+      "agent_id": "kimi-code",
+      "agent": "Kimi Code",
       "version": "2.10.0",
       "variant_id": "default",
       "variant_label": "Default",
@@ -30437,6 +30579,24 @@
       "prompt": "captures/mimo/0.1.1/variants/default/prompt.md",
       "trace": "captures/mimo/0.1.1/variants/default/trace.jsonl",
       "meta": "captures/mimo/0.1.1/variants/default/meta.json"
+    },
+    {
+      "agent_id": "openclaw",
+      "agent": "OpenClaw",
+      "version": "2026.12.12",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "provider": "openai-responses",
+        "model": "phistory-dummy",
+        "tool_count": 16
+      },
+      "published_at": "2026-12-15T08:39:56.228Z",
+      "captured_at": "2026-12-16T01:31:02.778230+00:00",
+      "prompt": "captures/openclaw/2026.12.12/variants/default/prompt.md",
+      "trace": "captures/openclaw/2026.12.12/variants/default/trace.jsonl",
+      "meta": "captures/openclaw/2026.12.12/variants/default/meta.json"
     },
     {
       "agent_id": "openclaw",
@@ -36971,6 +37131,24 @@
       "prompt": "captures/pi/0.74.0/variants/default/prompt.md",
       "trace": "captures/pi/0.74.0/variants/default/trace.jsonl",
       "meta": "captures/pi/0.74.0/variants/default/meta.json"
+    },
+    {
+      "agent_id": "omp",
+      "agent": "Oh My Pi",
+      "version": "19.7.0",
+      "variant_id": "default",
+      "variant_label": "Default",
+      "variant_dimensions": {},
+      "observed": {
+        "provider": "openai-responses",
+        "model": "gpt-4.1",
+        "tool_count": 11
+      },
+      "published_at": "2026-12-15T20:47:08.806Z",
+      "captured_at": "2026-12-16T01:31:38.184296+00:00",
+      "prompt": "captures/omp/19.7.0/variants/default/prompt.md",
+      "trace": "captures/omp/19.7.0/variants/default/trace.jsonl",
+      "meta": "captures/omp/19.7.0/variants/default/meta.json"
     },
     {
       "agent_id": "omp",

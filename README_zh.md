@@ -8,7 +8,7 @@ Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Buil
 
 **从这里开始：** [phistory.cc](https://phistory.cc/)
 
-> 每小时自动检查新版本，归档最近更新于 **2026-12-15 05:36 UTC**。
+> 每小时自动检查新版本，归档最近更新于 **2026-12-16 01:31 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,25 +73,25 @@ python -m http.server --directory .phistory-cache/site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-15 05:36 UTC
+最近抓取更新：2026-12-16 01:31 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
-| Claude Code | [2.1.347 - 2026-12-14](captures/claude-code/2.1.347/variants/default/prompt.md) | 469 | 830 | 2026-12-15 05:33 UTC |
-| Codex CLI | [0.177.4 - 2026-12-12](captures/codex/0.177.4/variants/default/prompt.md) | 122 | 224 | 2026-12-13 03:12 UTC |
+| Claude Code | [2.1.348 - 2026-12-15](captures/claude-code/2.1.348/variants/default/prompt.md) | 470 | 833 | 2026-12-16 01:29 UTC |
+| Codex CLI | [0.178.0 - 2026-12-15](captures/codex/0.178.0/variants/default/prompt.md) | 123 | 227 | 2026-12-16 01:29 UTC |
 | DeepSeek Harness | [0.3.0-rc.2 - 2026-12-14](captures/dsh/0.3.0-rc.2/variants/default/prompt.md) | 19 | 105 | 2026-12-15 05:34 UTC |
 | Antigravity CLI | [1.5.31 - 2026-12-15](captures/antigravity/1.5.31/variants/default/prompt.md) | 103 | 103 | 2026-12-15 05:35 UTC |
 | Claude Tag | [2026-10-18 - 2026-10-18](captures/claude-tag/2026-10-18/variants/default/prompt.md) | 4 | 4 | 2026-10-18 08:57 UTC |
 | Grokbot | [2026-12-04 - 2026-12-04](captures/grokbot/2026-12-04/variants/default/prompt.md) | 2 | 2 | 2026-12-04 03:03 UTC |
 | Grok Build | [2.0.21 - 2026-12-12](captures/grok/2.0.21/variants/default/prompt.md) | 156 | 156 | 2026-12-13 03:12 UTC |
-| Kimi Code | [2.10.0 - 2026-12-10](captures/kimi-code/2.10.0/variants/default/prompt.md) | 97 | 97 | 2026-12-10 09:55 UTC |
+| Kimi Code | [2.10.1 - 2026-12-15](captures/kimi-code/2.10.1/variants/default/prompt.md) | 98 | 98 | 2026-12-16 01:29 UTC |
 | MiMo Code | [0.1.17 - 2026-11-13](captures/mimo/0.1.17/variants/default/prompt.md) | 17 | 17 | 2026-11-13 08:42 UTC |
-| OpenClaw | [2026.12.11 - 2026-12-14](captures/openclaw/2026.12.11/variants/default/prompt.md) | 109 | 109 | 2026-12-15 05:36 UTC |
+| OpenClaw | [2026.12.12 - 2026-12-15](captures/openclaw/2026.12.12/variants/default/prompt.md) | 110 | 110 | 2026-12-16 01:31 UTC |
 | Hermes Agent | [v0.22.4 - 2026-10-21](captures/hermes/v0.22.4/variants/default/prompt.md) | 37 | 37 | 2026-10-21 19:31 UTC |
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-09-21 17:12 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-11-17 13:47 UTC |
 | Pi | [1.10.0 - 2026-12-11](captures/pi/1.10.0/variants/default/prompt.md) | 68 | 68 | 2026-12-12 11:27 UTC |
-| Oh My Pi | [19.6.1 - 2026-12-14](captures/omp/19.6.1/variants/default/prompt.md) | 190 | 190 | 2026-12-14 08:12 UTC |
+| Oh My Pi | [19.7.0 - 2026-12-15](captures/omp/19.7.0/variants/default/prompt.md) | 191 | 191 | 2026-12-16 01:31 UTC |
 
 ## 项目趋势
 
