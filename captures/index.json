@@ -1,16 +1,16 @@
 {
   "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi.",
   "site": "https://phistory.cc/",
-  "updated_at": "2026-12-17T16:51:45.953685Z",
+  "updated_at": "2026-12-17T21:28:21.435964Z",
   "agents": [
     {
       "agent_id": "claude-code",
       "agent": "Claude Code",
-      "latest_version": "2.1.351",
-      "latest_published_at": "2026-12-16T22:48:43.441Z",
-      "latest_captured_at": "2026-12-17T02:44:13.926696+00:00",
-      "versions": 472,
-      "snapshots": 839
+      "latest_version": "2.1.352",
+      "latest_published_at": "2026-12-17T15:32:57.374Z",
+      "latest_captured_at": "2026-12-17T21:28:05.668013+00:00",
+      "versions": 473,
+      "snapshots": 842
     },
     {
       "agent_id": "codex",
@@ -140,6 +140,70 @@
     }
   ],
   "captures": [
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.352",
+      "variant_id": "default",
+      "variant_label": "Terminal",
+      "variant_dimensions": {
+        "surface": "terminal"
+      },
+      "observed": {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "tool_count": 14,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-17T15:32:57.374Z",
+      "captured_at": "2026-12-17T21:28:05.668013+00:00",
+      "prompt": "captures/claude-code/2.1.352/variants/default/prompt.md",
+      "trace": "captures/claude-code/2.1.352/variants/default/trace.jsonl",
+      "meta": "captures/claude-code/2.1.352/variants/default/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.352",
+      "variant_id": "sdk",
+      "variant_label": "Headless (-p)",
+      "variant_dimensions": {
+        "surface": "headless"
+      },
+      "observed": {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "tool_count": 12
+      },
+      "published_at": "2026-12-17T15:32:57.374Z",
+      "captured_at": "2026-12-17T21:28:06.848545+00:00",
+      "prompt": "captures/claude-code/2.1.352/variants/sdk/prompt.md",
+      "trace": "captures/claude-code/2.1.352/variants/sdk/trace.jsonl",
+      "meta": "captures/claude-code/2.1.352/variants/sdk/meta.json"
+    },
+    {
+      "agent_id": "claude-code",
+      "agent": "Claude Code",
+      "version": "2.1.352",
+      "variant_id": "code-mode",
+      "variant_label": "Code Mode",
+      "variant_dimensions": {
+        "surface": "terminal",
+        "mode": "code"
+      },
+      "observed": {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "tool_count": 2,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-17T15:32:57.374Z",
+      "captured_at": "2026-12-17T21:28:21.435964+00:00",
+      "prompt": "captures/claude-code/2.1.352/variants/code-mode/prompt.md",
+      "trace": "captures/claude-code/2.1.352/variants/code-mode/trace.jsonl",
+      "meta": "captures/claude-code/2.1.352/variants/code-mode/meta.json",
+      "mocked_bootstrap": true
+    },
     {
       "agent_id": "claude-code",
       "agent": "Claude Code",

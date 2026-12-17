@@ -627,6 +627,13 @@
       "text": "示例：\n  用户：“运行 /commit”\n  助手：[调用 Skill 工具，skill 为 \"commit\"]",
       "thinking_budget": 4096
     },
+    "097f864e3e13955022e13175c54736f4b2274ce51f30554f5b5531d5bbd3b982": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**Size**：Claude 会把渲染后的页面保持在 32MB 或更小，内嵌的 `data:` URI 也计入该上限。",
+      "thinking_budget": 4096
+    },
     "098dfba2d514032a369ee17df511107750274bfbb99099db1a627deeb34f4236": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -2168,6 +2175,13 @@
       "text": "最新的 Claude 模型系列是 Claude 4.5/4.6。模型 ID — Opus 4.6：'claude-opus-4-6'，Sonnet 4.6：'claude-sonnet-4-6'，Haiku 4.5：'claude-haiku-4-5-20251001'。构建 AI 应用时，默认选用最新、能力最强的 Claude 模型。",
       "thinking_budget": 4096
     },
+    "1fdc53e661a331b13be7a4ccbe7f59605594a5b7abd148805df661da53b816a4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "唤醒时触发的 /loop 输入，与 /loop 的指令或最近一次循环提醒给出的内容完全一致。除非 `stop` 为 true，否则必填。",
+      "thinking_budget": 4096
+    },
     "1fdc6214f60ae98d71f3cc7901961be23acc2e5d899d880168f94c17055a44ce": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3477,6 +3491,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "如果想查看智能体的进度，请以 block=false 调用 AgentOutputTool，立即获取智能体状态的最新情况。",
+      "thinking_budget": 4096
+    },
+    "33c0f59c599397a7b513bf1d01caf9a1b51f65dfaa7134ce29fdc73e27e5ae33": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "code-review：审查当前 diff，或指定的 PR 编号/分支/路径目标，查找正确性 bug（此外，在大多数模型上自 medium 起还会查找违反 CLAUDE.md 规则之处；清理类问题见 /simplify），审查力度为最先给出、位于任何目标之前的级别（low|medium|high|xhigh|max：从少量高置信度发现到数量多且部分不确定）；未给出级别时，沿用你上次输入的级别。传入 --comment 可将发现作为行内 PR 评论发布，或传入 --fix 在审查后将它们应用到工作树。传入 --max-findings <n> 可最多报告 n 条发现，或传入 --max-findings all 汇报每一条发现。该选择一直有效，直到你传入 --max-findings default。在 Fable 以及 Opus 5.5 或更高版本上，除 max 外的每个级别都会略先于本次更改的 nit 和 bug，除非你传入 --include-nits 或 --include-pre-existing。- 仅当用户或 CLAUDE.md、技能等指令明确要求时才使用 max 级别，绝不凭你自己的判断使用：它是代价最高的级别，并会启动许多审查者子智能体。被要求审查一整叠分支时传入 --stack。",
       "thinking_budget": 4096
     },
     "33f0b354377d1ffa779ee635c1cef29573a4f2e5ddbc35a90d401f999ed67684": {
@@ -5790,6 +5811,13 @@
       "text": "假设用户看不到大多数工具调用和思考过程——只能看到你的文本输出。在第一次工具调用之前，用一句话说明你接下来要做什么。工作期间，在关键时刻给出简短更新：有新发现时、改变方向时或遇到阻碍时。简洁是好事——沉默则不是。每次更新一句话几乎总是足够。",
       "thinking_budget": 4096
     },
+    "572a78b6d9b60974f8f0bda39e5001df07f4ca40c6f0b844ec379925f1cd8d79": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "code-review：审查当前 diff，或指定的 PR 编号/分支/路径目标，查找正确性 bug（此外，在大多数模型上自 medium 起还会查找违反 CLAUDE.md 规则之处；清理类问题见 /simplify），审查力度为最先给出、位于任何目标之前的级别（low|medium|high|xhigh|max：从少量高置信度发现到数量多且部分不确定）；未给出级别时，沿用你上次输入的级别。传入 --comment 可将发现作为行内 PR 评论发布，或传入 --fix 在审查后将它们应用到工作树。传入 --max-findings <n> 可最多报告 n 条发现，或传入 --max-findings all 汇报每一条发现。该选择一直有效，直到你传入 --max-findings default。在 Fable 以及 Opus 5.5 或更高版本上，除 max 外的每个级别都会略先于本次更改的 nit 和 bug，除非你传入 --include-nits 或 --include-pre-existing。- 仅当用户或 CLAUDE.md、技能等指令明确要求时才使用 max 级别，绝不凭你自己的判断使用：它是代价最高的级别，并会启动许多审查者子智能体。被要求审查一整叠分支时传入 --stack。",
+      "thinking_budget": 4096
+    },
     "574cd12841e34b7c88324b5cd88b97408ae06c80e0bd9407c2ec3e22a58229fa": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6213,6 +6241,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "输入：npm install\n输出：安装软件包依赖",
+      "thinking_budget": 4096
+    },
+    "5dcc49a35d6acc641b52f8a6cd397f8ccacd5a9e26a6ff08364203969c42c460": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "仅当审查指令要求填写时才设置",
       "thinking_budget": 4096
     },
     "5dcebaf7e3ae1965ff2ba0eda7f7ed5cb3cf7b8ae42b57f587639bccc52be546": {
@@ -8569,6 +8604,13 @@
       "text": "关键要求——你必须遵守：",
       "thinking_budget": 4096
     },
+    "869a71fae4d5958f366e18ee5b8005f57a05f8add30a7d50e662720ae80507b7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "EndConversation（延迟加载工具）：用于用户持续辱骂智能体的情况——需先警告一次——或用户要求永久结束对话时。使用前先通过 ToolSearch(\"select:EndConversation\") 加载完整指引。",
+      "thinking_budget": 4096
+    },
     "869b2540cb6b7d0948dec2b4c6a78990e3003665092b1245037dd382ceca9fb4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -9242,6 +9284,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "你由名为 Opus 4.1 的模型提供支持。确切的模型 ID 是 claude-opus-4-1-20250805。",
+      "thinking_budget": 4096
+    },
+    "90eee2106d31b1421102b4b1846db42348de1e736cc8385f3d55de017db21812": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "update-config：使用此技能通过 settings.json 配置 Claude Code Harness。自动化行为（\"从现在起当 X 时\"、\"每次 X\"、\"每当 X\"、\"在 X 之前/之后\"）需要在 settings.json 中配置 hooks——这些由 Harness 执行，而不是 Claude，因此记忆/偏好无法实现它们。还用于：权限（\"允许 X\"、\"添加权限\"、\"把权限移到\"）、自动模式（\"自动模式批准什么\"、\"我在哪里管理审批\"）、环境变量（\"设置 X=Y\"）、hook 故障排查，或对 settings.json/settings.local.json 文件的任何更改。示例：\"允许 npm 命令\"、\"把 bq 权限添加到全局设置\"、\"把权限移到用户设置\"、\"设置 DEBUG=true\"、\"当 claude 停止时显示 X\"。对于主题/模型这类简单设置，建议使用 /config 命令。",
       "thinking_budget": 4096
     },
     "90fa272a007e6b1b60f1b5908598fdab91c0d4900d075eb2eff24350aa529960": {
@@ -14881,6 +14930,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "仅用于 action 'profiles'：要显示名称的人员，1-64 个 id，与文档或实时事件中显示的形式完全一致（\"u_\" 加上 22 个字符）。",
+      "thinking_budget": 4096
+    },
+    "e8e8a9f06b4e4a46df17e9e64a2b3cd796b5baef5190472941f3045482e4e7d6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**Supporting files**：多文件 artifact（独立的样式表、脚本、数据、图片或其他 HTML 页面）通过 `files` 发布它的其他文件，后者把每个发布路径映射到一个源文件。发布路径是 HTML 所引用的路径，为相对形式且不带前导斜杠。发布时只有页面本身会被包进文档骨架：`files` 中的 HTML 文件是不带骨架直接提供的另一个页面，因此 Claude 要让每个页面自带 `<!doctype html>`、charset 和 viewport meta 以及基础样式，否则缺少 doctype 时会以怪异模式渲染并套用浏览器默认样式。更新时，Claude 传入的文件会被添加或替换，未传入的文件予以保留，`null` 则移除一个文件。限制：页面和每个文件 32MB，且仅限标准 Web 媒体类型；一次发布最多发送 255 个文件、64MB，而一个版本总共最多容纳 511 个文件、256MB，因此更大的集合要通过向同一 `url` 的多次发布分批完成（每次后续发布都会累加到已有文件之上）。",
       "thinking_budget": 4096
     },
     "e8f86f1fd19ea79ab53f32d7feb1df31b7b3fa51e09afd82e28e066d8826eae1": {
