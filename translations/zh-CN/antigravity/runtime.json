@@ -397,6 +397,13 @@
       "text": "$PHISTORY_WORKSPACE\n命令工作目录：$PHISTORY_WORKSPACE\n与用户请求相关的代码应写入上述列出的位置。除非明确要求，否则避免将项目代码文件写入 tmp、.gemini 目录，或直接写入桌面及类似文件夹。\n应用数据目录：$PHISTORY_HOME/.gemini/antigravity-cli\n会话 ID：$PHISTORY_CONVERSATION",
       "thinking_budget": 4096
     },
+    "16ff0d3713263fbe592e6f6a70d2ff2d4c169f9f84bb17ed4978b13e70bd3afe": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不要写 `sidecar://` 链接或 `<automation-card>` 标签：那里没有任何东西会打开它们。",
+      "thinking_budget": 4096
+    },
     "1704b3d4e445620e84feaec27d554ac19d2feeb5b08c2048666f227e6488808b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
