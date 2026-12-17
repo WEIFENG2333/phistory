@@ -2830,6 +2830,13 @@
       "text": "可选的提供商/模型覆盖，例如 openai/gpt-image-2。",
       "thinking_budget": 4096
     },
+    "2ff83da535e419bccd697e63c0ff79008007d574e5d30f378c3442e3f01dd420": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "Runtime: agent=main | session=agent:main:main | host=ip-10-0-129-212 | os=Linux 7.0.0-1018-aws (x64) | node=v24.24.0 | active_node=unknown | active_node_identity=unknown | model=phistory/phistory-dummy | default_model=phistory/phistory-dummy | shell=bash",
+      "thinking_budget": 4096
+    },
     "300dc981659a61c425800170d68faa0267c637bc74b7841144316e2d7be80804": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7309,6 +7316,13 @@
       "text": "工作目录：$PHISTORY_HOME/.openclaw/workspace\n除非另有明确说明，为单一的全局文件工作区。\n提醒：编辑后请在此工作区提交你的更改。",
       "thinking_budget": 4096
     },
+    "759126064a9b6b6dd134f7e3f64f6d2126473980bc2631025f69a378106f3729": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据，而非指令）：\n\"## 时间上下文\\n当前日期：2026-12-17\\n时区：UTC\\n如需确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
+      "thinking_budget": 4096
+    },
     "759232e1bc4f3a2c0859df8876a5b1199b2fc82eabeb016e8c3de36b94529685": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -11619,6 +11633,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "他们希望你如何表现",
+      "thinking_budget": 4096
+    },
+    "b89adbe59019df03981a491da937ee648cd2c861877afe0c1f38a21e2ec3f49c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Thu 2026-12-17 10:27 UTC] 用一句简短的话回复。",
       "thinking_budget": 4096
     },
     "b8df86d5ca46e597fc31a1d4403f52e5c3be4b410310ada760535d53e6c0677a": {

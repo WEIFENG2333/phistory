@@ -12549,6 +12549,13 @@
       "text": "关闭操作会释放托管的标签页。它从不关闭通过 relay/CDP 附加的页面。`kill: true` 仅终止由此进程派生的应用程序，从不终止复用的浏览器进程。",
       "thinking_budget": 4096
     },
+    "df94a44c72711c101f12a767ff2548ac3a4526fddab5726b1d53a8286c5a27af": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-17；当前工作目录：'$PHISTORY_WORKSPACE'。请勿在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "dfaac7ae2efdfb651974d1cf1331ef4b1bc17d29d6572ce693973aebff4bfb6d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12764,6 +12771,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "用户说 `parallel` 或 `parallelize` → 必须使用 `task` 子智能体；仅靠并行工具调用并不满足要求。",
+      "thinking_budget": 4096
+    },
+    "e360701dc1770b95044c8dc4f5c9f7ac21cec714467ca0d2705876dc27cfd078": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "每次调用执行一个单元格；顶层状态会持久保留，包括跨压缩。子智能体拥有独立的内核。\n未提供 `timeout` 的单元格会在 30 秒后停止；对于缓慢的子进程、网络调用或大规模扫描，请传入更大的 `timeout`。\nPython：使用普通 Python 子进程，而非 IPython（没有 `get_ipython()`、`obj?` 或 %matplotlib）。\n%pip、%load、%time 以及 `!cmd` 之类的魔法命令会被改写为 Python。\n顶层的 `await` 可以工作；`asyncio.run(…)` 也可以，但其协程运行在工作线程上，仅限主线程的 API（`loop.add_signal_handler`、`signal.signal`）在那里会失败。\nJS：使用 Bun（Bun.file、Bun.write、Bun.$）；顶层的 `await`/`return` 可以工作。\n出错时，只重试失败的步骤；之前的步骤可能已经生效。\n打印图像或图表会将其附加。\n`tool.<name>()` 图像在返回时附加，无需打印；结果中的 `images` 是占位符。",
       "thinking_budget": 4096
     },
     "e3642401e5de157b9529507dd8c41c7719fd3a2040b667d612c96f15d92c340a": {
