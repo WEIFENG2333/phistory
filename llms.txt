@@ -13,7 +13,7 @@ Paths in `captures/index.json` are relative to the site root. Archived prompts a
 
 ## Latest prompts
 
-- [Claude Code 2.1.350 — Terminal](https://phistory.cc/captures/claude-code/2.1.350/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Claude Code 2.1.351 — Terminal](https://phistory.cc/captures/claude-code/2.1.351/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Codex CLI 0.178.0 — Default](https://phistory.cc/captures/codex/0.178.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [DeepSeek Harness 0.3.0-rc.3 — Default](https://phistory.cc/captures/dsh/0.3.0-rc.3/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Antigravity CLI 1.5.32 — Default](https://phistory.cc/captures/antigravity/1.5.32/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
