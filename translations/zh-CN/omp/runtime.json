@@ -4821,6 +4821,13 @@
       "text": "`*` 需要多行的起始行，绝不能是结束行/最后一行/内部语句；单条语句请使用 range/gap。将第一个装饰器/attribute/文档注释设为锚点以将其包含；独立注释需要显式 range。",
       "thinking_budget": 4096
     },
+    "56456c7e13f7c9f9d56b20f0632fe2f6ee7a17eb63d80e2c6ad2b5ac90f4d6c2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-18；当前工作目录为 '$PHISTORY_WORKSPACE'。不要在回复中重复这些信息。",
+      "thinking_budget": 4096
+    },
     "5648bd5e291863fc732876bc9c7f21c7e505204fb18737c63290ff7a167a2aec": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -11413,6 +11420,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "输入图像路径",
+      "thinking_budget": 4096
+    },
+    "ca97738dccf71553f1b97ae5ff2896890aef1c499aee4df2a55a1499142f1782": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "操作系统：linux 7.0.0-1024-azure",
       "thinking_budget": 4096
     },
     "cac0325a4a761337875667255ae6c9ac670b5f402624fd56bdff83013cc3be3a": {
