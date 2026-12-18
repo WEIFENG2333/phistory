@@ -5451,6 +5451,13 @@
       "text": "你的改动会破坏的测试：删除其中固定了可变契约的测试，在行为属于新行为的地方更新测试，绝不重新固定。",
       "thinking_budget": 4096
     },
+    "60f8270296962f97238794788e73bcbd2a62586260e23523c3cc50cfd32c2f06": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "OS: linux 7.0.0-1021-aws",
+      "thinking_budget": 4096
+    },
     "6152fe79a13a4d380f04ff95adbb4be5d6f17a1bf2377dd1fa3fe1186dca292f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
