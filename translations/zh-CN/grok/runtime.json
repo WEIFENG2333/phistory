@@ -2710,6 +2710,13 @@
       "text": "已启动的运行会获得一个会话内唯一的显示名称（例如 `review-changes`、`review-changes-2`）——这是展示给用户的句柄，用户通过 `/workflow pause|resume|stop <name>` 管理运行；运行 ID 仅内部使用。要自行停止或暂停某个运行，请以 `source: { type: \"stop\", run_id }` 或 `{ type: \"pause\", run_id }` 调用此工具（运行 ID 或显示名称）；两者都会取消该运行的子智能体并保留其日志，因此之后都可以用 `resume` 继续。暂停仅适用于活跃的运行；停止适用于任何尚未完成或尚未达到智能体预算的运行（受预算限制的运行已处于停止状态，需要 `resume` 并配合更高的 `agent_budget`）。每次启动都会持久化一个可编辑的 `script_path`；编辑它并作为新运行启动，以便迭代。仅对同进程的已暂停运行使用 `resume` 来源（进程重启是终态）；它会复用该运行最初不可变的源和参数，而受预算限制的运行只有在更高的 `agent_budget` 下才会恢复。将可复用的脚本保存到 `.grok/workflows/<name>.rhai`。",
       "thinking_budget": 4096
     },
+    "3884bf4dc7acd1a6e53f1109c2e59d8b4a3cf49c0be58f9c649f26675a725ccd": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用于搜索文件的目录的绝对路径。如果未提供，默认为工作区根目录。",
+      "thinking_budget": 4096
+    },
     "3888ad531d246513a46e42e25d48c1fdc84f5d733603a8458b6fcfcb108a8bf5": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5387,6 +5394,13 @@
       "text": "在每个匹配项之前显示的行数（rg -B）。要求 output_mode 为 \"content\"，否则会被忽略。",
       "thinking_budget": 4096
     },
+    "724a60aa930f619d6862a35ec33e40f20fd70bfabc099f8c552b5c4349bc2d0e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "当你知道要搜索的确切符号或字符串时，搜索任务请优先使用 Grep。只要有可能，请使用此工具，而不是以终端命令的形式调用 grep 或 rg。在 Grok Build 中，Grep 工具已针对速度和文件限制进行了优化。",
+      "thinking_budget": 4096
+    },
     "727a32e19bc112d20dadaad906ffbc34920b510a0a56b9365d36e37a0b7c198e": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6288,6 +6302,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "用户：帮我把我的项目中的 getCwd 函数重命名为 getCurrentWorkingDirectory\n助手：让我先搜索你的代码库，找出所有 'getCwd' 的出现位置。\n*使用 grep 或搜索工具定位代码库中所有 getCwd 实例*\n助手：我在 8 个不同的文件中找到了 15 处 'getCwd'。让我创建一个待办列表来跟踪这些更改。\n*创建待办列表，为每个需要更新的文件设置具体条目*",
+      "thinking_budget": 4096
+    },
+    "86362e6371f04fdfbe97c58e99f2896f5600bf90b24746c575061534979b51d5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "终端文件夹：$PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-xcwzleb7/terminals",
       "thinking_budget": 4096
     },
     "8636643ed8b68f8e16d465f542787b05f26afd1313807cb4cd084d7d33630f8b": {
@@ -9189,6 +9210,13 @@
       "text": "生成视频的宽高比。默认值：'16:9'。支持的取值：1:1（社交媒体、缩略图）、16:9 / 9:16（宽屏、移动端、快拍）、4:3 / 3:4（演示文稿、人像）、3:2 / 2:3（摄影）。",
       "thinking_budget": 4096
     },
+    "bc6c0ceab36366e430598f66e45eb63c870c497d1390dea82df10198375da505": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期：2026 年 12 月 18 日，星期五",
+      "thinking_budget": 4096
+    },
     "bcaf800e59377cbbfe76732bb329ed5abd0bcafab9c0153cd54280fb8be96a22": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -9656,6 +9684,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "要让智能体执行的任务",
+      "thinking_budget": 4096
+    },
+    "c73a1b29225b19b59e146c99a2022e44aeefe5476c000b7228ad64474f3556a0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要搜索的文件或目录（rg pattern -- PATH）。默认为工作区根目录。",
       "thinking_budget": 4096
     },
     "c740cd5db2771f0242bad84b39c97aa41fda77ae6e6e78e5d8bd880e3550f77c": {
@@ -10547,6 +10582,13 @@
       "text": "此工具可以读取 Jupyter 笔记本（.ipynb 文件），并返回所有单元格及其输出，将代码、文本和可视化内容结合在一起。",
       "thinking_budget": 4096
     },
+    "d855d546204bd4a5d2d9061a801bec96050a2dff629dbb964b0c37087b15bb64": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "智能体对话记录（过往聊天）保存在 $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-xcwzleb7/agent-transcripts 中。它们的名称形如 <uuid>.jsonl，向用户引用父级聊天记录时，请使用 [<title for chat <=6 words>](<uuid excluding .jsonl>) 的格式。不要讨论文件夹结构。",
+      "thinking_budget": 4096
+    },
     "d861f234801406337e41b54c9573d44bc61b8d0a88f381b4b1a5ae440b3f5c0e": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10629,6 +10671,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "开始读取的行号。正值从文件开头以 1 为起始索引编号。负值从文件末尾向前计数（例如 -1 是最后一行）。仅当文件过大、无法一次读取时才提供。",
+      "thinking_budget": 4096
+    },
+    "da3bb886f41f31d2b1f56d0a6b2ba7d84ace9cd09edc25aa994cac1d06e95c85": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "示例：如果今天是 2026-12-18，而用户要求 \"latest React docs\"，请搜索 \"React documentation 2026\"，而不是 \"React documentation 2025\"",
       "thinking_budget": 4096
     },
     "dab136f39323bec42a238640c273a1bf0d13a21e04f41cccbbbb1f514655b09b": {
@@ -11035,6 +11084,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "如果能根据上下文回答，就直接回答。只有在没有答案就无法继续时才提问。",
+      "thinking_budget": 4096
+    },
+    "e2baa593f32d47a94e6dbd6eab4e86dbcaf5e694b4c4eb96b1ba49dbc7751ca6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "操作系统版本：linux 7.0.0-1024-azure",
       "thinking_budget": 4096
     },
     "e2fd6f75cebd5b256314b2cee7d59d7a839af60c2b6247b7d3168c9c20934b7e": {
