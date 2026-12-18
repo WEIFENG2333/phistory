@@ -1965,6 +1965,13 @@
       "text": "当前 DSH 文件策略：workspace-write。DSH 文件沙箱所执行的任何可用操作都可以修改会话工作区下的文件：\"$PHISTORY_WORKSPACE\"。某些平台临时区域也可能可写。",
       "thinking_budget": 4096
     },
+    "7be7d87392d939cdc43421ca8e8db91ea8947d5b6028033e11103a467fb1878a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-18T14:18:48+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未另行限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
+      "thinking_budget": 4096
+    },
     "7bf2908e9d61d512493a6d918c4411c1eaa8be2d565b29e89ed49c14fba9ea08": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2403,6 +2410,13 @@
       "text": "当某个设计方向或可能有用的接口会实质性地影响结果时，最多问一个简洁的关于结果或创意偏好的问题，并给出几个候选方向。否则直接推进；不要进行多轮问询或复杂的问卷。",
       "thinking_budget": 4096
     },
+    "a3a25eff07cea60d23f68ae138cc96822336ec140237dfcd622b3846ba51ebab": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-18T14:18:41+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未另行限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
+      "thinking_budget": 4096
+    },
     "a4405891da6ac60cf484768634fa24645a1872e21d663ade1574aa109242a2c1": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2436,6 +2450,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "Client 运行在浏览器页面中，适用于主题、布局、当前页面状态、Tool 卡片和 Slot UI。",
+      "thinking_budget": 4096
+    },
+    "a54ec0c0340d8fe2bb52c797d224fbf4567d44df418c1a77d1bf634cb17a231f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-18T14:18:36+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未另行限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
       "thinking_budget": 4096
     },
     "a56b21cf8a8b498f53471873cb7ce878a976843be337b44b7d65f3a3dd221ddb": {
@@ -3195,6 +3216,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "列出 Host 当前已知的每个 Cordis Inspect Provider，包括本地 Host Provider 以及从 Client 同步的最新清单。每个条目包括其平台、用途、只读方法和输入/输出 schema。在编写或配置插件之前先调用此工具，然后从其结果中为 cordis_inspect_query 选择 provider 和方法。不要猜测名称，也不要把 Inspect 方法当作插件代码可以调用的业务 Service。",
+      "thinking_budget": 4096
+    },
+    "da62f93be5e4dcdf8c5875c27cc6186de357874c47af38ddc9b377ab840f4859": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-18T14:18:43+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未另行限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
       "thinking_budget": 4096
     },
     "da9a64ddb12fd83301388e3bbf0b918f69e95dcb4dfe0d7470c8ef93770a2d0d": {
