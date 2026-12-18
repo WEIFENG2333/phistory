@@ -8,7 +8,7 @@ Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Buil
 
 **从这里开始：** [phistory.cc](https://phistory.cc/)
 
-> 每小时自动检查新版本，归档最近更新于 **2026-12-18 19:12 UTC**。
+> 每小时自动检查新版本，归档最近更新于 **2026-12-18 23:01 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,14 +73,14 @@ python -m http.server --directory .phistory-cache/site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-18 19:12 UTC
+最近抓取更新：2026-12-18 23:01 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
-| Claude Code | [2.1.352 - 2026-12-17](captures/claude-code/2.1.352/variants/default/prompt.md) | 473 | 842 | 2026-12-17 21:28 UTC |
+| Claude Code | [2.1.353 - 2026-12-18](captures/claude-code/2.1.353/variants/default/prompt.md) | 474 | 845 | 2026-12-18 23:00 UTC |
 | Codex CLI | [0.179.0 - 2026-12-17](captures/codex/0.179.0/variants/default/prompt.md) | 124 | 230 | 2026-12-18 00:56 UTC |
 | DeepSeek Harness | [0.3.0-rc.4 - 2026-12-17](captures/dsh/0.3.0-rc.4/variants/default/prompt.md) | 21 | 117 | 2026-12-18 14:18 UTC |
-| Antigravity CLI | [1.6.0 - 2026-12-17](captures/antigravity/1.6.0/variants/default/prompt.md) | 105 | 105 | 2026-12-17 16:51 UTC |
+| Antigravity CLI | [1.6.1 - 2026-12-18](captures/antigravity/1.6.1/variants/default/prompt.md) | 106 | 106 | 2026-12-18 23:01 UTC |
 | Claude Tag | [2026-10-18 - 2026-10-18](captures/claude-tag/2026-10-18/variants/default/prompt.md) | 4 | 4 | 2026-10-18 08:57 UTC |
 | Grokbot | [2026-12-04 - 2026-12-04](captures/grokbot/2026-12-04/variants/default/prompt.md) | 2 | 2 | 2026-12-04 03:03 UTC |
 | Grok Build | [2.0.25 - 2026-12-18](captures/grok/2.0.25/variants/default/prompt.md) | 157 | 157 | 2026-12-18 19:12 UTC |

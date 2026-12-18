@@ -13,10 +13,10 @@ Paths in `captures/index.json` are relative to the site root. Archived prompts a
 
 ## Latest prompts
 
-- [Claude Code 2.1.352 — Terminal](https://phistory.cc/captures/claude-code/2.1.352/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Claude Code 2.1.353 — Terminal](https://phistory.cc/captures/claude-code/2.1.353/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Codex CLI 0.179.0 — Default](https://phistory.cc/captures/codex/0.179.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [DeepSeek Harness 0.3.0-rc.4 — Default](https://phistory.cc/captures/dsh/0.3.0-rc.4/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
-- [Antigravity CLI 1.6.0 — Default](https://phistory.cc/captures/antigravity/1.6.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Antigravity CLI 1.6.1 — Default](https://phistory.cc/captures/antigravity/1.6.1/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Claude Tag 2026-10-18 — Default](https://phistory.cc/captures/claude-tag/2026-10-18/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Grokbot 2026-12-04 — Default](https://phistory.cc/captures/grokbot/2026-12-04/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Grok Build 2.0.25 — Default](https://phistory.cc/captures/grok/2.0.25/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.

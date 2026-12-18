@@ -112,6 +112,13 @@
       "text": "**不使用标题上方的 biscuit/pill 徽章**：放置在主标题正上方、带脉动圆点的 biscuit/pill 徽章。",
       "thinking_budget": 4096
     },
+    "0506e493502b67a7fc4c59040ec2a6af2b9bbda29a7e18e2ef3e14509ff9963e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "查看每种文件类型的选项及其说明，了解其默认值、限制和可用参数，以便更精确地控制从文件中提取的内容。",
+      "thinking_budget": 4096
+    },
     "0535ae64fe22bcc2564d5e5e75fdb574163846d64cfda6174cd992ee99ce5c74": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -148,6 +155,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "生成时所使用图像的可选绝对路径。如果你想编辑或合成图像，可以在这里传入图像。可以传入 artifact 图像和文件系统中的任何图像。注意：传入的图像不能超过 3 张。",
+      "thinking_budget": 4096
+    },
+    "0812960f4d763e8dd0370eab78c75a424d9ff2fe13a82e0727e0b9e74c6ec216": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要读取的起始行（含该行）。省略则从文件开头读取。仅对文本文件有效；请勿对二进制或媒体文件设置。",
       "thinking_budget": 4096
     },
     "081522aa5dbe717b3ca016f9791688ac0364cf7547f4df895490c818ad13716e": {
@@ -523,6 +537,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "使用带语言标识的围栏代码块来实现语法高亮：",
+      "thinking_budget": 4096
+    },
+    "1f939a5f698886ce9523bea80b40949a1855af428c678714621f3e4046c863d7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "无法读取大于 100 MB 的文件。",
       "thinking_budget": 4096
     },
     "20d2457dd48c1b883242734c68eca706d84caee7a6d70a24a6ec78f2dfca4297": {
@@ -936,6 +957,13 @@
       "text": "LineContent：匹配行的内容（仅当 MatchPerLine 为 true 时）\n结果总数上限为 50 个匹配。使用 Includes 选项按文件类型或特定路径进行过滤，以细化搜索。",
       "thinking_budget": 4096
     },
+    "38d2e3b8acf7df77896d153260991d9170a4d221b8848123faa7b3ad5050e017": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "此工具支持文本文件。",
+      "thinking_budget": 4096
+    },
     "399ede05f118e0e2bfaeca76d16fde58a11f9d7856f35e3dd624ede7e8136c62": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -1016,6 +1044,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "你应以非交互模式运行，这样用户无需输入任何内容，",
+      "thinking_budget": 4096
+    },
+    "3f48984784c3bfe3c2baa7b768497feaeaa6780e18b59a0d746d632991a7f367": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要读取的结束行（含该行）。省略则在每次读取的限制内读取到文件末尾。仅对文本文件有效；请勿对二进制或媒体文件设置。",
       "thinking_budget": 4096
     },
     "3f61ff9298640e0fb4e519925bc767b32dec478fdba3478eea26027040fc97e4": {
@@ -1721,6 +1756,13 @@
       "text": "简单的一次性回答——直接回复即可",
       "thinking_budget": 4096
     },
+    "7aaceafe1219dadfabdb853cf9f698bbe2a3cc6fd0cda09ad2aa54855dc54ab7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "行范围内的字节偏移量。当内容因字节限制被截断时，用于继续读取。仅对文本文件有效；请勿对二进制或媒体文件设置。",
+      "thinking_budget": 4096
+    },
     "7aae59df2f5d04c5546282a03b9534e0c827ccc43fc656c37b88c30b1edc21a1": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1790,6 +1832,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "**禁止使用的陈腐设计套路**：除非用户明确要求，否则不要使用以下任何设计模式：",
+      "thinking_budget": 4096
+    },
+    "81348aeb072dd96f2b20a41c0c7a2d97b5e71b164f24adb87436a1637f91f33f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "读取文件的内容。",
       "thinking_budget": 4096
     },
     "8158689ff610f6306b11759bd8c8b71f718598a4beeab13b2b6af3db734acd9a": {
@@ -2019,6 +2068,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "所做的改动",
+      "thinking_budget": 4096
+    },
+    "8de93d51adb1e68f3bb0fe268bf018cb6e25c91c1f06cde3ed24429a853ba534": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "每次读取最多返回 800 行或 46080 字节。",
       "thinking_budget": 4096
     },
     "8e1a884bb2822223908c2ccd39f280533dbc5ba757f16e3487a07a23b65ac14b": {

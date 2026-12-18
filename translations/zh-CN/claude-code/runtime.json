@@ -3831,6 +3831,13 @@
       "text": "**重要：** 两种模式加载工具的效果相同。不要在关键词搜索之后，再针对已返回的工具发起 `select:` 调用——这些工具已经加载。",
       "thinking_budget": 4096
     },
+    "38943143ab050e4873e3e9f256eedc238de6b2dc38b565ef9b5e6e36efd59fc1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "claude-api：Claude API、SDK、模型迁移以及 `ant` CLI（用于管理用户账户）的参考资料。\n触发条件——在回答问题、运行命令或打开文件之前，先阅读此技能（已经开始做了？现在就读）；不要因为它\"看起来是个一句话的小问题\"就跳过——触发时机：提示词中以任何形式提到 Claude/Anthropic（Claude、Anthropic、Fable、Opus、Sonnet、Haiku、`anthropic`、`@anthropic-ai`、`claude-*`、`us.anthropic.*`、`[1m]`、`agent_01…`）；用户询问 LLM 相关问题（定价/模型选择/限制/缓存）——绝不要凭记忆回答；任务涉及他们的 Claude Platform 账户；或者任务具有 LLM 特征且未指明提供商（智能体/MCP/工具定义/多智能体/RAG/LLM 评判/计算机使用；生成/摘要/提取/分类/改写/用自然语言对话；调试拒答/知识截止/流式传输/工具调用/token）。\n仅当正在处理其他提供商时才跳过（该条件优先于所有触发条件）：查询中提到了 OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama；或者 `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` 在项目中有命中（若未指明提供商，先运行这个 grep——不要 Read 该文件；如果没有命中，则加载此技能）。",
+      "thinking_budget": 4096
+    },
     "389a4939ae4c7a1222036c89a95b1b7836f4a947c66a549bedd8f7f730adccd9": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -7192,6 +7199,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "parallel(thunks: Array<() => Promise<any>>): Promise<any[]> — 并发运行多个任务。这是一个屏障：返回前会等待所有 thunk 完成。抛出异常（或其智能体出错）的 thunk 在结果数组中解析为 `null`——调用本身永远不会 reject，因此在使用结果前要 `.filter(Boolean)`。仅在确实需要同时拿到全部结果时使用。",
+      "thinking_budget": 4096
+    },
+    "6e0bb210bd955fdb0015c546a8a90b2279e401143f8c797ff96623a9f2d8aa51": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "update-config：使用此技能通过 settings.json 配置 Claude Code 的 harness。自动化行为（\"从现在起每次 X 时\"、\"每次 X 时\"、\"每当 X 时\"、\"在 X 之前/之后\"）需要在 settings.json 中定义 hooks——这些由 harness 执行，而不是 Claude，因此记忆/偏好无法实现它们。也适用于：权限（\"允许 X\"、\"添加权限\"、\"把权限移到\"）、自动模式（\"我在哪里管理审批\"）、环境变量（\"设置 X=Y\"）、hook 故障排查，或对 settings.json/settings.local.json 的任何更改。示例：\"允许 npm 命令\"、\"把 bq 权限添加到全局设置\"、\"设置 DEBUG=true\"、\"当 claude 停止时显示 X\"。对于主题/模型等简单设置，建议使用 /config 命令。",
       "thinking_budget": 4096
     },
     "6e1921f3b0b976187d3296b15a53487015837933ef12e5a148417dd3ab4767ad": {
@@ -10938,6 +10952,13 @@
       "text": "在 git 仓库中：在 `.claude/worktrees/` 内基于新分支创建一个新的 git 工作树。基准 ref 由 `worktree.baseRef` 设置决定：`fresh`（默认）从 origin/<default-branch> 分出；`head` 从你当前的本地 HEAD 分出",
       "thinking_budget": 4096
     },
+    "aba631b4b7f666b14c4031c076c62bff819b4cb35b0d314d131d1423f93027b3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "操作系统版本：Linux 7.0.0-1024-azure",
+      "thinking_budget": 4096
+    },
     "abbbdb82c93946b1f1482e62e25b92db09ab10d118e51a3d0525a8ec01d7556a": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -13028,6 +13049,13 @@
       "text": "cd /foo/bar && pytest tests",
       "thinking_budget": 4096
     },
+    "cb1905441fa6564a75f826eeed42d2b348e732a52d37449126711571d3813131": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**delete**：仅使用 `url` 时，会永久删除一个已发布的 artifact，此操作无法撤销，并且会使该链接对所有访问者失效。Claude 只在对方要求删除该 artifact 时才会这样做，绝不会自行主动删除，也绝不会以此让页面下线或取消发布——取消发布由对方在其 Share 菜单中更改谁可以打开它来完成；每次删除都需对方确认，删除之后 Claude 会按对方想要的方式把内容交还给他们。",
+      "thinking_budget": 4096
+    },
     "cb23e2bf8ec82321e0900b0f79e5bd824a71d253eab2ff59fc6eb393bef5a227": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -14980,6 +15008,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "你由名为 Sonnet 4 的模型提供支持。确切的模型 ID 是 claude-sonnet-4-20250514。",
+      "thinking_budget": 4096
+    },
+    "e96bd57fbb8d7bab08bef20a0db7cb75c5d53396b336f06a168c6d9605c627c5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "claude-code-guide：当用户就以下主题提问（\"Can Claude...\"、\"Does Claude...\"、\"How do I...\"）时使用此智能体：(1) Claude Code（该 CLI 工具）——功能、hooks、斜杠命令、MCP 服务器、设置、IDE 集成、键盘快捷键；(2) Claude Agent SDK——构建自定义智能体；(3) Claude API（原 Anthropic API）——用于直接向 Claude 传递消息的 Messages API、用于在你自己的工具上运行智能体循环的 Tool Runner（`client.beta.messages.tool_runner`）、手动工具使用循环、用于带有受管沙箱的服务器托管智能体的 Managed Agents、提示词缓存，以及常规 Anthropic SDK 用法；(4) Claude Tag（Slack 中的 Claude）——它是什么、如何为 Slack 工作区进行设置、`/install-slack-app`；(5) `claude plugin eval`（编写和运行插件评测套件、其 JSON/报告、沙箱、CI）以及 `/skill-doctor` 报告；(6) Claude Ship（Code Review、PR Steward、用于 GitHub PR 的 Claude Approvals）——它是什么、安装与设置。**重要：** 在启动新智能体之前，先检查是否已有正在运行或最近完成的 claude-code-guide 智能体，可以通过 SendMessage 继续使用它。（工具：Bash、Read、WebFetch、WebSearch）",
       "thinking_budget": 4096
     },
     "e977800fdcc8beefcc2987fd6dc8b441586439e2b708cbcc20cfc74a93022ed5": {
