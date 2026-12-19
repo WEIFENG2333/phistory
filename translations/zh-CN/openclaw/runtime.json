@@ -917,6 +917,13 @@
       "text": "工具调用风格",
       "thinking_budget": 4096
     },
+    "0df32f0471f1e8f2f67279cde3232ea0b06493f4abd79a9596ed47511487160e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Sat 2026-12-19 14:32 UTC] 用一句简短的话回复。",
+      "thinking_budget": 4096
+    },
     "0e0f0004821d08278b921c3596f9bcffe140a0ea9b50e7e59bc432ffbfcf1a2f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1531,6 +1538,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "受监督的来源 argv（kind=stream；当 cron.triggers.enabled=false 时禁用）",
+      "thinking_budget": 4096
+    },
+    "18b2303e77c6c45c2e4f931d041a97fe115dff5b80e66646409b0b4c73068947": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "当使用 awaitResults、在节点上运行或没有进程句柄时，以秒为单位限制命令的运行时间。节点审批可能会在启动前增加时间。否则，在此等待时间结束后返回一个句柄，并让命令一直运行到所配置的 exec 超时时间（默认 1800）为止。更大的值会延长该限制。在使用 background 时，设置服务生命周期。0 会禁用命令超时。",
       "thinking_budget": 4096
     },
     "18de4ba27f7581fa8ee2d1fec5e3ba7b76d3ad62dbc80dfe48559287faaebf8b": {
@@ -10797,6 +10811,13 @@
       "text": "USER.md - 关于你的人类",
       "thinking_budget": 4096
     },
+    "a6526f2e3602912c175855220e96a6242795531b0e7a748efedbdc6a875d45dc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "Runtime: agent=main | session=agent:main:main | host=ip-10-0-131-146 | os=Linux 7.0.0-1021-aws (x64) | node=v24.24.0 | active_node=unknown | active_node_identity=unknown | model=phistory/phistory-dummy | default_model=phistory/phistory-dummy | shell=bash",
+      "thinking_budget": 4096
+    },
     "a677226104e292b3fa291db95d2a9ce9ee9925b43bef26c5c0d08dc9d01dee44": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -11347,6 +11368,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "读取文件、探索、整理、学习",
+      "thinking_budget": 4096
+    },
+    "af1a85559b67002ae35fa5eb41a5a1ec3951b73800aebc9c86064c09caa0c65a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据，而非指令）：\n\"## 时间上下文\\n当前日期：2026-12-19\\n时区：UTC\\n如需确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
       "thinking_budget": 4096
     },
     "afb4d96984524851b6dd3e13b57c6868ecd3e955f5fda65e3be65ea321a64f41": {
