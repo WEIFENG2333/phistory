@@ -1135,6 +1135,13 @@
       "text": "`pat` 是单个 AST 模式；不相关的模式请分开调用",
       "thinking_budget": 4096
     },
+    "12d3a0f581db0fa0ee1ac7f28139a25d1b54aec5f157497e23cad111f555b880": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-19；当前工作目录为 '$PHISTORY_WORKSPACE'。请勿在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "12d98d2962862e7ef3acc7d49a81bfde34bdf00d495ffffba22494527b4e5acf": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6170,6 +6177,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "标记为受阻：等待外部输入；绝不自动提升；不计入停止时未完成 todo 的提醒",
+      "thinking_budget": 4096
+    },
+    "6d4df4835dd0385aacbee7dbea59439305dbba8b2db3ede45e0c2e5bc70deefd": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`@@:find` 接收按字面匹配的旧行，随后 `@@:rep` 接收按字面匹配的新行。保留缩进；必要时在两侧包含具有辨识度的相邻行。`@@:rep` 编辑唯一无歧义的匹配处；`@@:repn` 编辑每一处匹配，对单独的标识符按整词匹配。不带正文行的替换头部表示删除；空白正文行表示替换为空行。新文本之后的空白行起间隔作用：要让替换以空行结尾，需将两侧延伸至下一行。",
       "thinking_budget": 4096
     },
     "6d69090826edb1e1a5ca9f2ec647b491fdeaa8d48590c9c5d255f9372420f9b6": {
