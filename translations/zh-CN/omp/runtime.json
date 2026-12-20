@@ -10904,6 +10904,13 @@
       "text": "可用的辅助工具：mkdir, head, tail, wc, sort, ls, find, grep, rg, fd, cat, uniq, base64, cmp, md5sum, sha{1,224,256,384,512}sum, b2sum, basename, dirname, readlink, realpath, touch, stat, date, mktemp, seq, yes, printenv, truncate, tac, nproc, uname, whoami, hostname, which, diff, cut, tee, tr, paste, comm, sed, xargs, jq, rm, mv, ln, ts, sponge, ifne, isutf8, combine, errno",
       "thinking_budget": 4096
     },
+    "c124e67a56c64419a4fc81b3d0df04bc870f96d6d18d9156a8c69acc06f70b8d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-20；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "c125df386e8940eca2fcc7f50bf507daf8c2f8f81754159f4c5ec76eeeee1bb5": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
