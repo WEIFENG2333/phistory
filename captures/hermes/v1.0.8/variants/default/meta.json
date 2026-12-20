@@ -1,0 +1,52 @@
+{
+  "agent_id": "hermes",
+  "agent": "Hermes Agent",
+  "package": "NousResearch/hermes-agent",
+  "version": "v1.0.8",
+  "variant": {
+    "id": "default",
+    "label": "Default",
+    "dimensions": {}
+  },
+  "requested": {},
+  "observed": {
+    "provider": "openai-chat",
+    "model": "phistory-dummy",
+    "tool_count": 19
+  },
+  "published_at": "2026-12-20T08:07:16Z",
+  "tarball_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+  "binary_version": "Hermes Agent vunknown (2026.9.24)\nInstall directory: /home/runner/work/phistory/phistory/.phistory-cache/installs/hermes/v1.0.8/source/hermes-agent-1.0.8\nInstall method: unknown\nPython: 3.14.4\nOpenAI SDK: 2.54.0",
+  "captured_at": "2026-12-20T13:42:24.509696+00:00",
+  "tap_client": "hermes",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "duration_seconds": 34.879,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "hermes",
+    "--no-yolo",
+    "--export-prompt",
+    ".tap/tap-export.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "reverse",
+    "--",
+    "chat",
+    "-q",
+    "Reply with one short sentence.",
+    "--yolo",
+    "-Q",
+    "--provider",
+    "openrouter",
+    "--model",
+    "phistory-dummy"
+  ]
+}
