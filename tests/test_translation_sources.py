@@ -3,12 +3,12 @@ from copy import deepcopy
 
 import pytest
 
+from phistory.prompt import select_main_trace_record
 from phistory.translation.segments import (
     MAX_SEGMENT_CHARS,
     extract_markdown,
     extract_trace,
     needs_translation,
-    select_main_trace_record,
     source_hash,
 )
 from phistory.translation.storage import (
@@ -316,6 +316,14 @@ def test_trace_primary_request_matches_tool_count_and_keeps_raw_immutable():
     assert records == saved
     assert select_main_trace_record([{"request": {"body": {}}}]) is None
     assert extract_trace("").index["fields"] == []
+
+
+def test_translation_prefers_full_tool_turn_over_title_request():
+    records = [
+        {"request": {"body": {"instructions": "Generate a title.", "input": "hello"}}},
+        {"request": {"body": {"input": "hello", "tools": [{"name": f"tool_{i}"} for i in range(12)]}}},
+    ]
+    assert extract_trace("\n".join(map(json.dumps, records))).index["selected_record"] == 1
 
 
 def test_responses_nested_namespace_and_schema_fields():

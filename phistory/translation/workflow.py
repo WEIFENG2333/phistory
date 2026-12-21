@@ -42,7 +42,7 @@ def translate_archive(
     progress: Callable[[str], None] = print,
 ) -> list[TranslationResult]:
     """Extract archived prose and persist only missing translations, batch by batch."""
-    from phistory.render import _version_key, read_capture_rows
+    from phistory.render import _release_key, read_capture_rows
 
     translation_root = translation_root or root.parent / "translations"
     grouped = defaultdict(list)
@@ -52,7 +52,8 @@ def translate_archive(
     results = []
     for agent_id, rows in sorted(grouped.items()):
         if latest_captured is not None:
-            versions = sorted({row["version"] for row in rows}, key=_version_key, reverse=True)[:latest_captured]
+            ordered = sorted(rows, key=_release_key, reverse=True)
+            versions = list(dict.fromkeys(row["version"] for row in ordered))[:latest_captured]
             rows = [row for row in rows if row["version"] in versions]
         dictionary = read_dictionary(translation_root, agent_id)
         all_segments = {}

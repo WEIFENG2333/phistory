@@ -21,6 +21,18 @@ def capture(root: Path, version: str, text: str):
     return path
 
 
+def test_latest_translation_uses_release_date_across_version_scheme_changes(tmp_path):
+    root = tmp_path / "captures"
+    for version, date, text in [
+        ("v2026.9.24", "2026-09-24", "Old release."),
+        ("v1.0.8", "2026-12-20", "First new paragraph.\n\nSecond new paragraph."),
+    ]:
+        meta = capture(root, version, text) / "meta.json"
+        meta.write_text(json.dumps({"version": version, "published_at": date + "T00:00:00Z"}))
+    [result] = translate_archive(root, latest_captured=1, dry_run=True)
+    assert result.total == 2
+
+
 def publish(root: Path):
     site = root.parent / "site"
     build_site(root, site)

@@ -8,6 +8,7 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
+from phistory.prompt import select_main_trace_record
 from phistory.translation.templates import trace_template
 
 EXTRACTOR_VERSION = "2"
@@ -307,61 +308,6 @@ def _request_body(record: dict) -> tuple[dict, tuple]:
     if isinstance(body.get("request"), dict):
         return body["request"], ("request", "body", "request")
     return body, ("request", "body")
-
-
-def _tool_leaves(tools):
-    if not isinstance(tools, list):
-        return 0
-    count = 0
-    for tool in tools:
-        if not isinstance(tool, dict):
-            continue
-        nested = tool.get("tools")
-        if isinstance(nested, list) and any(isinstance(item, dict) for item in nested):
-            count += _tool_leaves(nested)
-        else:
-            declarations = tool.get("functionDeclarations", tool.get("function_declarations"))
-            count += sum(isinstance(item, dict) for item in declarations) if isinstance(declarations, list) else 1
-    return count
-
-
-def trace_record_score(record: dict) -> int:
-    body, _ = _request_body(record)
-    weights = {
-        "system": 100,
-        "instructions": 100,
-        "system_instruction": 100,
-        "systemInstruction": 100,
-        "messages": 35,
-        "input": 35,
-        "contents": 35,
-        "tools": 20,
-        "toolConfig": 20,
-    }
-    score = sum(weight for key, weight in weights.items() if key in body)
-    score += _tool_leaves(body.get("tools"))
-    for item in body.get("input", []) if isinstance(body.get("input"), list) else []:
-        if isinstance(item, dict) and item.get("type") == "additional_tools":
-            score += _tool_leaves(item.get("tools"))
-    config = body.get("toolConfig")
-    if isinstance(config, dict) and isinstance(config.get("tools"), list):
-        score += sum(isinstance(item, dict) and isinstance(item.get("toolSpec"), dict) for item in config["tools"])
-    tools = body.get("tools")
-    config = body.get("tool_config")
-    declarations = tools.get("functionDeclarations") if isinstance(tools, dict) else None
-    if declarations is None and isinstance(config, dict):
-        declarations = config.get("function_declarations")
-    if isinstance(declarations, list):
-        score += sum(isinstance(item, dict) for item in declarations)
-    return score
-
-
-def select_main_trace_record(records: list[dict]) -> int | None:
-    """Match the website's highest-scoring prompt request; keep the first on ties."""
-    if not records:
-        return None
-    index = max(range(len(records)), key=lambda position: trace_record_score(records[position]))
-    return index if trace_record_score(records[index]) > 0 else None
 
 
 def _schema_type_hint(value: dict) -> dict:
