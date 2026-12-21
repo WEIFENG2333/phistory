@@ -12,6 +12,7 @@ HomeProfile = Literal[
     "none",
     "antigravity",
     "claude",
+    "codex",
     "dsh",
     "grok",
     "hermes",
@@ -37,6 +38,9 @@ class CaptureVariant:
     extra_env: dict[str, str] = field(default_factory=dict)
     # Text typed into an interactive TUI to make it issue one prompt-bearing request.
     pty_message: str = ""
+    ready_text: str = ""
+    # Visible startup option and its one-based menu position in a fresh workspace.
+    startup_choice: tuple[str, int] | None = None
     tap_mode: TapMode | None = None
     bootstrap_responses: str | None = None
     required_tools: tuple[str, ...] = ()
@@ -61,7 +65,6 @@ class AgentSpec:
     home_profile: HomeProfile = "none"
     tap_mode: TapMode = "auto"
     extra_env: dict[str, str] = field(default_factory=dict)
-    fake_chatgpt_auth: bool = False
     release_asset: str | None = None
     release_asset_binary: str | None = None
     release_manifest_url: str | None = None

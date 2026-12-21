@@ -10,6 +10,7 @@ from __future__ import annotations
 import fcntl
 import os
 import pty
+import re
 import select
 import signal
 import struct
@@ -30,10 +31,23 @@ TERMINAL_SIZE = (45, 120)
 BATCH_ENV = ("CI", "GITHUB_ACTIONS", "CLAUDECODE", "CLAUDE_CODE_ENTRYPOINT")
 
 
+def _screen_text(data: bytes) -> bytes:
+    # TUIs may position each word with escape sequences instead of spaces.
+    return b"".join(re.sub(rb"\x1b\[[0-?]*[ -/]*[@-~]", b"", data).split())
+
+
+def _has_turn(context: CaptureRunContext, message: str) -> bool:
+    return captured_prompt(
+        context.tap_output_dir, message=message, required_tools=context.target.variant.required_tools
+    )
+
+
 def run_pty(context: CaptureRunContext) -> CaptureExecution:
     argv = tap_command(context.target, context.tap_output_dir)
     message = context.target.variant.pty_message or "Reply with one short sentence."
     transcript, returncode = _session(argv, context, message)
+    if not _has_turn(context, message):
+        raise RuntimeError("terminal did not emit a tool-bearing request containing the submitted message")
     result = CommandResult(tuple(argv), returncode, transcript, "")
     return CaptureExecution(result, {"surface": "interactive-tty"})
 
@@ -56,19 +70,33 @@ def _session(argv: list[str], context: CaptureRunContext, message: str) -> tuple
 
     buffer = bytearray()
     started = time.monotonic()
-    typed = submitted = False
+    choice = context.target.variant.startup_choice
+    ready_text = context.target.variant.ready_text.encode()
+    typed = submitted = message in argv
+    ready_at = started + SETTLE_SECONDS
     try:
         while time.monotonic() - started < CAPTURE_TIMEOUT_SECONDS:
-            elapsed = time.monotonic() - started
             _drain(controller, buffer, timeout=0.3)
-            if not typed and elapsed > SETTLE_SECONDS:
+            now = time.monotonic()
+            if submitted and _has_turn(context, message):
+                break
+            if choice and _screen_text(choice[0].encode()) in _screen_text(buffer):
+                # Wait for input handling to start, then send distinct navigation and confirm events.
+                time.sleep(1)
+                for _ in range(choice[1] - 1):
+                    os.write(controller, b"\x1b[B")
+                    time.sleep(0.5)
+                os.write(controller, b"\r")
+                choice = None
+                ready_at = time.monotonic() + SETTLE_SECONDS
+            elif not typed and now >= ready_at and ready_text in buffer:
                 os.write(controller, message.encode())
+                choice = None
                 typed = True
-            elif typed and not submitted and elapsed > SETTLE_SECONDS + SUBMIT_DELAY_SECONDS:
+                ready_at = now + SUBMIT_DELAY_SECONDS
+            elif typed and not submitted and now >= ready_at:
                 os.write(controller, b"\r")
                 submitted = True
-            elif submitted and captured_prompt(context.tap_output_dir):
-                break
             if process.poll() is not None:
                 break
     finally:

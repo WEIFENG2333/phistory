@@ -1,6 +1,6 @@
 # System Prompt
 
-## Block 1 · system message
+## Block 1 · developer message
 
 You are MiMoCode, an interactive CLI tool that helps users with software engineering tasks. Use the instructions below and the tools available to you to assist the user.
 
@@ -248,8 +248,7 @@ Skills available in this session:
 
 ## Message 1 · user · input_text
 
-"Reply with one short sentence."
-
+Reply with one short sentence.
 
 ## Message 2 · user · system-reminder
 
@@ -1596,6 +1595,109 @@ Usage:
   },
   "required": [
     "notebook_path"
+  ],
+  "additionalProperties": false
+}
+```
+
+## plan_exit
+
+Request to exit plan mode and switch to build agent for implementation.
+
+This tool is always present regardless of current mode. It is only effective in plan mode — calling it from any other mode will return an error.
+
+Call this tool:
+- After you have written a complete plan to the plan file
+- After you have clarified any questions with the user
+- When you are confident the plan is ready for implementation
+
+Do NOT call this tool:
+- If you are not currently in plan mode
+- Before you have created or finalized the plan
+- If you still have unanswered questions about the implementation
+- If the user has indicated they want to continue planning
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": false
+}
+```
+
+## question
+
+Use this tool when you need to ask the user questions during execution. This allows you to:
+1. Gather user preferences or requirements
+2. Clarify ambiguous instructions
+3. Get decisions on implementation choices as you work
+4. Offer choices to the user about what direction to take.
+
+Usage notes:
+- When `custom` is enabled (default), a "Type your own answer" option is added automatically; don't include "Other" or catch-all options
+- Answers are returned as arrays of labels; set `multiple: true` to allow selecting more than one
+- If you recommend a specific option, make that the first option in the list and add "(Recommended)" at the end of the label
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "questions": {
+      "description": "Questions to ask",
+      "type": "array",
+      "items": {
+        "ref": "QuestionPrompt",
+        "type": "object",
+        "properties": {
+          "question": {
+            "description": "Complete question",
+            "type": "string"
+          },
+          "header": {
+            "description": "Very short label (max 30 chars)",
+            "type": "string"
+          },
+          "options": {
+            "description": "Available choices",
+            "type": "array",
+            "items": {
+              "ref": "QuestionOption",
+              "type": "object",
+              "properties": {
+                "label": {
+                  "description": "Display text (1-5 words, concise)",
+                  "type": "string"
+                },
+                "description": {
+                  "description": "Explanation of choice",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "label",
+                "description"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "multiple": {
+            "description": "Allow selecting multiple choices",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "question",
+          "header",
+          "options"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "questions"
   ],
   "additionalProperties": false
 }

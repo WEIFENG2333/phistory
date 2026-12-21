@@ -137,10 +137,10 @@ Skills are grouped by scope (`Project`, `User`, `Extra`, `Built-in`) so you can 
 
 ### Built-in
 - kimi-cli-help
-  - Path: $PHISTORY_INSTALL/lib/python3.12/site-packages/kimi_cli/skills/kimi-cli-help/SKILL.md
+  - Path: $PHISTORY_INSTALL/lib/python3.13/site-packages/kimi_cli/skills/kimi-cli-help/SKILL.md
   - Description: Answer Kimi Code CLI usage, configuration, and troubleshooting questions. Use when user asks about Kimi Code CLI installation, setup, configuration, slash commands, keyboard shortcuts, MCP integration, providers, environment variables, how something works internally, or any questions about Kimi Code CLI itself.
 - skill-creator
-  - Path: $PHISTORY_INSTALL/lib/python3.12/site-packages/kimi_cli/skills/skill-creator/SKILL.md
+  - Path: $PHISTORY_INSTALL/lib/python3.13/site-packages/kimi_cli/skills/skill-creator/SKILL.md
   - Description: Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Kimi's capabilities with specialized knowledge, workflows, or tool integrations.
 
 ## How to use skills

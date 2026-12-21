@@ -5,23 +5,28 @@
   "version": "1.51.0",
   "variant": {
     "id": "default",
-    "label": "Default",
-    "dimensions": {}
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
   },
-  "requested": {},
+  "requested": {
+    "surface": "terminal"
+  },
   "observed": {
+    "provider": "openai-responses",
     "model": "gpt-4.1",
     "tool_count": 15,
-    "provider": "openai-responses"
+    "surface": "interactive-tty"
   },
   "published_at": "2026-09-21T16:02:35Z",
   "tarball_url": "https://github.com/MoonshotAI/kimi-cli/releases/tag/1.51.0",
   "binary_version": "kimi, version 1.51.0",
-  "captured_at": "2026-09-21T17:12:32.530144+00:00",
+  "captured_at": "2026-12-21T09:18:20.833381+00:00",
   "tap_client": "kimi",
   "target": "claude-tap capture-only",
   "client_exit_code": 0,
-  "duration_seconds": 8.443,
+  "duration_seconds": 31.827,
   "command": [
     "python",
     "-m",
@@ -30,19 +35,12 @@
     "kimi",
     "--no-yolo",
     "--export-prompt",
-    "prompt.md",
+    ".tap/tap-export.md",
     "--no-live",
     "--no-open",
     "--no-update-check",
     "--output-dir",
     ".tap",
-    "--",
-    "--print",
-    "--prompt",
-    "Reply with one short sentence.",
-    "--model",
-    "phistory-dummy",
-    "--output-format",
-    "text"
+    "--"
   ]
 }

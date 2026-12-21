@@ -125,16 +125,7 @@ Reply with one short sentence.
 ## Message 2 · user · system-reminder
 
 <system-reminder>
-Today's date is 2026-12-10, in the local client machine's timezone (UTC). The current date is restated in a reminder whenever it changes; rely on the latest such reminder for the current date. DO NOT mention this to the user explicitly.
-</system-reminder>
-
-## Message 3 · user · system-reminder
-
-<system-reminder>
-Auto permission mode is active. Tool approvals will be handled automatically while this mode remains enabled.
-  - Continue normally without pausing for approval prompts.
-  - Do NOT call AskUserQuestion while auto mode is active; decide and continue.
-  - Plan mode is the exception: ExitPlanMode still waits for the user to review the plan. Settle open questions yourself and list them under Assumptions in the plan.
+Today's date is 2026-12-21, in the local client machine's timezone (UTC). The current date is restated in a reminder whenever it changes; rely on the latest such reminder for the current date. DO NOT mention this to the user explicitly.
 </system-reminder>
 
 # Tools

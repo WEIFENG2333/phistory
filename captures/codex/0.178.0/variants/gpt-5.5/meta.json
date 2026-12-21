@@ -7,25 +7,28 @@
     "id": "gpt-5.5",
     "label": "GPT-5.5",
     "dimensions": {
+      "surface": "terminal",
       "model": "gpt-5.5"
     }
   },
   "requested": {
+    "surface": "terminal",
     "model": "gpt-5.5"
   },
   "observed": {
     "provider": "openai-responses",
     "model": "gpt-5.5",
-    "tool_count": 11
+    "tool_count": 10,
+    "surface": "interactive-tty"
   },
   "published_at": "2026-12-15T22:19:09.151Z",
-  "tarball_url": "https://registry.npmjs.org/@openai/codex/-/codex-0.178.0.tgz",
+  "tarball_url": null,
   "binary_version": "codex-cli 0.178.0",
-  "captured_at": "2026-12-16T01:29:45.211740+00:00",
+  "captured_at": "2026-12-21T09:18:25.254619+00:00",
   "tap_client": "codex",
   "target": "claude-tap capture-only",
   "client_exit_code": 0,
-  "duration_seconds": 1.954,
+  "duration_seconds": 20.266,
   "command": [
     "python",
     "-m",
@@ -41,11 +44,7 @@
     "--output-dir",
     ".tap",
     "--",
-    "exec",
-    "Reply with one short sentence.",
     "--model",
-    "gpt-5.5",
-    "--skip-git-repo-check",
-    "--json"
+    "gpt-5.5"
   ]
 }

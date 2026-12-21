@@ -2,22 +2,30 @@ from __future__ import annotations
 
 from phistory.models import AgentSpec, CaptureDriver, CaptureVariant
 
+_MESSAGE = "Reply with one short sentence."
 
-def _default(
-    run_args: tuple[str, ...] = (),
-    *,
-    label: str = "Default",
-    driver: CaptureDriver = "oneshot",
+
+def _terminal(
+    *args: str,
+    variant_id: str = "default",
+    label: str = "Terminal",
     dimensions: dict[str, str] | None = None,
-    pty_message: str = "",
+    ready_text: str = "",
+    startup_choice: tuple[str, int] | None = None,
+    bootstrap_responses: str | None = None,
+    required_tools: tuple[str, ...] = (),
 ) -> CaptureVariant:
     return CaptureVariant(
-        id="default",
+        id=variant_id,
         label=label,
-        run_args=run_args,
-        driver=driver,
-        dimensions=dimensions or {},
-        pty_message=pty_message,
+        driver="pty",
+        dimensions={"surface": "terminal", **(dimensions or {})},
+        run_args=("--no-yolo", "--", *args) if args else ("--no-yolo",),
+        pty_message=_MESSAGE,
+        ready_text=ready_text,
+        startup_choice=startup_choice,
+        bootstrap_responses=bootstrap_responses,
+        required_tools=required_tools,
     )
 
 
@@ -28,7 +36,6 @@ def _variant(
     *,
     driver: CaptureDriver = "oneshot",
     dimensions: dict[str, str] | None = None,
-    pty_message: str = "",
 ) -> CaptureVariant:
     return CaptureVariant(
         id=variant_id,
@@ -36,7 +43,6 @@ def _variant(
         run_args=run_args,
         driver=driver,
         dimensions=dimensions or {},
-        pty_message=pty_message,
     )
 
 
@@ -51,13 +57,7 @@ CLAUDE_CODE = AgentSpec(
         "DISABLE_UPDATES": "1",
     },
     home_profile="claude",
-    default_variant=_default(
-        ("--no-yolo",),
-        label="Terminal",
-        driver="pty",
-        dimensions={"surface": "terminal"},
-        pty_message="Reply with one short sentence.",
-    ),
+    default_variant=_terminal(),
     variants=(
         _variant(
             "sdk",
@@ -67,7 +67,7 @@ CLAUDE_CODE = AgentSpec(
                 "--",
                 "--no-session-persistence",
                 "-p",
-                "Reply with one short sentence.",
+                _MESSAGE,
             ),
             dimensions={"surface": "headless"},
         ),
@@ -78,7 +78,7 @@ CLAUDE_CODE = AgentSpec(
             driver="pty",
             dimensions={"surface": "terminal", "mode": "code"},
             extra_env={"CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "1"},
-            pty_message="Reply with one short sentence.",
+            pty_message=_MESSAGE,
             tap_mode="forward",
             bootstrap_responses="claude-code-mode.json",
             required_tools=("REPL",),
@@ -91,55 +91,24 @@ CODEX = AgentSpec(
     display_name="Codex CLI",
     package="@openai/codex",
     tap_client="codex",
-    fake_env={},
+    fake_env={"OPENAI_API_KEY": "phistory-fake-api-key"},
     extra_env={
         "DISABLE_AUTOUPDATER": "1",
         "DISABLE_UPDATES": "1",
         "CI": "1",
     },
-    fake_chatgpt_auth=True,
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "exec",
-            "Reply with one short sentence.",
-            "--skip-git-repo-check",
-            "--json",
-        ),
-        dimensions={"memory": "synthetic"},
-    ),
-    variants=(
-        _variant(
-            "gpt-5.5",
-            "GPT-5.5",
-            (
-                "--no-yolo",
-                "--",
-                "exec",
-                "Reply with one short sentence.",
-                "--model",
-                "gpt-5.5",
-                "--skip-git-repo-check",
-                "--json",
-            ),
-            dimensions={"model": "gpt-5.5"},
-        ),
-        _variant(
-            "gpt-5.6",
-            "GPT-5.6",
-            (
-                "--no-yolo",
-                "--",
-                "exec",
-                "Reply with one short sentence.",
-                "--model",
-                "gpt-5.6",
-                "--skip-git-repo-check",
-                "--json",
-            ),
-            dimensions={"model": "gpt-5.6"},
-        ),
+    home_profile="codex",
+    default_variant=_terminal(dimensions={"memory": "synthetic"}),
+    variants=tuple(
+        _terminal(
+            "--model",
+            model,
+            variant_id=model,
+            label=model.upper(),
+            dimensions={"model": model},
+            startup_choice=("Use existing model", 2),
+        )
+        for model in ("gpt-5.5", "gpt-5.6")
     ),
 )
 
@@ -160,16 +129,10 @@ ANTIGRAVITY = AgentSpec(
     },
     home_profile="antigravity",
     tap_mode="forward",
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "--print",
-            "Reply with one short sentence.",
-            "--print-timeout",
-            "1s",
-            "--dangerously-skip-permissions",
-        )
+    default_variant=_terminal(
+        startup_choice=("Yes, I trust this folder", 1),
+        bootstrap_responses="antigravity.json",
+        required_tools=("invoke_subagent", "swarm", "run_workflow", "update_steps"),
     ),
 )
 
@@ -187,7 +150,9 @@ DSH = AgentSpec(
     },
     home_profile="dsh",
     tap_mode="forward",
-    default_variant=_default(
+    default_variant=_variant(
+        "default",
+        "Default",
         ("--no-yolo", "--", "web"),
         driver="dsh-web",
         dimensions={"surface": "web"},
@@ -196,7 +161,7 @@ DSH = AgentSpec(
         _variant(
             "headless",
             "Headless",
-            ("--no-yolo", "--", "--profile", "headless", "Reply with one short sentence."),
+            ("--no-yolo", "--", "--profile", "headless", _MESSAGE),
             dimensions={"surface": "headless"},
         ),
         _variant(
@@ -249,15 +214,7 @@ GROK = AgentSpec(
         "CI": "1",
     },
     home_profile="grok",
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "--no-auto-update",
-            "--single",
-            "Reply with one short sentence.",
-        )
-    ),
+    default_variant=_terminal("--no-auto-update", required_tools=("Read",)),
 )
 
 KIMI_CODE = AgentSpec(
@@ -276,17 +233,9 @@ KIMI_CODE = AgentSpec(
         "KIMI_TELEMETRY_DISABLED": "1",
         "CI": "1",
     },
+    node_runtime="node@24",
     home_profile="kimi-code",
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "--prompt",
-            "Reply with one short sentence.",
-            "--output-format",
-            "text",
-        )
-    ),
+    default_variant=_terminal(startup_choice=("Trust and continue", 1)),
 )
 
 MIMO = AgentSpec(
@@ -296,7 +245,6 @@ MIMO = AgentSpec(
     tap_client="mimo",
     fake_env={
         "OPENAI_API_KEY": "phistory-fake-api-key",
-        "ANTHROPIC_API_KEY": "phistory-fake-api-key",
     },
     extra_env={
         "DISABLE_AUTOUPDATER": "1",
@@ -305,20 +253,11 @@ MIMO = AgentSpec(
     },
     home_profile="mimo",
     tap_mode="reverse",
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "run",
-            "Reply with one short sentence.",
-            "--model",
-            "openai/gpt-4.1",
-            "--format",
-            "json",
-            "--dir",
-            ".",
-            "--dangerously-skip-permissions",
-        )
+    default_variant=_terminal(
+        "--prompt",
+        _MESSAGE,
+        startup_choice=("Yes, I trust this folder", 1),
+        required_tools=("question",),
     ),
 )
 
@@ -335,21 +274,7 @@ OPENCLAW = AgentSpec(
     },
     node_runtime="node@24",
     home_profile="openclaw",
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "agent",
-            "--local",
-            "--agent",
-            "main",
-            "--message",
-            "Reply with one short sentence.",
-            "--json",
-            "--timeout",
-            "20",
-        )
-    ),
+    default_variant=_terminal("tui", "--local", "--message", _MESSAGE),
 )
 
 HERMES = AgentSpec(
@@ -371,21 +296,7 @@ HERMES = AgentSpec(
     },
     home_profile="hermes",
     tap_mode="reverse",
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "chat",
-            "-q",
-            "Reply with one short sentence.",
-            "--yolo",
-            "-Q",
-            "--provider",
-            "openrouter",
-            "--model",
-            "phistory-dummy",
-        )
-    ),
+    default_variant=_terminal("chat", ready_text="❯"),
 )
 
 KIMI = AgentSpec(
@@ -407,19 +318,7 @@ KIMI = AgentSpec(
     home_profile="kimi",
     # 1.52.0 replaces the CLI with an end-of-life notice and emits no request.
     last_supported_version="1.51.0",
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "--print",
-            "--prompt",
-            "Reply with one short sentence.",
-            "--model",
-            "phistory-dummy",
-            "--output-format",
-            "text",
-        )
-    ),
+    default_variant=_terminal(),
 )
 
 OPENCODE = AgentSpec(
@@ -435,20 +334,7 @@ OPENCODE = AgentSpec(
     },
     home_profile="opencode",
     tap_mode="reverse",
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "run",
-            "Reply with one short sentence.",
-            "--model",
-            "openai/gpt-4.1",
-            "--format",
-            "json",
-            "--dir",
-            ".",
-        )
-    ),
+    default_variant=_terminal("--prompt", _MESSAGE, required_tools=("question",)),
 )
 
 PI = AgentSpec(
@@ -463,21 +349,7 @@ PI = AgentSpec(
         "CI": "1",
     },
     home_profile="pi",
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "--provider",
-            "phistory",
-            "--model",
-            "gpt-4.1",
-            "--print",
-            "--mode",
-            "text",
-            "--no-session",
-            "Reply with one short sentence.",
-        )
-    ),
+    default_variant=_terminal(_MESSAGE),
 )
 
 OMP = AgentSpec(
@@ -491,26 +363,13 @@ OMP = AgentSpec(
         "DISABLE_AUTOUPDATER": "1",
         "DISABLE_UPDATES": "1",
         "CI": "1",
+        "OMP_SKIP_SETUP": "1",
     },
     binary_release_repo="can1357/oh-my-pi",
     binary_release_asset="omp-linux-x64",
     binary_release_tag="v{version}",
     home_profile="omp",
-    default_variant=_default(
-        (
-            "--no-yolo",
-            "--",
-            "--print",
-            "--mode",
-            "text",
-            "--no-session",
-            "--approval-mode",
-            "yolo",
-            "--model",
-            "phistory/gpt-4.1",
-            "Reply with one short sentence.",
-        )
-    ),
+    default_variant=_terminal(),
 )
 
 AGENTS: dict[str, AgentSpec] = {

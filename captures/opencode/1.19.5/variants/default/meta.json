@@ -5,23 +5,28 @@
   "version": "1.19.5",
   "variant": {
     "id": "default",
-    "label": "Default",
-    "dimensions": {}
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
   },
-  "requested": {},
+  "requested": {
+    "surface": "terminal"
+  },
   "observed": {
     "provider": "openai-responses",
-    "model": "gpt-4.1",
-    "tool_count": 10
+    "model": "gpt-5.4",
+    "tool_count": 10,
+    "surface": "interactive-tty"
   },
   "published_at": "2026-10-28T06:17:11.100Z",
-  "tarball_url": "https://registry.npmjs.org/opencode-ai/-/opencode-ai-1.19.5.tgz",
+  "tarball_url": null,
   "binary_version": "1.19.5",
-  "captured_at": "2026-11-10T16:00:33.050997+00:00",
+  "captured_at": "2026-12-21T09:17:59.973333+00:00",
   "tap_client": "opencode",
   "target": "claude-tap capture-only",
   "client_exit_code": 0,
-  "duration_seconds": 19.599,
+  "duration_seconds": 12.984,
   "command": [
     "python",
     "-m",
@@ -39,13 +44,7 @@
     "--mode",
     "reverse",
     "--",
-    "run",
-    "Reply with one short sentence.",
-    "--model",
-    "openai/gpt-4.1",
-    "--format",
-    "json",
-    "--dir",
-    "."
+    "--prompt",
+    "Reply with one short sentence."
   ]
 }

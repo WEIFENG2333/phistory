@@ -2300,23 +2300,15 @@ function selectMainTraceRecord(records) {
 
 function traceRecordScore(record) {
   const body = requestBody(record);
-  let score = 0;
-  for (const [key, weight] of [
-    ['system', 100],
-    ['instructions', 100],
-    ['system_instruction', 100],
-    ['systemInstruction', 100],
-    ['messages', 35],
-    ['input', 35],
-    ['contents', 35],
-    ['tools', 20],
-    ['toolConfig', 20]
-  ]) {
-    if (body[key] !== undefined) score += weight;
-  }
-  const tools = normalizeTools(body);
-  score += tools.length;
-  return score;
+  // Match prompt._score so title and setup requests cannot displace the archived turn.
+  const present = key => {
+    const value = body[key];
+    return value && (typeof value !== 'object' || Object.keys(value).length > 0);
+  };
+  const system = ['system', 'instructions', 'system_instruction', 'systemInstruction'].filter(present);
+  const messages = ['messages', 'input', 'contents'].filter(present);
+  const tools = present('tools') || present('toolConfig') ? 20 : 0;
+  return system.length * 100 + messages.length * 35 + tools + normalizeTools(body).length * 10;
 }
 
 function normalizeTraceRecord(record, index, total) {

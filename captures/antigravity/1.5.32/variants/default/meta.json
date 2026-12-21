@@ -5,23 +5,177 @@
   "version": "1.5.32",
   "variant": {
     "id": "default",
-    "label": "Default",
-    "dimensions": {}
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
   },
-  "requested": {},
+  "requested": {
+    "surface": "terminal"
+  },
   "observed": {
     "provider": "gemini",
     "model": "MODEL_GOOGLE_GEMINI_2_5_FLASH",
-    "tool_count": 10
+    "tool_count": 15,
+    "surface": "interactive-tty"
+  },
+  "capture_environment": {
+    "kind": "mocked-bootstrap",
+    "sha256": "51c476f310b061bb4bec0182ca807aba438f6a8ee5000c53eef20fc705de6f86",
+    "configuration": {
+      "version": 1,
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAdminControls",
+          "status": 200,
+          "body": {}
+        },
+        {
+          "method": "POST",
+          "url": "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels",
+          "status": 200,
+          "body": {
+            "models": {
+              "MODEL_GOOGLE_GEMINI_2_5_FLASH": {
+                "model": "MODEL_GOOGLE_GEMINI_2_5_FLASH",
+                "displayName": "MODEL_GOOGLE_GEMINI_2_5_FLASH",
+                "maxTokens": 1000000,
+                "maxOutputTokens": 8192,
+                "vertexModelId": "gemini-2.5-flash"
+              },
+              "MODEL_GOOGLE_GEMINI_2_5_FLASH_LITE": {
+                "model": "MODEL_GOOGLE_GEMINI_2_5_FLASH_LITE",
+                "displayName": "MODEL_GOOGLE_GEMINI_2_5_FLASH_LITE",
+                "maxTokens": 1000000,
+                "maxOutputTokens": 8192,
+                "vertexModelId": "gemini-2.5-flash"
+              },
+              "MODEL_PLACEHOLDER_M50": {
+                "model": "MODEL_PLACEHOLDER_M50",
+                "displayName": "MODEL_PLACEHOLDER_M50",
+                "maxTokens": 1000000,
+                "maxOutputTokens": 8192,
+                "vertexModelId": "gemini-2.5-flash"
+              }
+            },
+            "defaultAgentModelId": "MODEL_GOOGLE_GEMINI_2_5_FLASH",
+            "agentModelSorts": [
+              {
+                "displayName": "Default",
+                "groups": [
+                  {
+                    "displayName": "Default",
+                    "modelIds": [
+                      "MODEL_GOOGLE_GEMINI_2_5_FLASH",
+                      "MODEL_GOOGLE_GEMINI_2_5_FLASH_LITE",
+                      "MODEL_PLACEHOLDER_M50"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "method": "POST",
+          "url": "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist",
+          "status": 200,
+          "body": {
+            "cloudaicompanionProject": "claude-tap-capture",
+            "currentTier": {
+              "id": "free-tier",
+              "name": "Free",
+              "description": "",
+              "isDefault": true,
+              "userDefinedCloudaicompanionProject": false
+            },
+            "allowedTiers": [
+              {
+                "id": "free-tier",
+                "name": "Free",
+                "description": "",
+                "isDefault": true,
+                "userDefinedCloudaicompanionProject": false
+              }
+            ]
+          }
+        },
+        {
+          "method": "POST",
+          "url": "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo",
+          "status": 200,
+          "body": {
+            "userSettings": {},
+            "userTags": [],
+            "regionCode": "US"
+          }
+        },
+        {
+          "method": "POST",
+          "url": "https://daily-cloudcode-pa.googleapis.com/v1internal:writeTrajectoryAcls",
+          "status": 200,
+          "body": {}
+        },
+        {
+          "method": "POST",
+          "url": "https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary",
+          "status": 200,
+          "body": {
+            "buckets": []
+          }
+        },
+        {
+          "method": "GET",
+          "url": "https://www.googleapis.com/oauth2/v2/userinfo",
+          "status": 200,
+          "body": {
+            "id": "claude-tap-capture",
+            "email": "capture@claude-tap.invalid",
+            "verified_email": true,
+            "name": "Claude Tap Capture"
+          }
+        },
+        {
+          "method": "POST",
+          "url": "https://daily-cloudcode-pa.googleapis.com/v1internal:listExperiments",
+          "status": 200,
+          "body": {
+            "flags": [
+              {
+                "name": "invoke-subagent-config",
+                "stringValue": "{\"enabled\":true,\"always_inherit_model\":false}"
+              },
+              {
+                "name": "enable-native-swarm",
+                "boolValue": true
+              },
+              {
+                "name": "enable-run-workflow-tool",
+                "boolValue": true
+              },
+              {
+                "name": "enable-update-steps-tool",
+                "boolValue": true
+              },
+              {
+                "name": "enable-image-generator-subagent",
+                "boolValue": true
+              }
+            ]
+          }
+        }
+      ]
+    }
   },
   "published_at": "2026-12-16T06:48:42Z",
   "tarball_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.32/agy_cli_linux_x64.tar.gz",
   "binary_version": "1.5.32",
-  "captured_at": "2026-12-16T12:52:09.422204+00:00",
+  "captured_at": "2026-12-21T09:18:26.078448+00:00",
   "tap_client": "agy",
   "target": "claude-tap capture-only",
   "client_exit_code": 0,
-  "duration_seconds": 4.71,
+  "duration_seconds": 39.032,
   "command": [
     "python",
     "-m",
@@ -38,11 +192,8 @@
     ".tap",
     "--mode",
     "forward",
-    "--",
-    "--print",
-    "Reply with one short sentence.",
-    "--print-timeout",
-    "1s",
-    "--dangerously-skip-permissions"
+    "--bootstrap-responses",
+    "$PHISTORY_USER_HOME/phistory/phistory/bootstrap/antigravity.json",
+    "--"
   ]
 }

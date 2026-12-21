@@ -35,12 +35,12 @@ def test_get_agent_has_capture_contract():
 
     assert agent.package == "@openai/codex"
     assert agent.tap_client == "codex"
-    assert agent.fake_chatgpt_auth
-    assert "--" in agent.default_variant.run_args
-    assert [(variant.id, variant.dimensions) for variant in agent.variants] == [
-        ("gpt-5.5", {"model": "gpt-5.5"}),
-        ("gpt-5.6", {"model": "gpt-5.6"}),
-    ]
+    assert agent.home_profile == "codex"
+    assert agent.default_variant.dimensions["memory"] == "synthetic"
+    assert [variant.id for variant in agent.variants] == ["gpt-5.5", "gpt-5.6"]
+    for variant in agent.variants:
+        assert variant.driver == "pty"
+        assert variant.run_args[-2:] == ("--model", variant.dimensions["model"])
 
 
 def test_claude_code_archives_the_terminal_surface_by_default():
@@ -80,8 +80,8 @@ def test_new_agents_define_install_and_capture_profiles():
     assert antigravity.tap_client == "agy"
     assert antigravity.home_profile == "antigravity"
     assert antigravity.tap_mode == "forward"
-    assert "--print" in antigravity.default_variant.run_args
-    assert "--model" not in antigravity.default_variant.run_args
+    assert antigravity.default_variant.bootstrap_responses == "antigravity.json"
+    assert "invoke_subagent" in antigravity.default_variant.required_tools
 
     assert dsh.source == "npm"
     assert dsh.package == "@deepseek-ai/dsh"
@@ -102,48 +102,40 @@ def test_new_agents_define_install_and_capture_profiles():
     }
     assert grok.home_profile == "grok"
     assert "--no-auto-update" in grok.default_variant.run_args
-    assert "--single" in grok.default_variant.run_args
 
     assert kimi_code.source == "npm"
     assert kimi_code.package == "@moonshot-ai/kimi-code"
     assert kimi_code.tap_client == "kimi-code"
+    assert kimi_code.node_runtime == "node@24"
     assert kimi_code.executable == "kimi"
     assert kimi_code.home_profile == "kimi-code"
-    assert "--prompt" in kimi_code.default_variant.run_args
 
     assert mimo.source == "npm"
     assert mimo.package == "@mimo-ai/cli"
     assert mimo.tap_client == "mimo"
     assert mimo.home_profile == "mimo"
     assert mimo.tap_mode == "reverse"
-    assert "run" in mimo.default_variant.run_args
-    assert "--dangerously-skip-permissions" in mimo.default_variant.run_args
 
     assert openclaw.source == "npm"
     assert openclaw.home_profile == "openclaw"
     assert openclaw.node_runtime == "node@24"
-    assert "agent" in openclaw.default_variant.run_args
+    assert "tui" in openclaw.default_variant.run_args
 
     assert hermes.source == "github-release"
     assert hermes.package == "NousResearch/hermes-agent"
     assert hermes.home_profile == "hermes"
     assert hermes.python_version == "3.14"
     assert "chat" in hermes.default_variant.run_args
-    assert "-q" in hermes.default_variant.run_args
-    assert "openrouter" in hermes.default_variant.run_args
 
     assert kimi.source == "github-release"
     assert kimi.package == "MoonshotAI/kimi-cli"
     assert kimi.home_profile == "kimi"
     assert kimi.last_supported_version == "1.51.0"
-    assert "--print" in kimi.default_variant.run_args
 
     assert opencode.source == "npm"
     assert opencode.package == "opencode-ai"
     assert opencode.home_profile == "opencode"
     assert opencode.tap_mode == "reverse"
-    assert "run" in opencode.default_variant.run_args
-    assert "--dir" in opencode.default_variant.run_args
 
     assert pi.source == "npm"
     assert pi.package == "@earendil-works/pi-coding-agent"
@@ -158,4 +150,13 @@ def test_new_agents_define_install_and_capture_profiles():
     assert omp.binary_release_repo == "can1357/oh-my-pi"
     assert omp.binary_release_asset == "omp-linux-x64"
     assert omp.binary_release_tag == "v{version}"
-    assert "--print" in omp.default_variant.run_args
+
+
+def test_interactive_defaults_use_the_terminal_without_batch_flags():
+    batch = {"--print", "-p", "--single", "--yolo", "--dangerously-skip-permissions", "run", "-q", "--model"}
+    for name in set(AGENT_ORDER) - {"dsh"}:
+        variant = get_agent(name).default_variant
+        assert variant.driver == "pty", name
+        assert variant.dimensions["surface"] == "terminal"
+        assert variant.pty_message
+        assert batch.isdisjoint(variant.run_args), name

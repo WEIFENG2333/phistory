@@ -186,7 +186,7 @@ A skill is a set of local instructions to follow that is stored in a `SKILL.md` 
 ## Block 3 · developer message
 
 <permissions instructions>
-Filesystem sandboxing defines which files can be read or written. `sandbox_mode` is `read-only`: The sandbox only permits reading files. Network access is restricted.
+Filesystem sandboxing defines which files can be read or written. `sandbox_mode` is `workspace-write`: The sandbox permits reading files, and editing files in `cwd` and `writable_roots`. Editing files in other directories requires approval. Network access is restricted.
 # Escalation Requests
 
 Commands are run outside the sandbox if they are approved by the user, or match an existing rule that allows it to run unrestricted. The command string is split into independent command segments at shell control operators, including but not limited to:
@@ -244,13 +244,14 @@ Good examples of prefixes:
 - ["npm", "run", "dev"]
 - ["gh", "pr", "check"]
 - ["cargo", "test"]
+ The writable roots are `/tmp`, `$PHISTORY_WORKSPACE`.
 </permissions instructions>
 
 ## Block 4 · developer message
 
 <tools>
 Deferred tool namespaces:
-- goals: Tools in the goals namespace.
+- mcp__codex_tui
 - message_user: Ask the user questions.
 - multi_agent_v1: Tools for spawning and managing sub-agents.
 </tools>
@@ -264,7 +265,7 @@ Deferred tool namespaces:
   <shell>bash</shell>
   <current_date>$PHISTORY_DATE</current_date>
   <timezone>$PHISTORY_TIMEZONE</timezone>
-  <filesystem><workspace_roots><root>$PHISTORY_WORKSPACE</root></workspace_roots><permission_profile type="managed"><file_system type="restricted"><entry access="read"><special>:root</special></entry></file_system></permission_profile></filesystem>
+  <filesystem><workspace_roots><root>$PHISTORY_WORKSPACE</root></workspace_roots><permission_profile type="managed"><file_system type="restricted"><entry access="read"><special>:root</special></entry><entry access="write"><path>$PHISTORY_WORKSPACE</path></entry><entry access="write"><special>:slash_tmp</special></entry><entry access="write"><special>:tmpdir</special></entry><entry access="read"><path>$PHISTORY_WORKSPACE/.git</path></entry><entry access="read"><path>$PHISTORY_WORKSPACE/.agents</path></entry><entry access="read"><path>$PHISTORY_WORKSPACE/.codex</path></entry><entry access="read"><path>$PHISTORY_WORKSPACE/.aws</path></entry></file_system></permission_profile></filesystem>
 </environment_context>
 
 ## Message 2 · user · input_text
@@ -348,62 +349,6 @@ Runs a command in a PTY, returning output or a session ID for ongoing interactio
   },
   "required": [
     "cmd"
-  ],
-  "additionalProperties": false
-}
-```
-
-## image_gen.imagegen
-
-The `image_gen.imagegen` tool enables image generation from descriptions and editing of existing images based on specific instructions. Use it when:
-
-- The user requests an image based on a scene description, such as a diagram, portrait, comic, meme, or any other visual.
-- The user wants to modify an attached or previously generated image with specific changes, including adding or removing elements, altering colors, improving quality/resolution, or transforming the style (e.g., cartoon, oil painting).
-
-Guidelines:
-- imagegen needs a few minutes to finish. In code-mode, use the first-line @exec directive to give the initial call 120 seconds and the same yield for any waits that follow. Once it finishes, return the image with generatedImage(result).
-- Avoid printing the full result or its base64 image data with `text()` or `notify()`; print only small metadata when needed.
-- Set `transparent_background` to true when the request calls for a transparent background, including background removal or a cutout; set it to false otherwise. For edits, preserve existing transparency unless the user asks to change it.
-- Omit both `referenced_image_paths` and `num_last_images_to_include` when generating a brand new image.
-- For edits, use `referenced_image_paths` when every target image has a local file path.
-- If you have not seen a local image yet, use `view_image` to inspect it before editing.
-- Use `num_last_images_to_include` only when at least one target image has no local file path.
-- Set `num_last_images_to_include` to the smallest number of recent conversation images that includes every target image, up to 5.
-- Never provide both `referenced_image_paths` and `num_last_images_to_include`.
-- If neither mechanism can include every target image, ask the user to attach the missing images again.
-- Directly generate the image without reconfirmation or clarification unless required images must be attached again.
-- Always use this tool for image editing unless the user explicitly requests otherwise. Do not use the `python` tool for image editing unless specifically instructed.
-
-```json
-{
-  "type": "object",
-  "properties": {
-    "num_last_images_to_include": {
-      "type": [
-        "integer",
-        "null"
-      ]
-    },
-    "prompt": {
-      "type": "string"
-    },
-    "referenced_image_paths": {
-      "type": [
-        "array",
-        "null"
-      ],
-      "items": {
-        "type": "string",
-        "description": "A path that is guaranteed to be absolute and normalized (though it is not guaranteed to be canonicalized or exist on the filesystem).\n\nIMPORTANT: When deserializing an `AbsolutePathBuf`, a base path must be set using [AbsolutePathBufGuard::new]. If no base path is set, the deserialization will fail unless the path being deserialized is already absolute."
-      }
-    },
-    "transparent_background": {
-      "type": "boolean",
-      "description": "Whether the output should have a transparent background. Defaults to false."
-    }
-  },
-  "required": [
-    "prompt"
   ],
   "additionalProperties": false
 }

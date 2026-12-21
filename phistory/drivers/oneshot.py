@@ -18,14 +18,6 @@ def run_oneshot(context: CaptureRunContext) -> CaptureExecution:
         _reset_output(context)
         argv = _without_arg(argv, "--no-session-persistence")
         result = _run(argv, context, env)
-    if _needs_codex_api_key_retry(context, result):
-        _reset_output(context)
-        env = {**env, "OPENAI_API_KEY": "phistory-fake-api-key"}
-        result = _run(argv, context, env)
-    if _needs_antigravity_model_retry(context, result):
-        _reset_output(context)
-        argv = _without_arg_and_value(argv, "--model")
-        result = _run(argv, context, env)
     for _ in range(2):
         if captured_prompt(context.tap_output_dir):
             break
@@ -56,33 +48,5 @@ def _needs_claude_session_persistence_retry(context: CaptureRunContext, result) 
     return "unknown option '--no-session-persistence'" in output
 
 
-def _needs_codex_api_key_retry(context: CaptureRunContext, result) -> bool:
-    if context.target.agent.id != "codex" or result.returncode == 0:
-        return False
-    output = f"{result.stderr}\n{result.stdout}"
-    return "Missing OpenAI API key" in output
-
-
-def _needs_antigravity_model_retry(context: CaptureRunContext, result) -> bool:
-    if context.target.agent.id != "antigravity" or result.returncode == 0:
-        return False
-    output = f"{result.stderr}\n{result.stdout}"
-    return "flags provided but not defined: -model" in output
-
-
 def _without_arg(argv: list[str], value: str) -> list[str]:
     return [arg for arg in argv if arg != value]
-
-
-def _without_arg_and_value(argv: list[str], value: str) -> list[str]:
-    out = []
-    skip_next = False
-    for arg in argv:
-        if skip_next:
-            skip_next = False
-            continue
-        if arg == value:
-            skip_next = True
-            continue
-        out.append(arg)
-    return out

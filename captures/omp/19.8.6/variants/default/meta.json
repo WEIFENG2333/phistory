@@ -5,23 +5,28 @@
   "version": "19.8.6",
   "variant": {
     "id": "default",
-    "label": "Default",
-    "dimensions": {}
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
   },
-  "requested": {},
+  "requested": {
+    "surface": "terminal"
+  },
   "observed": {
     "provider": "openai-responses",
-    "model": "gpt-4.1",
-    "tool_count": 11
+    "model": "gpt-5.5",
+    "tool_count": 12,
+    "surface": "interactive-tty"
   },
   "published_at": "2026-12-20T04:02:39.528Z",
   "tarball_url": "https://registry.npmjs.org/@oh-my-pi/pi-coding-agent/-/pi-coding-agent-19.8.6.tgz",
   "binary_version": "omp/19.8.6",
-  "captured_at": "2026-12-20T07:00:23.477215+00:00",
+  "captured_at": "2026-12-21T06:58:16.090000+00:00",
   "tap_client": "omp",
   "target": "claude-tap capture-only",
   "client_exit_code": 0,
-  "duration_seconds": 3.092,
+  "duration_seconds": 13.927,
   "command": [
     "python",
     "-m",
@@ -36,15 +41,6 @@
     "--no-update-check",
     "--output-dir",
     ".tap",
-    "--",
-    "--print",
-    "--mode",
-    "text",
-    "--no-session",
-    "--approval-mode",
-    "yolo",
-    "--model",
-    "phistory/gpt-4.1",
-    "Reply with one short sentence."
+    "--"
   ]
 }

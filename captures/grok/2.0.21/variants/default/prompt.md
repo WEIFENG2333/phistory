@@ -91,12 +91,16 @@ Choose the best interaction mode for the user's current goal before proceeding. 
 Consult the `SwitchMode` tool description for detailed guidance on each mode and when to use it. Be proactive about switching to the optimal mode. This significantly improves your ability to help the user.
 </mode_selection>
 
+<user_guide>
+The Grok Build user guide is in `$PHISTORY_HOME/.grok/docs/user-guide/` as `.md` files. It covers configuration, keyboard shortcuts, MCP servers, skills, themes, plugins, and more. When the user asks how to use Grok Build, read the matching file.
+</user_guide>
+
 # Messages
 
 ## Message 1 · user · input_text
 
 <user_info>
-OS Version: linux 7.0.0-1020-azure
+OS Version: linux 5.15.120.bsk.3-amd64
 
 Shell: bash
 
@@ -105,13 +109,13 @@ If editing a git workspace within your current directory, do not search or edit 
 
 Is directory a git repo: No
 
-Today's date: Sunday Dec 13, 2026
+Today's date: Monday Dec 21, 2026
 
-Terminals folder: $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-myxnhcca/terminals
+Terminals folder: $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-6dbaz5hx/terminals
 </user_info>
 
 <agent_transcripts>
-Agent transcripts (past chats) live in $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-myxnhcca/agent-transcripts. They have names like <uuid>.jsonl, cite parent chat transcripts to the user as [<title for chat <=6 words>](<uuid excluding .jsonl>). Don't discuss the folder structure.
+Agent transcripts (past chats) live in $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-6dbaz5hx/agent-transcripts. They have names like <uuid>.jsonl, cite parent chat transcripts to the user as [<title for chat <=6 words>](<uuid excluding .jsonl>). Don't discuss the folder structure.
 </agent_transcripts>
 
 <rules>
@@ -1360,7 +1364,7 @@ This includes queries about:
 
 IMPORTANT - Use the correct year in search queries:
 - Today's date is $PHISTORY_DATE. You MUST use this year when searching for recent information, documentation, or current events.
-- Example: If today is 2026-12-13 and the user asks for "latest React docs", search for "React documentation 2026", NOT "React documentation 2025"
+- Example: If today is 2026-12-21 and the user asks for "latest React docs", search for "React documentation 2026", NOT "React documentation 2025"
 
 ```json
 {
