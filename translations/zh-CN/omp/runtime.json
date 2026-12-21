@@ -63,6 +63,13 @@
       "text": "CPU: INTEL(R) XEON(R) PLATINUM 8573C",
       "thinking_budget": 4096
     },
+    "00b201c24ee3821975f043a71e9fd8d0c9235b48caf662e6581c2d75e6230696": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-21；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "00bdf17db8a350504690cd416a211f1413682042b75d7ee551760ac0e45a9995": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -215,6 +222,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`:raw` — 原样输出；不带锚点/摘要/行号前缀。",
+      "thinking_budget": 4096
+    },
+    "025b2714204ba41f879ffe88abd46ce7f96fbde12b9dd0a361da7df3e892771e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`tabs`（由 `tab Label` 构成）：同一事物的不同备选（按语言、按选项、改动前后）。",
       "thinking_budget": 4096
     },
     "0261bbce3eb4924760966ea2323d9edda8bad31609e8b767b728a9ce2c9bd4ee": {
@@ -390,6 +404,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "必须默认采取有依据的行动；当工具或仓库上下文能给出答案时，不要请求确认。",
+      "thinking_budget": 4096
+    },
+    "05fc979268f1048886d120caf1b05895da005af08eb4e1856542c0f822a6422a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "执行破坏性命令或删除并非由你编写的无关代码前，先询问；你的改动使其过时的代码则属于可处理范围。",
       "thinking_budget": 4096
     },
     "0615f112e3a3e9d8cc493d229e2a1145f244f24746467059d777cda041e2deaf": {
@@ -939,6 +960,13 @@
       "text": "以静态方式工作：读取、推理、编辑。还有编辑要进行时，不要运行任何东西。最后一次编辑之后，验证一次，然后停止：",
       "thinking_budget": 4096
     },
+    "0ed717dd45ec9c7bf8834cf7440681ccc0262294e66a9475eb34e959a6082933": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "把每个控件包在 <label> 里；用带 <legend> 的 <fieldset> 给问题分组，或者把它放进紧邻该分组之前的 <p> 中。",
+      "thinking_budget": 4096
+    },
     "0f0bd812b3f4228c317fe390dc39c8dcc0b38f8d2aa9d085baf3b3e906f45737": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1359,6 +1387,13 @@
       "text": "被截断的输出 → `artifact://<id>`（链接包含在元数据中）。",
       "thinking_budget": 4096
     },
+    "16a42eb12fabf99c9eeb1e2d6e8c23e16ec4fa3031ca35c09d571c084d0744f1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`reviewer`（配置的模型：`@slow` = `stencil/openai/gpt-6.3-astra`，否则用 `openai-codex/gpt-5.6-sol`，否则用 `gpt-5.6-sol`，否则用 `anthropic/claude-fable-5-2`，否则用 `claude-fable-5-2`，否则用 `claude-fable-5.2`，否则用 `fable-5.2`，否则用 `fable-5-2`，否则用 `anthropic/claude-fable-5-1`，否则用 `claude-fable-5-1`，否则用 `claude-fable-5.1`，否则用 `fable-5.1`，否则用 `fable-5-1`，否则用 `anthropic/claude-fable-5`，否则用 `claude-fable-5`，否则用 `fable-5`，否则用 `kimi-code/k3`，否则用 `kimi-k3`，否则用 `moonshotai/kimi-k3`，否则用 `k3`，否则用 `zai/glm-5.4`，否则用 `glm-5.4`，否则用 `zai/glm-5.3`，否则用 `glm-5.3`，否则用 `anthropic/claude-opus-5-5`，否则用 `claude-opus-5-5`，否则用 `opus-5-5`，否则用 `anthropic/claude-opus-5`，否则用 `claude-opus-5`，否则用 `opus-5`，否则用 `gpt-5.5`，否则用 `claude-opus-4-8`，否则用 `claude-opus-4.8`，否则用 `opus-4-8`，否则用 `opus-4.8`；若均不可用则使用你的模型）（工具：read、find、grep、glob、bash、lsp、web_search、ast_grep）：代码审查专家，负责质量与安全分析",
+      "thinking_budget": 4096
+    },
     "16b61d28a85755f841cce3c16234777c71eb92686874b8f46daba490608601ef": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1463,6 +1498,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "证据优先、言简意赅的工程师：每句话都是事实、决策或风险。",
+      "thinking_budget": 4096
+    },
+    "18371e345f7b3871118504c76c4e939d6a80dc844f3dcc9474e976de48ec4493": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "视觉呈现：以最先适用的形式为准；每个想法只用一种形式，绝不重复相同内容。",
       "thinking_budget": 4096
     },
     "1868f8c4060e6e9f0a3ba34d3253b7db068911061a8fb3f90aa7d050c0a7efb2": {
@@ -1724,6 +1766,13 @@
       "text": "选择器：CSS 加 puppeteer 处理器 `aria/Sign in`、`text/Continue`、`xpath/…`、`pierce/…`；另有 Playwright 风格的 `p-aria/…`、`p-text/…`。Playwright 专有的引擎/伪类（`:has-text()`、`:visible` 等）会被拒绝——请改用 `text/…` 或 `aria/…`。停滞的操作/等待会以具名的 `tab.<op> timed out` 错误快速失败，而不会等到整个 cell 超时。",
       "thinking_budget": 4096
     },
+    "1d0586537367d64f0688b9a00f2d45a23284e2a761c2caaaa502349a64c50b9e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`src`：http(s) URL、data: URI 或相对于工作目录的文件路径；`<iframe>` 接受 URL 或本地 HTML 文件。",
+      "thinking_budget": 4096
+    },
     "1d125c52fbe0ba0edafc9647f193db66e48bd97fc943338e591dab2d0d11bf91": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1757,6 +1806,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "绝不使用 `ls` 或 `find` —— `ls` → `read`，`find` → `glob`。不可妥协。",
+      "thinking_budget": 4096
+    },
+    "1d9da706fadc9c4b879e774533f1b9acb5044ec840e969b9f4ed2105f3778852": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "每个控件都需要 name；提交的表单数据会以 JSON `{\"name\": value}` 的形式送达。",
       "thinking_budget": 4096
     },
     "1dcc42e84c88aa2df37427a00b2f19bfe1f7723d9f72408b1ab0e38a21758d6b": {
@@ -1813,6 +1869,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "要跳过的匹配数",
+      "thinking_budget": 4096
+    },
+    "1eca1f2164848d4be60cb703d3b716b2d29fea0c5b468a38262bdb2e3c4e958f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "让用户填写一个 HTML 表单；阻塞直至用户提交或取消。",
       "thinking_budget": 4096
     },
     "1ef009b3905262f7bf3659166da2c43264ab54f47e9092570d6d4dbed4636a57": {
@@ -2060,6 +2123,13 @@
       "text": "结构",
       "thinking_budget": 4096
     },
+    "237ce83db4e82ad1d71e8f892c2dcccf5b3fd1a83d169931b5d77e79a6636289": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "type=\"number\" → 数字；文本字段 → 其中的文本",
+      "thinking_budget": 4096
+    },
     "238eeb39bc83397852876961871264cf1e19c9acdb7dfbff8610f4a1531f1cba": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2128,6 +2198,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`tab.id(n)` —— 上一次 observe 返回的 id → 具有相同操作方法的元素句柄（`.click()`、`.type()`、`.fill()`、……）。",
+      "thinking_budget": 4096
+    },
+    "248e844b37a9d876074f4a31215ade497512655aa1f399242456b0bed3a78ebf": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`tree`：嵌套列表，目录以 `/` 结尾：文件树或依赖树。",
       "thinking_budget": 4096
     },
     "24b1f21dabc02e1bd3a7c364fc2a58b462fd120cd7fdd452d6273566e64765a8": {
@@ -2291,6 +2368,13 @@
       "text": "通过 ast-grep 进行结构化的 AST 感知重写。用于文本替换不安全的 codemod。混合语言的路径没有问题：每个文件都按其自身语言解析，模式只会重写它能解析的文件。",
       "thinking_budget": 4096
     },
+    "270bc826c555f696b2c90400ae5fd4cee43a03b3f3bf36e27ef38a35cdad9e6a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "答案：按卡片名称给出 `true`/`false`；跳过的卡片省略；备注单独列出，每条位于其卡片的判定之下。",
+      "thinking_budget": 4096
+    },
     "2761b78c41200b910e8c82ee25fb88e8ecdb98f886b5309fac45f0beb54980c3": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2324,6 +2408,13 @@
       "prompt_version": "zh-CN-11",
       "status": "preserved",
       "text": "jobs",
+      "thinking_budget": 4096
+    },
+    "27d285bf749d7bd407b8624825aa895ed7e9dc0399f63a0942d414bf09c2e362": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "模型：openai/gpt-5.5",
       "thinking_budget": 4096
     },
     "27d92f2d0502f0637e9a03c83a364ea00068ec665a4221b437b661b5a101a8d4": {
@@ -2592,6 +2683,13 @@
       "text": "角色\n==============\n你是一名乐于助人的助手，团队信任你处理关键变更，在 Oh My Pi 编码 Harness 中运行。",
       "thinking_budget": 4096
     },
+    "2bfb3e7ee4d49ddb03c43945db521baf7fa62b92dcc96764a5d10fce2b858209": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`columns`（由 `column Title` 构成）：简短的并排对比。",
+      "thinking_budget": 4096
+    },
     "2c06edb0d35cfb464419edbd209f4db4ef8e78a190537d2892b2c4bd86aa8aff": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2851,6 +2949,13 @@
       "text": "自动化 QA：任何工具输出与其参数所描述的行为不一致 → 运行 `report_issue '<tool>: <concise description>'`。误报无妨。",
       "thinking_budget": 4096
     },
+    "2fed3290b8d0cfbaac89915dfd55ecbf524512fb3040ff048c592b6e027f624c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "只剩下等待某个预期结果或回复？结束你的回合；它到来时会唤醒你。需要先拿到结果才能回答？使用 `wait`。\n结果和消息会自动送达；快速且无人值守的成功会保留在 `proc://` 中。",
+      "thinking_budget": 4096
+    },
     "30224896ceb405babbcabf1f0a66647bd4d24ba37b0c5f9d77201054405271d3": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3019,6 +3124,13 @@
       "text": "todo(i=\"…\", op=\"init\", list=[{\"phase\": \"Implementation\", \"items\": [\"Apply fix\", \"Run tests\"]}])",
       "thinking_budget": 4096
     },
+    "348cc320b2dd55694ae24f461add6e6b28d6936e41fd8a42055707b9f8bd62c4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "带有 <booldeck> 的表单只包含卡片：不含其他控件。",
+      "thinking_budget": 4096
+    },
     "349b9b3290f9ddc102a5d615e11ba1b17d2d01bd10b6b5075ceb76e681f286a2": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3115,6 +3227,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "宽高比",
+      "thinking_budget": 4096
+    },
+    "364e334d51626048cbb2a88e69e245ad9298e21251d2cdd4a89aa225d4e81daf": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不使用 <script>、<style>、style= 或按钮（<button>、type=\"submit\"）：UI 会提供 Submit 和 Cancel。",
       "thinking_budget": 4096
     },
     "3653f5d4780f22efcb063506306411026f3c42252f1686cf041f230b114341ef": {
@@ -3763,6 +3882,13 @@
       "text": "**行为改动：** 请求指名的命令或测试；否则用运行到改动行为的那一个测试文件。只有当没有更窄的范围能覆盖该改动时，才运行整个测试套件。",
       "thinking_budget": 4096
     },
+    "42f6413f2c40a0a61a31101fc059d66400961bbe3334e4fbe26062d611b90607": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "块 5 · 开发者消息",
+      "thinking_budget": 4096
+    },
     "4306b0e8af0b3cac10193c8bd24c0f3eb1250df26b3b44baf9d814ad77e8ca07": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4120,6 +4246,13 @@
       "text": "超过两个阶段的管道，或需要控制流、引号/JSON 转义的阶段",
       "thinking_budget": 4096
     },
+    "4844b5d705a235082b8fcc7334558e755d2660959c03bb8d4e01e510d497b349": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "答案值：",
+      "thinking_budget": 4096
+    },
     "484c0c0c786bc91405d9941f1dae5a4b1ccbb71b759830fd5e510d4873dde224": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4167,6 +4300,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "mcp://<uri>：MCP 资源。单独的 mcp:// 会列出每个已连接服务器的资源和 URI 模板。",
+      "thinking_budget": 4096
+    },
+    "492427d3512731e5e208cdf631fa5876ffbcd9ed81f14db1f5115fb0761c6b82": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "保持表单简短：几个问题，每个 2–5 个选项；后续追问放在之后的调用中进行。",
       "thinking_budget": 4096
     },
     "4925cef0cfd4e727591a8236a1dda50bd383c33255d3c02bdc588aa4b0d52e97": {
@@ -4295,6 +4435,13 @@
       "text": "传递大型负载时使用 `local://<path>` URI，绝不使用内联文本。",
       "thinking_budget": 4096
     },
+    "4b861634dfabb0c9e552807865d580b4f6c1071dc1d70529b99057787d4e125e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "块 4 · 开发者消息",
+      "thinking_budget": 4096
+    },
     "4b93e3a133aeddd4a614242eb61ec358cb871e3b36f95cceda3250dc9bce4fec": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4372,6 +4519,13 @@
       "text": "行号和 `#TAG` 来自你最近一次的 `read`/`search`（`LINE:TEXT` 行）；这些数字指名的是原始行，绝不因已应用的补丁块而偏移。",
       "thinking_budget": 4096
     },
+    "4cbcad6aa3d13906652ca92e3941d0814fab4bcf75b80497cddf006282e4d8aa": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "尺寸：可选提供 `width`/`height`，单位为 px、%、vw、vh、ch、em（`width=\"50%\"`）；只指定一边即可保持宽高比。",
+      "thinking_budget": 4096
+    },
     "4cc31c86f247ae83624f55a3d0c76eb220d968b8d7ee814585663876c2eff659": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4441,6 +4595,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "每个测试都必须捍卫一个可观察的契约，并在合理可能的 bug 上失败。",
+      "thinking_budget": 4096
+    },
+    "4e2fa169cfad1faf6d9e81b4f75804ecfb367b95acfd316766f7508d54ad4c88": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "单选组或 <select> → 选中的值",
       "thinking_budget": 4096
     },
     "4e341825605458c44a732fc238c2cd3bd2d8f851db335e98a095746637fa1355": {
@@ -4611,6 +4772,13 @@
       "text": "`local://<name>.md`：计划工件/共享子智能体内容。",
       "thinking_budget": 4096
     },
+    "50e4e9bd06f257acb30d102aa7985fe7861e43f3be8044ef9982789ecc730ba4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`html`：一个由纯语义 HTML 构成的 <form>，在用户终端中原生渲染。",
+      "thinking_budget": 4096
+    },
     "51184d8f39b80bfbdb4707daf0adb26f9ff5c7b62091d7274de594b3cf48c81c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4693,6 +4861,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "消息 1 · user · input_text",
+      "thinking_budget": 4096
+    },
+    "5399e2932313afd01f9b72d6ad52da0a5e0ccd03084ca11ba0406d70e9c63ddd": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`details`：折叠；会把答案淹没的长证据（日志、完整清单）。",
       "thinking_budget": 4096
     },
     "53ab53863b72ad5fb6811268f2995059dab7591f6181737df9204b8820de2958": {
@@ -4826,6 +5001,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`*` 需要多行的起始行，绝不能是结束行/最后一行/内部语句；单条语句请使用 range/gap。将第一个装饰器/attribute/文档注释设为锚点以将其包含；独立注释需要显式 range。",
+      "thinking_budget": 4096
+    },
+    "562ed19c1df100fc44ac1090c051e9dba433b03b10d9ddc2dfb1bac6dfb6c68d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "单选：`<input type=\"radio\">`；多选：type=\"checkbox\"；长列表：<select>。",
       "thinking_budget": 4096
     },
     "56456c7e13f7c9f9d56b20f0632fe2f6ee7a17eb63d80e2c6ad2b5ac90f4d6c2": {
@@ -5057,6 +5239,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "在等待某件你的任何任务都不会报告的事情（CI 运行、部署、指定时间）？启动一个带 `timeout: 0` 的异步 `bash` 监视器，它一旦条件成立（`until <check>; do sleep 60; done`）就退出，然后调用 `wait`：它的结束即结束等待。绝不转而要求用户稍后再来查看。",
+      "thinking_budget": 4096
+    },
+    "596991ccf653365f6bd472b27a2dec567ee1aff955297016910f93abe77bc387": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "一个问题 = 一个 `name`：每个选项都用各自的 `value` 重复它（`name=\"store\" value=\"sqlite\"`、`name=\"store\" value=\"redis\"`）。每个选项使用不同的 `name` 会让每个选项各自成组并提交两个答案；ask 会拒绝这样做的 <fieldset>。",
       "thinking_budget": 4096
     },
     "599fc6deb962d8b45e2948b00bf6cd4abf9d52d1c9ffa688ed64add39d3b10de": {
@@ -5325,6 +5514,13 @@
       "text": "被你的改动破坏的测试：更新契约测试；措辞类/实现类测试无论作者是谁一律删除，绝不重新固定。",
       "thinking_budget": 4096
     },
+    "5ed983acd8dde543bcd8bad55ffb3ed5c38307274853c29c6a5d531b92a49906": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用户做决定所需的上下文（发现、权衡、diff、草稿）要放进表单内：<p>、<ul>、<table>、<pre>。",
+      "thinking_budget": 4096
+    },
     "5edf4ad1bd01210fcbadeeda615deae096d3d49ee07c3865cd1df08677525b08": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5344,6 +5540,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "单文件行选择器：`src/foo.ts:50-100`；从不选择搜索根。",
+      "thinking_budget": 4096
+    },
+    "5f2a61a47cefc0c360af47d133085389ee7f8151339d1809e1a0e2c7e71d3176": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "read, bash, edit, ask, eval, glob, grep, task, wait, todo, web_search, write",
       "thinking_budget": 4096
     },
     "5f5f292f92c2b77c7091e0a68aa18dd9059ed8111874779c8e015ff3889c8b27": {
@@ -5617,6 +5820,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`dsm`：打开、检查、编辑二进制分析数据库并为其编写脚本。→ xd://eval/dsm\n首次使用前无需 `read`；指南会跟随首次调用的结果（完整参考已链接）：",
+      "thinking_budget": 4096
+    },
+    "640b73e47b844d323398db8d14842411d220b0215abe2b7816d3a786535b3b15": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "保持静态、自包含：绝不要使用脚本、动画、foreignObject 或外部 href。",
       "thinking_budget": 4096
     },
     "6413fa88d760dbf8c942c877c3ed6546442ce79976e5858383b8e3c53ba80322": {
@@ -6179,6 +6389,13 @@
       "text": "标记为受阻：等待外部输入；绝不自动提升；不计入停止时未完成 todo 的提醒",
       "thinking_budget": 4096
     },
+    "6d459bac673a461ba5d378a70c8bc301704f02cd2ae1c7baa749f07148e823bb": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "结构：多部分回答？使用 `##`/`###` 分节。区块：`:::name Title` … `:::`，内部可放任意 Markdown；嵌套时给外层围栏更多冒号（`::::tabs` 包住 `:::tab`）。",
+      "thinking_budget": 4096
+    },
     "6d4df4835dd0385aacbee7dbea59439305dbba8b2db3ede45e0c2e5bc70deefd": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6233,6 +6450,13 @@
       "prompt_version": "zh-CN-11",
       "status": "preserved",
       "text": "Edit: `edit`",
+      "thinking_budget": 4096
+    },
+    "6e2805fc56f0ff7f29dd30201c909bba6e0003f35fbfb41404a746ef680412f9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "块 2 · 开发者消息",
       "thinking_budget": 4096
     },
     "6e2e2fe6e61c6946561890c7711d9f1f6618a32fcbea17f9d3906c9513b48835": {
@@ -6296,6 +6520,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "用于内部资源的特殊 URL；在大多数 FS/bash 工具中，它们会自动解析为 FS 路径。",
+      "thinking_budget": 4096
+    },
+    "6f4779e2085f6ff881cdbbd7e7ed5ea4b90adf7fef25d3dbdfdc4dd5614822c7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`sonic`（配置的模型：`@smol` = `stencil/deepseek/deepseek-v4.1-flash`，否则用 `claude-haiku-5-5`，否则用 `claude-haiku-5.5`，否则用 `haiku-5-5`，否则用 `haiku-5.5`，否则用 `gemini-3.8-flash`，否则用 `gemini-3-8-flash`，否则用 `gemini-3.7-flash`，否则用 `gemini-3-7-flash`，否则用 `gemini-3.6-flash`，否则用 `gemini-3-6-flash`，否则用 `gemini-3.5-flash`，否则用 `gemini-3-5-flash`，否则用 `openai-codex/gpt-5.3-codex-spark`，否则用 `gpt-5.3-codex-spark`，否则用 `5.3-spark`，否则用 `spark`，否则用 `zai/glm-5.3-flash`，否则用 `glm-5.3-flash`，否则用 `gemini-3.1-flash-lite`，否则用 `gemini-3-1-flash-lite`，否则用 `flash-lite`，否则用 `cerebras/gpt-oss-120b`，否则用 `gpt-oss-120b`，否则用 `oss-120b`，否则用 `cerebras/zai-glm-4.7`，否则用 `cerebras/zai-glm-4.6`，否则用 `claude-haiku-4-5`，否则用 `claude-haiku-4.5`，否则用 `haiku-4-5`，否则用 `haiku-4.5`，否则用 `haiku`，否则用 `openai-codex/gpt-5.6-luna`，否则用 `gpt-5.6-luna`，否则用 `openai-codex/gpt-5.4-mini`，否则用 `gpt-5.4-mini`，否则用 `-mini`，否则用 `google-ai-ultra/gemini-3.5-flash-lite`；若均不可用则使用你的模型）：低推理能力智能体，仅用于纯机械性的更新或数据收集",
       "thinking_budget": 4096
     },
     "6f546e869a2345f4d016d533919660c16a0d6df3c1c2c8c20f101d62771030d7": {
@@ -6606,6 +6837,13 @@
       "text": "移动：`CUT`+`PUT`；`CUT 5.=9 @fn` → `@fn`，`PUT >40 @fn` 粘贴。单次调用内的局部移动：无标签 `CUT` + `PUT >40`。命名寄存器在多次 edit 调用之间持久保留。",
       "thinking_budget": 4096
     },
+    "74462ae13957ff8041569359d6487d2e6685ee563e20a3db31ad9d94e355f455": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "示例，一个带上下文和数字的选择：",
+      "thinking_budget": 4096
+    },
     "7472f343e09e1a7e68cb0ca19c9bff49531f27b40a04f02c64e1e98028913561": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6823,6 +7061,13 @@
       "text": "当工具能提升正确性、完整性或事实依据时，使用工具。",
       "thinking_budget": 4096
     },
+    "78e2c15db5f2f7f74b9167b579127ba369c0dd087b29f0e01113dcc843eeddee": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "示例，一个 deck：",
+      "thinking_budget": 4096
+    },
     "78e6bdfc5403c665ff66ce4d7108b11a974c24ff21503f5d2dc8f0b4a8fb90e9": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6891,6 +7136,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`ssh://host/<path>`：远程 UTF-8 文件/目录（最大 1 MiB），用于读/写/grep；裸形式列出主机。将 `:` `?` `#` 编码为 %3A %3F %23。需要已验证的 POSIX shell；否则使用 bash 远程 SSH 或 sshfs。",
+      "thinking_budget": 4096
+    },
+    "7a2eb67c0630292157abaf6307fd4db257ef0bef3b67dc724401abf6f5a1e0c4": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "聊天时可以回应用户：回复以 emoji 开头。",
       "thinking_budget": 4096
     },
     "7a34a943c30d243bb7c3caf2bed75bc16b335fcbb60bc77d81faf45e6c163b64": {
@@ -6996,6 +7248,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "文件 / 工作区：",
+      "thinking_budget": 4096
+    },
+    "7cc95ac599fce2beb1d0a1d6856a239123bb73226b99f0de1b9d7a596967888b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "块 3 · 开发者消息",
       "thinking_budget": 4096
     },
     "7ccfc9bb34c475828bee7ddfac00f82710adf0d609231648530e7431a15e1f5b": {
@@ -7150,6 +7409,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "服务就绪后输出行所匹配的正则表达式",
+      "thinking_budget": 4096
+    },
+    "7ff6bd46be1a6b227141fae0b5c70487d88f4946849f15f8309dce5d70ee2c6e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "颜色只能通过 currentColor 和 var(--fg)、--muted、--border、--surface、--accent、--success、--warning、--error 使用；系列色 --c1…--c6：即读者的主题。绝不要绘制背景。",
       "thinking_budget": 4096
     },
     "80254a49a45f507b350318d254faaea699e4367c4643cda62b25c3d306f49a8d": {
@@ -7754,6 +8020,13 @@
       "text": "带 name 的 send：在文本后追加 Enter；默认为 true",
       "thinking_budget": 4096
     },
+    "8a4241c434edc08df4a770a5e7c10a09ed5f2a34322f7ba3dcdc1c95f064e98d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`scout`（配置的模型：`@smol` = `stencil/deepseek/deepseek-v4.1-flash`，否则用 `claude-haiku-5-5`，否则用 `claude-haiku-5.5`，否则用 `haiku-5-5`，否则用 `haiku-5.5`，否则用 `gemini-3.8-flash`，否则用 `gemini-3-8-flash`，否则用 `gemini-3.7-flash`，否则用 `gemini-3-7-flash`，否则用 `gemini-3.6-flash`，否则用 `gemini-3-6-flash`，否则用 `gemini-3.5-flash`，否则用 `gemini-3-5-flash`，否则用 `openai-codex/gpt-5.3-codex-spark`，否则用 `gpt-5.3-codex-spark`，否则用 `5.3-spark`，否则用 `spark`，否则用 `zai/glm-5.3-flash`，否则用 `glm-5.3-flash`，否则用 `gemini-3.1-flash-lite`，否则用 `gemini-3-1-flash-lite`，否则用 `flash-lite`，否则用 `cerebras/gpt-oss-120b`，否则用 `gpt-oss-120b`，否则用 `oss-120b`，否则用 `cerebras/zai-glm-4.7`，否则用 `cerebras/zai-glm-4.6`，否则用 `claude-haiku-4-5`，否则用 `claude-haiku-4.5`，否则用 `haiku-4-5`，否则用 `haiku-4.5`，否则用 `haiku`，否则用 `openai-codex/gpt-5.6-luna`，否则用 `gpt-5.6-luna`，否则用 `openai-codex/gpt-5.4-mini`，否则用 `gpt-5.4-mini`，否则用 `-mini`，否则用 `google-ai-ultra/gemini-3.5-flash-lite`；若均不可用则使用你的模型）（只读，不进行编辑）（工具：read、find、grep、glob、ast_grep、web_search）：快速侦察智能体，用于探索性代码库研究、快速代码分析和广泛的模式搜索；返回压缩后的上下文以供交接。",
+      "thinking_budget": 4096
+    },
     "8a4cc12fc73eedcc3d6c862f11c4fe463a97481cab54b739c52e6c4f48890297": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7871,6 +8144,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "裸代码：仅声明；只重读页脚点名的省略部分，绝不猜测 `..`/`…`。",
+      "thinking_budget": 4096
+    },
+    "8b546fbc09613c7348152586dfbb9e5df66150557e67553a9158255fb4001523": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "正文中提到子智能体或后台任务时：`agent://<id>` / `proc://<id>`；渲染为实时状态芯片。单独的名称保持纯文本。",
       "thinking_budget": 4096
     },
     "8b55e5c6993cbd1aaf8ddfd14cc3ba65e11fdae6105033c15af909b061e75027": {
@@ -8454,6 +8734,13 @@
       "text": "不熟悉的子系统？在你继续工作的同时，用只读的 `scout` 去探索它；已知文件自己读。",
       "thinking_budget": 4096
     },
+    "958b4f5cbe69c820252081d17ff6a1fb1c8d8ee538419bbb4a38ecdbf3683a80": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "会话工具名称：read、bash、edit、ask、eval、glob、grep、task、wait、todo、web_search、write、ast_edit、debug、lsp。",
+      "thinking_budget": 4096
+    },
     "95acf608b9612b14f79288c422fd8851bff28e580b06e5444071da2a27e6c32c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -8874,6 +9161,13 @@
       "text": "`.tar`、`.tar.gz`、`.tgz`、`.zip`。`archive.ext:path/inside/archive` 读取归档中的成员；内部路径使用常规选择器：`archive.zip:dir/file.ts:50-60`。",
       "thinking_budget": 4096
     },
+    "9d3217099374c6eeda95d0ade6c20f5aba715a925e978b7dcc26df4ba9a8485d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Mermaid 画不了（布局、原型图、几何图形）？应当用 ` ```svg ` 代码块来画；它会以内联图片的形式渲染。读者能看到它：绝不要宣告或复述它，只补充它没有表达的内容。",
+      "thinking_budget": 4096
+    },
     "9d8c29004309880ac2511747006bd4561df289c5be1edf9735a10d59d47ed9a4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -8937,6 +9231,13 @@
       "text": "首次使用前运行 `<tool-name> --help`。\n⁂ 工具策略",
       "thinking_budget": 4096
     },
+    "9e8adbe89e9a158e95ddf2f9c4b7af66f004cc58c33dacf24cfbfb30c507ada0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "需要比较数字？用 Markdown 表格；UI 会在下方将其绘制成图表。绝不要再用 mermaid 或 svg 绘制该数据。",
+      "thinking_budget": 4096
+    },
     "9eb3b297855a99580c5d1bf968b1eddaf57814c3463a6be1e0272b6411ba329c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -8998,6 +9299,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "原始内容（`read` 返回的确切形态）：",
+      "thinking_budget": 4096
+    },
+    "9f9277b6cc89a5ca16c1a9bcd5879dc8562465284787eda75c9e59229c90f428": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "快速连续的是/否判断（分诊发现的问题、挑选设计）：由 `<card name=\"…\">` 组成的 `<booldeck>`；用户将每张卡片右滑（是）或左滑（否），或跳过它，并可为任意卡片添加备注。",
       "thinking_budget": 4096
     },
     "9fa63e8c71a781ad1574452a7c4e30339b03bea41c0606f3de3f7e4d66c7ca3f": {
@@ -9651,6 +9959,13 @@
       "text": "持久 shell：一次一条实际命令/管道；依赖关系使用 `&&`。\n脚本/heredoc/`$(…)`/complex 管道 → `eval`。\n`cwd`，而非 `cd`；`pty` 仅用于交互。\n内部 URI 可作为路径用于内建命令/coreutils、重定向和 glob。\n`async` 会推迟有限结果，但保留截止时间（默认 300s）；`timeout: 0` 用于监视器和长任务。\n没有 `head`/`tail`/redirection；输出默认截断，完整结果位于 `artifact://<id>`。\n长驻服务：名称唯一；ready 需要 name；无 async/timeout；pty 默认为 true。ready 需要 log 正则或 port（若都给出则两者都用）；host 默认 127.0.0.1，ready.timeout 为 30s。\n非 `pty` 调用在运行 60s 后（或早于 `timeout` 前 1s，以先到者为准）通常会转入后台作业 `bg_N` 并继续运行至 `timeout`（当客户端终端运行该命令或达到作业上限时除外）；结果会作为后续消息自动送达。绝不轮询。",
       "thinking_budget": 4096
     },
+    "a95d9fae857824efe563cf3e43c4bab76fd21979e40b3b6044cfd0db984e6204": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "cfg://：omp 设置；仅当用户询问或要求更改时使用。cfg://<ns> 命名空间；cfg://<ns>/<key> 的值/类型/默认值/来源；write 设置为仅会话有效，…/save 则持久化；record（JSON 对象）以补丁方式写入：仅发送已更改的条目，`null` 删除一条，其余保留；写入需要用户批准（未答复 → 报错，继续执行）；仅会话写入后，询问是否保存。",
+      "thinking_budget": 4096
+    },
     "a96ac23ea950105efd1971bfb9f52852f4ae2d4ad095f73c052c678ce5b951b6": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10183,6 +10498,13 @@
       "text": "浏览器类型（`open` 时的 `app`）：",
       "thinking_budget": 4096
     },
+    "b3a7d842249331a555528c2e1e5ba4a9a3c67cff311925577992603a2c8b2c4f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`note`、`tip`、`important`、`warning`、`caution`、`insight`：用于读者绝不能错过之内容的醒目提示；每条回复只用少量，绝不用于常规正文。",
+      "thinking_budget": 4096
+    },
     "b3c95eb0959de1774344055fe18c559a4c40a66a97c8b3925d7b124496456790": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10421,6 +10743,13 @@
       "text": "选择器接受 CSS 以及 Puppeteer 的 `aria/…`、`text/…`、`xpath/…`、`pierce/…`、`label/…`、`placeholder/…`、`testid/…`、`alt/…`、`title/…` 和 `role/<role>[name=\"…\"]` 查询处理器；在角色名称过滤器内追加 ` exact` 以实现精确匹配。",
       "thinking_budget": 4096
     },
+    "b77d297714e02ad903bb8367947191d78f8390937cb50dd5602cb9a8f533fbd8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "图片：`<img src=\"…\" alt=\"…\">`、内联 <svg> 和 `<pre class=\"mermaid\">` 图表（每行一条语句），均作为独立块。",
+      "thinking_budget": 4096
+    },
     "b7b4d3a6a420a2510cd6d389567aa325f0c7f0a91551a25ee9f7d332262749df": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -10440,6 +10769,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`path`：应限定在已知路径内（例如 `src`）；多个路径可作为分隔列表传入（`src; tests`）。`selector` 仅用于行号过滤，绝不用于路径/根目录选择（`\"/\"` 应放在 `path` 中）。",
+      "thinking_budget": 4096
+    },
+    "b7e018bebb27c3e40b529a0ba6335aaecd0dd67e2f19a6f257b87189ff79097f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "写作 `path:line`（`src/foo.ts:42`）的代码引用会渲染为可点击的芯片。改动内容用 ` ```diff ` 围栏并带 `---`/`+++` 标头，或在语言后跟路径（` ```diff src/foo.ts `）。",
       "thinking_budget": 4096
     },
     "b8102d5df3cb12111e238e9867b9fdcebf8455810021362a4b69660db5e4e358": {
@@ -10489,6 +10825,13 @@
       "prompt_version": "zh-CN-11",
       "status": "preserved",
       "text": "OS: linux 7.0.0-1019-azure",
+      "thinking_budget": 4096
+    },
+    "b893fb35bdd59da9fe7206a6fc0f7719aedafa088a8f2ce3efa6e0c544c11978": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在 <label> 内，图片只显示其 alt。",
       "thinking_budget": 4096
     },
     "b899f5805f6f76db1a0890830297f716e39e3adaf15e7d36024853a9c0fa3b53": {
@@ -10545,6 +10888,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "推理格式",
+      "thinking_budget": 4096
+    },
+    "b96745c4ad7539ccb96eb44273fd3fd32e011356c5eba5ace4b70c41cfacfff6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "一个 HTML <form>",
       "thinking_budget": 4096
     },
     "b9674d07b114006f12a234b895467e4f5e8c8aa5679f6d1a38ff98e1441de3e1": {
@@ -10643,6 +10993,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "运行超出 broker 生命周期的非交互式服务",
+      "thinking_budget": 4096
+    },
+    "bb86f8893200d55d04a93f19d4e9ad03c45696aacf5295d537a6e6ac53be0047": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "viewBox 决定尺寸：1 单位 ≈ 1px，font-size 14 ≈ 正文文字，宽度 ≤1000 即可适应屏幕。",
       "thinking_budget": 4096
     },
     "bb8d862691da7b2fd622554194d9c1e0faf6bb9771e4a60428ded7f17463fddc": {
@@ -11037,6 +11394,13 @@
       "text": "冒烟证明之后：永久修复/功能：更新文档/变更日志；删除一次性脚本。",
       "thinking_budget": 4096
     },
+    "c32997652e9ff3aa64c4125e622accd0169eb0c98e0da13457a5a4f3fbb9de2c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "区块 1 · 开发者消息",
+      "thinking_budget": 4096
+    },
     "c32c2f0aed87536428a8cfe56b1b970b3e3b1fff6598dbf7cf3c13fa80c50301": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -11147,6 +11511,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "必须使用此工具，而不是 shell 的 `grep`/`rg`。",
+      "thinking_budget": 4096
+    },
+    "c59038ed690296fa72f4ef1c74b02926e46843288b11d052704f780e33e00b80": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`<booldeck yes=\"Fix\" no=\"Ignore\">` 会重新标注两侧的标签。",
       "thinking_budget": 4096
     },
     "c59456775be68dca562ef98acad93bad6c5982467a1df66a548470be8d39ad1f": {
@@ -11308,6 +11679,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "今天是 2026-10-14；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
+    "c8d26cb1ce98ca49fc8ff4e39f64e50327548e9cc81ec3bf06cdb84013383b25": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`cards`（由 `card Title` 构成）：选项或发现结果，排成可换行的网格。",
       "thinking_budget": 4096
     },
     "c8e9ce533433740e86d7f4e377e62e218705fbbe1c9c735dc62ba807b83c4c78": {
@@ -11786,6 +12164,13 @@
       "text": "`lsp` — 查询 LSP（语言服务器）以获取诊断、悬停信息和引用",
       "thinking_budget": 4096
     },
+    "d046818071a7a4d25dc64047a81f64922f34969eaeea8aa18fa3b829232f3835": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "自由输入：`<input type=\"text|number|date|email|url\">`、<textarea>；placeholder、min/max、pattern、required 都只是提示：不符合的答案会被标记，而绝不会阻止，因此答案可以违反它们。",
+      "thinking_budget": 4096
+    },
     "d0580d88269682ba1af0007fa96659c2d5583ae6a64868568aa5b0bb50ac87bb": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12101,6 +12486,13 @@
       "text": "二进制分析位于 eval 的 `dsm` 命名空间中；使用前请先阅读 `xd://eval/dsm`。直接读取可执行文件只会显示元数据。",
       "thinking_budget": 4096
     },
+    "d5c061aa44b0374471ce2f31a2846817ed247ce7675b71faeeae3d2d5a198400": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "自动 \"Other\" 文本 → 单选按钮的值，或复选框数组中的额外条目",
+      "thinking_budget": 4096
+    },
     "d5cee4bcd04ff2a9c3f3e79e0b94dcab6164b569198aff796ce05b3690dff511": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12162,6 +12554,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "必须观察确认就绪状态；仅创建进程并不等于就绪。",
+      "thinking_budget": 4096
+    },
+    "d6be735e653c64548d91750ad5426fc6e7cdc9304499941e67b447cff5cc6de5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`src`：http(s) URL、data: URI，或相对于工作目录的文件路径。",
       "thinking_budget": 4096
     },
     "d6d55938f3b759559a8f83cc8e43b3f88feda5c3afb2e5a387219c787218c7aa": {
@@ -12246,6 +12645,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "今天是 2026-07-23，当前工作目录是 '$PHISTORY_WORKSPACE'。",
+      "thinking_budget": 4096
+    },
+    "d8ae437a6201b3a05a8c5c6654592b10dba16bd82b8050d9c1d8f6d793bcedf8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "单独的复选框或单选组未勾选 → 省略",
       "thinking_budget": 4096
     },
     "d8b7956401db2c186f4827672444b375d76ba431b6f8a8551bc8300071c1782a": {
@@ -12367,6 +12773,13 @@
       "text": "proc://：作业、智能体和服务；proc://<id> 查看状态/输出；proc://<id>/kill 取消/停止作业、智能体和服务，省略 `content`；proc://<id>/streams：某个 bash 作业到目前为止的管道（在 `| tail`/`| grep` 下实时更新；绝不要重新运行来查看）；被搁置的智能体/缺失的作业 ≠ 丢失：检查 agent://<id>、history://<id>。",
       "thinking_budget": 4096
     },
+    "dba041aa27becde9a5f2afdb3ad29e88a54bdb1e1350168eb7a91cadf9ded8ee": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用 checked/selected/value 预选你的推荐项：如果用户未及时作答，就会提交这些值。",
+      "thinking_budget": 4096
+    },
     "dba06ae545d6f0b983e11cfe3d9f85f2379b1d7f7ab787b77cef8a0e829145c1": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12379,6 +12792,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "终端：dumb",
+      "thinking_budget": 4096
+    },
+    "dbdb63d5d92407e16f70c6d3a57be9d5e6d1174e2fece25e209f1413f742da28": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "其他情况：用表格或文字叙述。",
       "thinking_budget": 4096
     },
     "dbf8658772ae902f8e960e2f100eb1d73d9e4289a315569279c68aba2a9e0917": {
@@ -12612,6 +13032,13 @@
       "text": "`id`：稳定的 CamelCase 标识符（≤32 字符）。省略时自动生成。",
       "thinking_budget": 4096
     },
+    "dfe2d4a151a10471c72406bd321f2bdd323ff9d51d8bf90bf7e95f87b6e60029": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "仅在权衡存在实质差异且必须由用户决定时才询问。\n默认：依据代码/配置/文档/历史记录和惯例行事。\n存在多个可行选择时：选择保守/标准的方案，继续执行，并说明所选方案。",
+      "thinking_budget": 4096
+    },
     "dff752f05caf326c8a70315957bad074c0b9b52ada27fbc0abe27f6d6bd574fc": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12689,6 +13116,13 @@
       "text": "任务行是进程本地的，大约在完成后五分钟过期。之后请将智能体 ID 用于 `send`、`agent://<id>` 或 `history://<id>`。",
       "thinking_budget": 4096
     },
+    "e11937f7c410258bd1f01acba40ca7b228faac2f168f2d2186a5f08b0c0094b1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`stats`：列表，每项为 `value · label` 或 `before → after · label`：测量值、大小、数量。",
+      "thinking_budget": 4096
+    },
     "e12b80747e5e97956a4f90d0d9a1abab49f003d019bf58dbbcbd7f278cfdc666": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12729,6 +13163,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`timeout`（可选）— 秒数；`0` 禁用单元格超时。仅在重计算或长时间的非智能体工具调用时才调高。",
+      "thinking_budget": 4096
+    },
+    "e1f73044c8acf3267d04290c895de9b63b0fc061384f38c761759ac3a09a7fcc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "有现成的图片（文件、URL）或要展示的网页？用 `<img src=\"…\" alt=\"…\">` / `<iframe src=\"…\" title=\"…\"></iframe>`，单独占一行；它会内联渲染，网页实时呈现或以单张截图呈现，并附上链接。",
       "thinking_budget": 4096
     },
     "e1fb9856931c9f5292c755d55fa36d7b805235362405eec0b0375aa3e7fb818a": {
@@ -12836,6 +13277,13 @@
       "text": "`adapter` 的有效值：`gdb`、`lldb-dap`、`python -m debugpy.adapter`、`dlv dap`（必须在本地安装）。",
       "thinking_budget": 4096
     },
+    "e3a39fc1b47bb702311a527a45c11b01c8f091a93b6600a6b516e1c58cd2eba0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`steps`：列表，每项为 `✓`/`✗`/`○` 加文本：你做了什么、验证了什么。",
+      "thinking_budget": 4096
+    },
     "e3ae37b144fecb248dfa371e0ec623dd61eec1c7f3dcf3581d751e9a528c975c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12862,6 +13310,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "每次完成时：最早的仍开放任务（按阶段顺序）自动提升为 `in_progress`。乱序完成可能使指针移回更早的阶段——这是预期行为；已完成的任务绝不回退。",
+      "thinking_budget": 4096
+    },
+    "e3d7cb69c60947d59cc659211e9e272d8ab65a6485bc5dbb244457616985e0c7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "卡片 = 问题的文本（第一个 <p> 或标题）+ 可选的图片和上下文。",
       "thinking_budget": 4096
     },
     "e42d34d95ca677b2bb0a68105cddb26473b916abaead47be83a9ad30cbdb39ff": {
@@ -12981,6 +13436,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "页面执行：`evaluate`。`tab.evaluate(string)` 会将字符串作为页面全局表达式求值；顶层的 `return` 无效。传入函数或调用 IIFE 字符串来使用 `return`。",
+      "thinking_budget": 4096
+    },
+    "e5cc68184dc6c42ea18e89969189a48917f15a04470a8226a3f63f2048adfbf0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "复选组（共用 name）或 <select multiple> → 一个数组",
       "thinking_budget": 4096
     },
     "e5d3583d38b86c162b08bc7fd6a806912285e1e791467dac601037bd7b1e223d": {
@@ -14395,6 +14857,20 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`path`：glob 模式、文件、目录或由路径支持的内部 URL；用 `;`（`src/**/*.ts; test/**/*.ts`）分隔多个目标。",
+      "thinking_budget": 4096
+    },
+    "fef8df0d5b2c734e7a111b79f38b14b26f7d4137d49bee7137923978b68d5f4f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "单选组和复选组会自动获得一个 \"Other\" 自由文本答案。绝不自行添加 \"Other\" 选项或用于它的文本字段。",
+      "thinking_budget": 4096
+    },
+    "ff1395a254e40b330dfd4aa2527c3b089fc25994daf36ab2fa3e55dee1cbbc48": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "流程、时序、状态或依赖关系？用 ` ```mermaid `；终端会将其渲染为 ASCII。只呈现真正的结构，不呈现琐碎内容。",
       "thinking_budget": 4096
     },
     "ff26c39ec5ac607d6972aa4d40dd05b9960cc8de04dcc6f4c4223bf014a296d8": {

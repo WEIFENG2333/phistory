@@ -476,6 +476,13 @@
       "text": "单个单元格的 JavaScript 源代码。",
       "thinking_budget": 4096
     },
+    "0b24ebaba9b394e9bfa3ab1f91824b25a7a1a8e2f6b62485d468d24d4f417f3b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期：2026 年 12 月 21 日，星期一",
+      "thinking_budget": 4096
+    },
     "0b59229576e0e7cb6101930a4b23846ba3eb694c649a4f3d3c64a2c6d1c17eff": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3593,6 +3600,13 @@
       "text": "subagent_type=\"explore\", description=\"Find TODO comments in tests\", run_in_background=true\n]\nassistant: [收到两个 subagent_ids]\nassistant: [对第一个 subagent_id 调用 get_task_output 并设置 block=true]\nassistant: [对第二个 subagent_id 调用 get_task_output 并设置 block=true]\nassistant: [向用户总结两个结果]",
       "thinking_budget": 4096
     },
+    "4a557483de17d2ff2eb126ad9a7b09569348c946e180b952894e327c3eb822c6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "终端文件夹：$PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-6dbaz5hx/terminals",
+      "thinking_budget": 4096
+    },
     "4a5ee3edb2b1141326518bb91e5b547a3a748c6591fc4326d2c0eb94adec4c4d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5044,6 +5058,13 @@
       "text": "要在文件内容中搜索的正则表达式模式",
       "thinking_budget": 4096
     },
+    "6a8b14b25cf0d530f16e1c60881c5bd5d6684da181d1f9f8b07c838b0a5d15e8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "示例：如果今天是 2026-12-21，用户要求“最新的 React 文档”，请搜索 \"React documentation 2026\"，而不是 \"React documentation 2025\"",
+      "thinking_budget": 4096
+    },
     "6a9b3465dd71558b5358c9f26a0b23df91042fdd57542a3887ab0d4fccbf7ad4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5476,6 +5497,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "在每个匹配项之后显示的行数（rg -A）。要求 output_mode 为 \"content\"，否则会被忽略。",
+      "thinking_budget": 4096
+    },
+    "7373d51e2233fed61b5f4ae20ddc8eb3fc8bc60c3f3dafb51cdfd6110cfb850e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "终端文件夹：$PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-wlo64mfa/terminals",
       "thinking_budget": 4096
     },
     "738980f4f7eb45c3b6249222fcb2b4f353c1ec46cb4d0a21eb8df7d8977edcef": {
@@ -6225,6 +6253,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "任务状态与管理",
+      "thinking_budget": 4096
+    },
+    "843cf99a5c32e875902dd109ffcbd7836ec776882ad0748ed0a515ba647178c7": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "智能体对话记录（历史聊天）保存在 $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-wlo64mfa/agent-transcripts 中。它们的文件名形如 <uuid>.jsonl，向用户引用父级聊天对话记录时，采用 [<title for chat <=6 words>](<uuid excluding .jsonl>) 的格式。不要讨论文件夹结构。",
       "thinking_budget": 4096
     },
     "8452baf18a28ef5ffbf40e5cbe9dca017d2c378a84464d89761200831cdbac13": {
@@ -7698,6 +7733,13 @@
       "text": "智能体完成后，会向你返回一条包含其智能体 ID 的消息。  之后如需后续工作，你可以用这个 ID 恢复该智能体。",
       "thinking_budget": 4096
     },
+    "a3639c1c1eaee6691551f88dad2f51a7be1d3ad4a1f4f480fcd5e43e0939fe44": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Grok Build 用户指南位于 `$PHISTORY_HOME/.grok/docs/user-guide/`，以 `.md` 文件形式存在。内容涵盖配置、键盘快捷键、MCP 服务器、技能、主题、插件等。当用户询问如何使用 Grok Build 时，请阅读对应的文件。",
+      "thinking_budget": 4096
+    },
     "a37ac8870caf9fdaf63b2096ceb722e1e6cd291847baa88966291bc5d9035a33": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -8032,6 +8074,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "如果为 true，用户可以选择多个选项。默认为 false（单选）。",
+      "thinking_budget": 4096
+    },
+    "a94533cf23a8f912a5c383094c4a16c55ae86df9729fedcd150caa170e2998fa": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "智能体对话记录（历史聊天）保存在 $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-6dbaz5hx/agent-transcripts 中。它们的文件名形如 <uuid>.jsonl，向用户引用父级聊天对话记录时，采用 [<title for chat <=6 words>](<uuid excluding .jsonl>) 的格式。不要讨论文件夹结构。",
       "thinking_budget": 4096
     },
     "a95e6df3345cd0bf923d8199891949fc5e3f2749d8cfa6aa929613358096895b": {

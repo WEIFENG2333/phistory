@@ -469,6 +469,13 @@
       "text": "始终完整阅读 pi 的 .md 文件，并跟随链接查阅相关文档（例如，TUI API 详情参见 tui.md）\n当前日期：2026-06-16\n当前工作目录：$PHISTORY_WORKSPACE",
       "thinking_budget": 4096
     },
+    "c32997652e9ff3aa64c4125e622accd0169eb0c98e0da13457a5a4f3fbb9de2c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "块 1 · 开发者消息",
+      "thinking_budget": 4096
+    },
     "c346ebfad123cdd3a590600ab2d8cc2ee5af9f1ec3a1509e482ea6336f83175d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
