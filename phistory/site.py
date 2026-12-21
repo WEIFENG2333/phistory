@@ -5,6 +5,7 @@ from collections.abc import Callable
 from datetime import datetime, timezone
 from pathlib import Path
 
+from phistory.prompt import read_records, select_main_trace_record
 from phistory.registry import AGENTS, agent_sort_key
 from phistory.render import _release_key, read_capture_rows
 
@@ -133,6 +134,9 @@ def _site_row(row: dict, base: Path) -> dict:
         "prompt": asset_path("prompt"),
         "prompt_fingerprint": _file_fingerprint(row["prompt"]),
         "trace": asset_path("trace"),
+        "trace_record": select_main_trace_record(read_records(row["trace"]))
+        if row.get("trace") and row["trace"].is_file()
+        else None,
         "meta": asset_path("meta"),
         "trace_fingerprint": _file_fingerprint(row["trace"]),
     }
@@ -2274,12 +2278,13 @@ async function renderTrace(sequence) {
   const item = snapshotInfo('to');
   const records = await loadTrace(item);
   if (!isCurrentRender(sequence)) return;
-  const selected = selectMainTraceRecord(records);
-  if (!selected) {
+  const index = item.trace_record;
+  if (!Number.isInteger(index) || !records[index]) {
     els.trace.innerHTML = '<div class="empty">No prompt-bearing trace request found.</div>';
     return;
   }
-  let detail = normalizeTraceRecord(selected.record, selected.index, records.length);
+  const selected = { record: records[index], index };
+  let detail = normalizeTraceRecord(selected.record, index, records.length);
   if (state.language === 'zh-CN') {
     detail = await translateTraceDetail(item, records, selected, detail);
     if (!isCurrentRender(sequence)) return;
@@ -2287,36 +2292,6 @@ async function renderTrace(sequence) {
   loadStoredTraceState();
   els.trace.innerHTML = traceDetailHtml(item, detail);
   restoreTraceState();
-}
-
-function selectMainTraceRecord(records) {
-  let best = null;
-  records.forEach((record, index) => {
-    const score = traceRecordScore(record);
-    if (!best || score > best.score) best = { record, index, score };
-  });
-  return best && best.score > 0 ? best : null;
-}
-
-function traceRecordScore(record) {
-  const body = requestBody(record);
-  let score = 0;
-  for (const [key, weight] of [
-    ['system', 100],
-    ['instructions', 100],
-    ['system_instruction', 100],
-    ['systemInstruction', 100],
-    ['messages', 35],
-    ['input', 35],
-    ['contents', 35],
-    ['tools', 20],
-    ['toolConfig', 20]
-  ]) {
-    if (body[key] !== undefined) score += weight;
-  }
-  const tools = normalizeTools(body);
-  score += tools.length;
-  return score;
 }
 
 function normalizeTraceRecord(record, index, total) {

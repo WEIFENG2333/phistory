@@ -1,17 +1,20 @@
 import json
 import stat
+import sys
 from pathlib import Path
+
+import pytest
 
 from phistory.capture import (
     _binary_version,
     _capture_env,
     capture_target,
 )
-from phistory.drivers import CaptureRunContext
+from phistory.drivers import CaptureRunContext, pty
 from phistory.drivers.common import captured_prompt, tap_command
-from phistory.drivers.oneshot import _needs_antigravity_model_retry, _without_arg_and_value
 from phistory.models import AgentSpec, CaptureTarget, CaptureVariant, CommandResult, VersionInfo
 from phistory.prompt import snapshot_from_trace
+from phistory.registry import get_agent
 from phistory.sanitize import sanitize
 
 
@@ -161,23 +164,17 @@ def test_sanitize_normalizes_volatile_claude_headers():
     )
 
 
-def test_capture_env_writes_fake_chatgpt_auth(tmp_path: Path):
-    agent = AgentSpec(
-        id="codex",
-        display_name="Codex",
-        package="@openai/codex",
-        tap_client="codex",
-        fake_env={},
-        fake_chatgpt_auth=True,
-    )
-    target = _target(agent, VersionInfo("1.0.0"), tmp_path / "captures")
-
-    env = _capture_env(target, tmp_path / "bin", tmp_path / "home")
-
-    auth = json.loads((tmp_path / "home" / ".codex" / "auth.json").read_text(encoding="utf-8"))
-    assert auth["auth_mode"] == "chatgpt"
-    assert auth["tokens"]["access_token"] == "phistory-fake-access-token"
-    assert env["OPENAI_API_KEY"] == ""
+def test_capture_env_configures_isolated_codex_terminal(tmp_path: Path):
+    target = _target(get_agent("codex"), VersionInfo("1.0.0"), tmp_path / "captures")
+    home = tmp_path / "home"
+    work = tmp_path / "work"
+    env = _capture_env(target, tmp_path / "bin", home, work)
+    codex = home / ".codex"
+    auth = json.loads((codex / "auth.json").read_text(encoding="utf-8"))
+    assert auth["auth_mode"] == "apikey"
+    assert auth["OPENAI_API_KEY"] == env["OPENAI_API_KEY"] == "phistory-fake-api-key"
+    assert str(work) in (codex / "config.toml").read_text()
+    assert (codex / "memories" / "memory_summary.md").is_file()
     assert env["CI"] == "true"
     assert env["GITHUB_ACTIONS"] == "true"
     assert env["TZ"] == "Etc/UTC"
@@ -307,17 +304,25 @@ def test_capture_env_writes_agent_profile_configs(tmp_path: Path):
     assert dsh_env["DSH_HOME"].endswith("/.dsh")
     assert dsh_env["DEEPSEEK_API_KEY"] == "fake"
     assert openclaw_config["models"]["providers"]["phistory"]["api"] == "openai-responses"
-    assert (Path(hermes_env["HERMES_HOME"]) / "config.yaml").read_text(encoding="utf-8").startswith("model:")
+    assert "model:" in (Path(hermes_env["HERMES_HOME"]) / "config.yaml").read_text(encoding="utf-8")
     assert grok_env["GROK_HOME"].endswith(".grok")
     assert 'type = "openai_responses"' in kimi_config
     assert 'default_model = "kimi-code/kimi-for-coding"' in kimi_code_config
     assert kimi_code_env["KIMI_CODE_HOME"].endswith(".kimi-code")
-    assert mimo_config["model"] == "openai/gpt-4.1"
+    assert mimo_config["model"] == "openai/gpt-5.4"
     assert mimo_env["MIMOCODE_MIMO_ONLY"] == "false"
-    assert opencode_config["model"] == "openai/gpt-4.1"
+    assert opencode_config["model"] == "openai/gpt-5.4"
     assert omp_env["PI_CODING_AGENT_DIR"].endswith(".omp/agent")
     assert omp_models["providers"]["phistory"]["api"] == "openai-responses"
     assert pi_models["providers"]["phistory"]["api"] == "openai-responses"
+
+
+def test_binary_version_excludes_local_diagnostics(tmp_path: Path, monkeypatch):
+    target = _target(get_agent("hermes"), VersionInfo("1"), tmp_path)
+    (tmp_path / "hermes").touch()
+    result = CommandResult((), 0, "Hermes 1\nInstall directory: /home/private/tool\n", "")
+    monkeypatch.setattr("phistory.capture.run", lambda *_args, **_kwargs: result)
+    assert _binary_version(target, tmp_path) == "Hermes 1"
 
 
 def test_binary_version_falls_back_to_package_version(tmp_path: Path, monkeypatch):
@@ -343,24 +348,57 @@ def test_binary_version_falls_back_to_package_version(tmp_path: Path, monkeypatc
     assert _binary_version(target, bin_dir) == "2026.6.11"
 
 
-def test_antigravity_model_flag_retry_removes_model_value():
-    agent = AgentSpec(
-        id="antigravity",
-        display_name="Antigravity",
-        package="antigravity",
-        tap_client="agy",
-        fake_env={},
+@pytest.mark.parametrize(("initial_prompt", "position"), [(True, 1), (False, 2)])
+def test_terminal_handles_startup_choice_and_submits_once(tmp_path, monkeypatch, initial_prompt, position):
+    agent = AgentSpec("test", "Test", "test", "test", {})
+    variant = CaptureVariant(
+        "default",
+        "Terminal",
+        driver="pty",
+        pty_message="hello",
+        ready_text="Ready",
+        startup_choice=("Use existing", position),
     )
-    target = _target(agent, VersionInfo("1.0.4"), Path("captures"))
-    result = CommandResult((), 1, "", "flags provided but not defined: -model")
+    target = CaptureTarget(agent, VersionInfo("1"), variant, tmp_path)
+    context = CaptureRunContext(target, tmp_path / "tap", tmp_path, {"CI": "true"})
+    script = """
+import json, os, sys
+from pathlib import Path
+assert sys.stdin.isatty() and "CI" not in os.environ
+selection = input("Use\\x1b[8;6Hexisting")
+assert selection == ("" if len(sys.argv) > 1 else "\\x1b[B")
+message = sys.argv[1] if len(sys.argv) > 1 else input("Ready")
+body = {"messages": [{"role": "user", "content": message}], "tools": [{"name": "read"}]}
+path = Path("tap/session/trace_000000.jsonl")
+path.parent.mkdir(parents=True)
+path.write_text(json.dumps({"request": {"body": body}}))
+"""
+    argv = [sys.executable, "-c", script]
+    if initial_prompt:
+        argv.append("hello")
+    monkeypatch.setattr(pty, "tap_command", lambda *_: argv)
+    monkeypatch.setattr(pty, "SETTLE_SECONDS", 0.5)
+    monkeypatch.setattr(pty, "SUBMIT_DELAY_SECONDS", 0.05)
+    monkeypatch.setattr(pty, "CAPTURE_TIMEOUT_SECONDS", 5)
+    assert pty.run_pty(context).observed["surface"] == "interactive-tty"
 
-    context = CaptureRunContext(target, target.variant_dir / ".tap", Path("workspace"), {})
-    assert _needs_antigravity_model_retry(context, result)
-    assert _without_arg_and_value(["agy", "--print", "hello", "--model", "flash"], "--model") == [
-        "agy",
-        "--print",
-        "hello",
-    ]
+
+def test_terminal_waits_for_the_user_turn_with_expected_tools(tmp_path: Path):
+    trace = tmp_path / "session" / "trace_000000.jsonl"
+    trace.parent.mkdir()
+    body = {"system": "Agent", "messages": [{"role": "user", "content": "hello"}]}
+
+    def matches():
+        trace.write_text(json.dumps({"request": {"body": body}}) + "\n", encoding="utf-8")
+        return captured_prompt(tmp_path, message="hello", required_tools=("read",))
+
+    assert not matches()
+    body["tools"] = [{"name": "title"}]
+    assert not matches()
+    body["tools"] = [{"name": "read"}]
+    assert matches()
+    body["messages"][0]["role"] = "assistant"
+    assert not matches()
 
 
 def test_captured_prompt_requires_a_prompt_bearing_trace(tmp_path: Path):
@@ -500,32 +538,6 @@ def test_capture_retries_old_claude_without_session_persistence(tmp_path: Path, 
     assert "--no-session-persistence" not in meta["command"]
 
 
-def test_capture_retries_old_codex_with_api_key(tmp_path: Path, monkeypatch):
-    bin_dir = tmp_path / "bin"
-    bin_dir.mkdir()
-    fake_codex = bin_dir / "codex"
-    fake_codex.write_text(_FAKE_OLD_CODEX, encoding="utf-8")
-    fake_codex.chmod(fake_codex.stat().st_mode | stat.S_IXUSR)
-
-    monkeypatch.setattr("phistory.packages.install_agent", lambda *_args, **_kwargs: bin_dir)
-
-    agent = AgentSpec(
-        id="codex",
-        display_name="Codex",
-        package="@openai/codex",
-        tap_client="codex",
-        fake_env={},
-        default_variant=CaptureVariant("default", "Default", ("--no-yolo", "--", "exec", "hello", "--json")),
-        fake_chatgpt_auth=True,
-    )
-    target = _target(agent, VersionInfo("0.1.0"), tmp_path / "captures")
-
-    result = capture_target(target, cache_dir=tmp_path / "cache", force=True)
-
-    assert result.status == "captured"
-    assert "Old Codex system prompt" in target.prompt_path.read_text(encoding="utf-8")
-
-
 _FAKE_CODEX = """#!/usr/bin/env python3
 import json
 import re
@@ -560,44 +572,6 @@ payload = {
         }
     ],
 }
-request = urllib.request.Request(
-    base_url.rstrip("/") + "/responses",
-    data=json.dumps(payload).encode("utf-8"),
-    headers={"content-type": "application/json", "authorization": "Bearer fake"},
-    method="POST",
-)
-with urllib.request.urlopen(request, timeout=10) as response:
-    response.read()
-"""
-
-
-_FAKE_OLD_CODEX = """#!/usr/bin/env python3
-import json
-import os
-import re
-import sys
-import urllib.request
-
-if "--version" in sys.argv:
-    print("codex-cli 0.1.0")
-    raise SystemExit(0)
-
-if not os.environ.get("OPENAI_API_KEY"):
-    print("Missing OpenAI API key.", file=sys.stderr)
-    raise SystemExit(1)
-
-base_url = None
-for arg in sys.argv:
-    match = re.search(r'base_url="([^"]+)"', arg)
-    if match:
-        base_url = match.group(1)
-        break
-
-if not base_url:
-    print("missing base_url override", file=sys.stderr)
-    raise SystemExit(2)
-
-payload = {"model": "fake-model", "instructions": "Old Codex system prompt", "input": "hello", "tools": []}
 request = urllib.request.Request(
     base_url.rstrip("/") + "/responses",
     data=json.dumps(payload).encode("utf-8"),

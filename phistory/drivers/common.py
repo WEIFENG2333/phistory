@@ -4,16 +4,22 @@ import sys
 from pathlib import Path
 
 from phistory.models import CaptureTarget
-from phistory.prompt import read_records, select_request_body
+from phistory.prompt import read_records, select_request_body, snapshot_from_body
 from phistory.storage import latest_trace
 
 
-def captured_prompt(tap_output_dir: Path) -> bool:
+def captured_prompt(tap_output_dir: Path, *, message: str = "", required_tools: tuple[str, ...] = ()) -> bool:
     """A run succeeds when its trace holds a prompt-bearing request, whatever the client's exit code."""
     try:
-        return select_request_body(read_records(latest_trace(tap_output_dir))) is not None
+        body = select_request_body(read_records(latest_trace(tap_output_dir)))
     except (RuntimeError, OSError):
         return False
+    if not body or not message:
+        return body is not None
+    snapshot = snapshot_from_body(body)
+    if not snapshot.tools or set(required_tools) - {tool.name for tool in snapshot.tools}:
+        return False
+    return any(message in block.text for item in snapshot.messages if item.role == "user" for block in item.blocks)
 
 
 def tap_command(target: CaptureTarget, tap_output_dir: Path) -> list[str]:

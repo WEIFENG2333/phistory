@@ -5,23 +5,28 @@
   "version": "2.10.1",
   "variant": {
     "id": "default",
-    "label": "Default",
-    "dimensions": {}
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
   },
-  "requested": {},
+  "requested": {
+    "surface": "terminal"
+  },
   "observed": {
     "provider": "openai-chat",
     "model": "kimi-for-coding",
-    "tool_count": 23
+    "tool_count": 23,
+    "surface": "interactive-tty"
   },
   "published_at": "2026-12-15T14:42:27.410Z",
   "tarball_url": "https://registry.npmjs.org/@moonshot-ai/kimi-code/-/kimi-code-2.10.1.tgz",
   "binary_version": "2.10.1",
-  "captured_at": "2026-12-16T01:29:53.804193+00:00",
+  "captured_at": "2026-12-21T07:00:23.235311+00:00",
   "tap_client": "kimi-code",
   "target": "claude-tap capture-only",
   "client_exit_code": 0,
-  "duration_seconds": 4.555,
+  "duration_seconds": 26.808,
   "command": [
     "python",
     "-m",
@@ -36,10 +41,6 @@
     "--no-update-check",
     "--output-dir",
     ".tap",
-    "--",
-    "--prompt",
-    "Reply with one short sentence.",
-    "--output-format",
-    "text"
+    "--"
   ]
 }

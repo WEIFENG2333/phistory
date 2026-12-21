@@ -6,23 +6,28 @@
   "version": "2.0.21",
   "variant": {
     "id": "default",
-    "label": "Default",
-    "dimensions": {}
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
   },
-  "requested": {},
+  "requested": {
+    "surface": "terminal"
+  },
   "observed": {
     "provider": "openai-responses",
     "model": "grok-build",
-    "tool_count": 21
+    "tool_count": 21,
+    "surface": "interactive-tty"
   },
   "published_at": "2026-12-12T21:44:03+00:00",
   "tarball_url": "https://storage.googleapis.com/grok-build-public-artifacts/cli/unified/agent-host-2.0.21-linux-x86_64",
   "binary_version": "grok 2.0.21 (87734434fd21, public 1.0.112) [unified]",
-  "captured_at": "2026-12-13T03:12:56.325891+00:00",
+  "captured_at": "2026-12-21T09:18:37.160755+00:00",
   "tap_client": "grok",
   "target": "claude-tap capture-only",
   "client_exit_code": 0,
-  "duration_seconds": 5.175,
+  "duration_seconds": 52.094,
   "command": [
     "python",
     "-m",
@@ -38,8 +43,6 @@
     "--output-dir",
     ".tap",
     "--",
-    "--no-auto-update",
-    "--single",
-    "Reply with one short sentence."
+    "--no-auto-update"
   ]
 }

@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import base64
 import json
 import os
 import time
@@ -87,6 +86,9 @@ def capture_target(
                 block.kind == "developer message" and _CODEX_MEMORY_SUMMARY in block.text for block in snapshot.system
             ):
                 raise ValueError("Codex did not include the synthetic memory in its developer instructions")
+            model = target.variant.dimensions.get("model")
+            if model and snapshot.model != model:
+                raise ValueError(f"requested model {model}, captured {snapshot.model}")
             missing = set(target.variant.required_tools) - {tool.name for tool in snapshot.tools}
             if missing:
                 raise ValueError(
@@ -178,14 +180,8 @@ def _capture_env(
     home = home_dir or target.version_dir / ".home"
     for path in (home, home / ".config", home / ".cache", home / ".local" / "share", home / ".codex", home / ".claude"):
         path.mkdir(parents=True, exist_ok=True)
-    if target.agent.fake_chatgpt_auth:
-        _write_fake_chatgpt_auth(home)
-        if target.variant.dimensions.get("memory") == "synthetic":
-            codex_home = home / ".codex"
-            (codex_home / "config.toml").write_text("[features]\nmemories = true\n", encoding="utf-8")
-            memories = codex_home / "memories"
-            memories.mkdir(exist_ok=True)
-            (memories / "memory_summary.md").write_text(_CODEX_MEMORY_SUMMARY + "\n", encoding="utf-8")
+    if target.agent.home_profile == "codex":
+        _write_codex_config(home, work_dir, memory=target.variant.dimensions.get("memory") == "synthetic")
     if target.agent.home_profile == "claude":
         _write_claude_config(home, work_dir, code_mode=target.variant.dimensions.get("mode") == "code")
     if target.agent.home_profile == "antigravity":
@@ -197,13 +193,13 @@ def _capture_env(
     if target.agent.home_profile == "kimi-code":
         _write_kimi_code_config(home)
     if target.agent.home_profile == "mimo":
-        _write_mimo_config(home)
+        _write_openai_config(home, "mimocode", "https://mimo.xiaomi.com/mimocode/config.json")
     if target.agent.home_profile == "omp":
         _write_omp_config(home)
     if target.agent.home_profile == "openclaw":
         _write_openclaw_config(home)
     if target.agent.home_profile == "opencode":
-        _write_opencode_config(home)
+        _write_openai_config(home, "opencode", "https://opencode.ai/config.json")
     if target.agent.home_profile == "pi":
         _write_pi_config(home)
     (home / ".runtime").mkdir(mode=0o700, exist_ok=True)
@@ -256,25 +252,22 @@ def _capture_env(
         env["PI_CODING_AGENT_DIR"] = str(home / ".pi" / "agent")
     if target.agent.home_profile == "omp":
         env["PI_CODING_AGENT_DIR"] = str(home / ".omp" / "agent")
-    if target.agent.fake_chatgpt_auth:
-        env.update({"OPENAI_API_KEY": "", "CODEX_API_KEY": "", "CODEX_ACCESS_TOKEN": ""})
     return env
 
 
-def _write_fake_chatgpt_auth(home: Path) -> None:
+def _write_codex_config(home: Path, work_dir: Path | None, *, memory: bool) -> None:
     codex_home = home / ".codex"
-    codex_home.mkdir(parents=True, exist_ok=True)
-    auth = {
-        "auth_mode": "chatgpt",
-        "tokens": {
-            "id_token": _fake_chatgpt_jwt(),
-            "access_token": "phistory-fake-access-token",
-            "refresh_token": "phistory-fake-refresh-token",
-            "account_id": "phistory-account",
-        },
-        "last_refresh": "2026-01-01T00:00:00Z",
-    }
-    (codex_home / "auth.json").write_text(json.dumps(auth, separators=(",", ":")), encoding="utf-8")
+    auth = {"auth_mode": "apikey", "OPENAI_API_KEY": "phistory-fake-api-key"}
+    (codex_home / "auth.json").write_text(json.dumps(auth), encoding="utf-8")
+    config = []
+    if work_dir:
+        config.extend([f"[projects.{json.dumps(str(work_dir))}]", 'trust_level = "trusted"'])
+    if memory:
+        config.extend(["[features]", "memories = true"])
+        memories = codex_home / "memories"
+        memories.mkdir(exist_ok=True)
+        (memories / "memory_summary.md").write_text(_CODEX_MEMORY_SUMMARY + "\n", encoding="utf-8")
+    (codex_home / "config.toml").write_text("\n".join(config) + "\n", encoding="utf-8")
 
 
 def _write_openclaw_config(home: Path) -> None:
@@ -336,7 +329,11 @@ def _write_claude_config(home: Path, work_dir: Path | None, *, code_mode: bool =
 
 def _write_antigravity_config(home: Path) -> None:
     agy_home = home / ".gemini" / "antigravity-cli"
-    agy_home.mkdir(parents=True, exist_ok=True)
+    cache = agy_home / "cache"
+    cache.mkdir(parents=True, exist_ok=True)
+    (cache / "onboarding.json").write_text(
+        json.dumps({"consumerOnboardingComplete": True, "onboardingComplete": True}), encoding="utf-8"
+    )
     token = {
         "auth_method": "consumer",
         "token": {
@@ -356,6 +353,8 @@ def _write_hermes_config(home: Path) -> None:
     (hermes_home / "config.yaml").write_text(
         "\n".join(
             [
+                "telemetry:",
+                "  shared_metrics: {enabled: false, send: false, offer_version: 2}",
                 "model:",
                 "  provider: openrouter",
                 "  default: phistory-dummy",
@@ -378,8 +377,6 @@ def _write_kimi_config(home: Path) -> None:
         "\n".join(
             [
                 'default_model = "phistory-dummy"',
-                "default_yolo = true",
-                "skip_afk_prompt_injection = true",
                 "",
                 "[providers.phistory]",
                 'type = "openai_responses"',
@@ -422,12 +419,12 @@ def _write_kimi_code_config(home: Path) -> None:
     )
 
 
-def _write_mimo_config(home: Path) -> None:
-    config_dir = home / ".config" / "mimocode"
+def _write_openai_config(home: Path, name: str, schema: str) -> None:
+    config_dir = home / ".config" / name
     config_dir.mkdir(parents=True, exist_ok=True)
     config = {
-        "$schema": "https://mimo.xiaomi.com/mimocode/config.json",
-        "model": "openai/gpt-4.1",
+        "$schema": schema,
+        "model": "openai/gpt-5.4",
         "provider": {
             "openai": {
                 "options": {
@@ -436,24 +433,7 @@ def _write_mimo_config(home: Path) -> None:
             }
         },
     }
-    (config_dir / "mimocode.json").write_text(json.dumps(config, indent=2), encoding="utf-8")
-
-
-def _write_opencode_config(home: Path) -> None:
-    config_dir = home / ".config" / "opencode"
-    config_dir.mkdir(parents=True, exist_ok=True)
-    config = {
-        "$schema": "https://opencode.ai/config.json",
-        "model": "openai/gpt-4.1",
-        "provider": {
-            "openai": {
-                "options": {
-                    "apiKey": "phistory-fake-api-key",
-                }
-            }
-        },
-    }
-    (config_dir / "opencode.json").write_text(json.dumps(config, indent=2), encoding="utf-8")
+    (config_dir / f"{name}.json").write_text(json.dumps(config, indent=2), encoding="utf-8")
 
 
 def _write_pi_config(home: Path) -> None:
@@ -503,26 +483,6 @@ def _write_omp_config(home: Path) -> None:
     )
 
 
-def _fake_chatgpt_jwt() -> str:
-    header = {"alg": "none", "typ": "JWT"}
-    payload = {
-        "exp": 4102444800,
-        "email": "phistory@example.invalid",
-        "https://api.openai.com/auth": {
-            "chatgpt_plan_type": "plus",
-            "chatgpt_user_id": "phistory-user",
-            "chatgpt_account_id": "phistory-account",
-            "chatgpt_account_is_fedramp": False,
-        },
-    }
-    return f"{_b64url_json(header)}.{_b64url_json(payload)}.phistory-signature"
-
-
-def _b64url_json(value: dict) -> str:
-    raw = json.dumps(value, separators=(",", ":")).encode("utf-8")
-    return base64.urlsafe_b64encode(raw).decode("ascii").rstrip("=")
-
-
 def _binary_version(target: CaptureTarget, bin_dir: Path) -> str | None:
     executable = bin_dir / agent_executable(target.agent)
     if not executable.exists():
@@ -534,7 +494,8 @@ def _binary_version(target: CaptureTarget, bin_dir: Path) -> str | None:
         except Exception:
             return target.version.version
     text = (result.stdout or result.stderr).strip()
-    return text or None
+    # Some CLIs append diagnostic paths and account details after the version line.
+    return sanitize(text.splitlines()[0]) if text else None
 
 
 def _portable_command(argv: list[str], version_dir: Path) -> list[str]:

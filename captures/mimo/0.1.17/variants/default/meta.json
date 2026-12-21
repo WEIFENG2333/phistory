@@ -5,23 +5,28 @@
   "version": "0.1.17",
   "variant": {
     "id": "default",
-    "label": "Default",
-    "dimensions": {}
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
   },
-  "requested": {},
+  "requested": {
+    "surface": "terminal"
+  },
   "observed": {
     "provider": "openai-responses",
-    "model": "gpt-4.1",
-    "tool_count": 17
+    "model": "gpt-5.4",
+    "tool_count": 19,
+    "surface": "interactive-tty"
   },
   "published_at": "2026-11-13T08:06:00.029Z",
-  "tarball_url": "https://registry.npmjs.org/@mimo-ai/cli/-/cli-0.1.17.tgz",
+  "tarball_url": null,
   "binary_version": "0.1.17",
-  "captured_at": "2026-11-13T08:42:09.401970+00:00",
+  "captured_at": "2026-12-21T09:19:06.001916+00:00",
   "tap_client": "mimo",
   "target": "claude-tap capture-only",
   "client_exit_code": 0,
-  "duration_seconds": 25.041,
+  "duration_seconds": 14.593,
   "command": [
     "python",
     "-m",
@@ -39,14 +44,7 @@
     "--mode",
     "reverse",
     "--",
-    "run",
-    "Reply with one short sentence.",
-    "--model",
-    "openai/gpt-4.1",
-    "--format",
-    "json",
-    "--dir",
-    ".",
-    "--dangerously-skip-permissions"
+    "--prompt",
+    "Reply with one short sentence."
   ]
 }

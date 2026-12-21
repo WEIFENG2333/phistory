@@ -5,23 +5,28 @@
   "version": "2026.12.16",
   "variant": {
     "id": "default",
-    "label": "Default",
-    "dimensions": {}
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
   },
-  "requested": {},
+  "requested": {
+    "surface": "terminal"
+  },
   "observed": {
     "provider": "openai-responses",
     "model": "phistory-dummy",
-    "tool_count": 17
+    "tool_count": 15,
+    "surface": "interactive-tty"
   },
   "published_at": "2026-12-19T08:27:32.378Z",
-  "tarball_url": "https://registry.npmjs.org/openclaw/-/openclaw-2026.12.16.tgz",
+  "tarball_url": null,
   "binary_version": "OpenClaw 2026.12.16 (012a457)",
-  "captured_at": "2026-12-19T14:32:33.638622+00:00",
+  "captured_at": "2026-12-21T09:19:13.596208+00:00",
   "tap_client": "openclaw",
   "target": "claude-tap capture-only",
   "client_exit_code": 0,
-  "duration_seconds": 22.731,
+  "duration_seconds": 41.677,
   "command": [
     "python",
     "-m",
@@ -37,14 +42,9 @@
     "--output-dir",
     ".tap",
     "--",
-    "agent",
+    "tui",
     "--local",
-    "--agent",
-    "main",
     "--message",
-    "Reply with one short sentence.",
-    "--json",
-    "--timeout",
-    "20"
+    "Reply with one short sentence."
   ]
 }

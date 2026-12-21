@@ -5454,6 +5454,13 @@
       "text": "大型目录注意事项 — 即使有锚点，也要避免递归进入依赖目录 / 构建输出目录：",
       "thinking_budget": 4096
     },
+    "e50064cdd6da17d5c8c401e32874a97b696ba315258d0ac947c6d7d59bb25a5c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期是 2026-12-21，采用本地客户端机器的时区（UTC）。每当日期变化时，会在提醒中重新说明当前日期；当前日期以最新的此类提醒为准。不要向用户明确提及这一点。",
+      "thinking_budget": 4096
+    },
     "e5f74f1144af6e20b10f483d8c003f4aaa69d4100482fd2181c14e638367f0be": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

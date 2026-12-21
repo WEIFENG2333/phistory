@@ -83,9 +83,9 @@ Do not call model providers during capture. The capture boundary is `claude-tap`
 Current agents are defined in `phistory/registry.py`:
 
 - `claude-code`: npm package `@anthropic-ai/claude-code`, tap client `claude`. `default` drives the interactive terminal through the `pty` driver; `sdk` archives the `-p` headless surface. The two differ in identity line, entrypoint header and tool set, so both are kept.
-- `codex`: npm package `@openai/codex`, tap client `codex`, fake ChatGPT auth enabled; Default enables memories with a fixed synthetic summary in the isolated home; archives default, GPT-5.5, and GPT-5.6 variants.
+- `codex`: npm package `@openai/codex`, tap client `codex`, isolated placeholder API key for the terminal. Default enables memories with a fixed synthetic summary. GPT-5.5 and GPT-5.6 use the same terminal driver.
 - `dsh`: npm package `@deepseek-ai/dsh`, tap client `dsh`, isolated DSH home and forward capture mode; uses a Web RPC driver for default, Standard, PTC, Minimal, and Creator snapshots, plus the headless snapshot.
-- `antigravity`: GitHub release asset source `google-antigravity/antigravity-cli`, tap client `agy`, isolated Antigravity config and forward capture mode.
+- `antigravity`: GitHub release asset source `google-antigravity/antigravity-cli`, tap client `agy`, isolated Antigravity config and forward capture mode. The terminal uses local simulated startup responses in `phistory/bootstrap/antigravity.json` to exercise subagents and workflow tools. The CLI supplies all tool definitions.
 - `grok`: official unified stable binary feed (historical snapshots remain browsable; backfill one exact release at a time), tap client `grok`, isolated Grok home and fake xAI API key.
 - `kimi-code`: npm package `@moonshot-ai/kimi-code`, tap client `kimi-code`, executable `kimi`, isolated Kimi Code config.
 - `mimo`: npm package `@mimo-ai/cli`, tap client `mimo`, reverse tap mode with OpenAI-compatible provider config.
@@ -97,6 +97,8 @@ Current agents are defined in `phistory/registry.py`:
 - `omp`: npm package `@oh-my-pi/pi-coding-agent` for version discovery, official `can1357/oh-my-pi` release binary for installation, tap client `omp`, isolated Oh My Pi provider config.
 
 The DSH Web driver exchanges the printed local launch URL for a session cookie when authentication is required. It supports Remote RPC and legacy RPC by endpoint discovery. The PTC archive variant remains `code`; current releases call its preset `ptc`, and older releases can use the archive variant ID when the server reports it as available. Driver-observed preset IDs are saved in `meta.json` alongside model and tool observations.
+
+Use `_terminal()` for the normal interactive CLI. It types a message into a PTY unless the TUI accepts that message as a startup argument. Configure a workspace trust prompt only for the disposable capture workspace. Use `required_tools` when a client can issue a title or setup request before its main turn. DSH uses the web UI and OpenClaw uses `tui --local` with the embedded runtime.
 
 When adding another CLI, prefer extending the existing abstractions:
 

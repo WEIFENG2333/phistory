@@ -122,17 +122,20 @@ def capture_ports(records: list[dict[str, Any]]) -> set[int]:
     return ports
 
 
+def select_main_trace_record(records: list[dict[str, Any]]) -> int | None:
+    """Use the same turn for Markdown, translation offsets and the trace viewer."""
+    best_index = None
+    best_score = 0
+    for index, record in enumerate(records):
+        score = _score(request_body(record))
+        if score > best_score:
+            best_index, best_score = index, score
+    return best_index
+
+
 def select_request_body(records: list[dict[str, Any]]) -> dict[str, Any] | None:
-    """Ignore health checks and model listings: a prompt request carries prompt material."""
-    best: tuple[int, dict[str, Any]] | None = None
-    for record in records:
-        body = request_body(record)
-        if not body:
-            continue
-        score = _score(body)
-        if score > 0 and (best is None or score > best[0]):
-            best = (score, body)
-    return best[1] if best else None
+    index = select_main_trace_record(records)
+    return request_body(records[index]) if index is not None else None
 
 
 def request_body(record: dict[str, Any]) -> dict[str, Any]:
