@@ -13,7 +13,7 @@ Paths in `captures/index.json` are relative to the site root. Archived prompts a
 
 ## Latest prompts
 
-- [Claude Code 2.1.353 — Terminal](https://phistory.cc/captures/claude-code/2.1.353/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Claude Code 2.1.354 — Terminal](https://phistory.cc/captures/claude-code/2.1.354/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Codex CLI 0.179.0 — Terminal](https://phistory.cc/captures/codex/0.179.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [DeepSeek Harness 0.3.0-rc.4 — Default](https://phistory.cc/captures/dsh/0.3.0-rc.4/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Antigravity CLI 1.6.1 — Terminal](https://phistory.cc/captures/antigravity/1.6.1/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
@@ -26,8 +26,8 @@ Paths in `captures/index.json` are relative to the site root. Archived prompts a
 - [Hermes Agent v1.0.8 — Terminal](https://phistory.cc/captures/hermes/v1.0.8/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Kimi CLI 1.51.0 — Terminal](https://phistory.cc/captures/kimi/1.51.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [opencode 1.19.6 — Terminal](https://phistory.cc/captures/opencode/1.19.6/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
-- [Pi 1.10.0 — Terminal](https://phistory.cc/captures/pi/1.10.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
-- [Oh My Pi 19.8.6 — Terminal](https://phistory.cc/captures/omp/19.8.6/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Pi 1.11.0 — Terminal](https://phistory.cc/captures/pi/1.11.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Oh My Pi 19.8.8 — Terminal](https://phistory.cc/captures/omp/19.8.8/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 
 ## Optional
 

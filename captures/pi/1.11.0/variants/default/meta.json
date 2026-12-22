@@ -1,0 +1,47 @@
+{
+  "agent_id": "pi",
+  "agent": "Pi",
+  "package": "@earendil-works/pi-coding-agent",
+  "version": "1.11.0",
+  "variant": {
+    "id": "default",
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
+  },
+  "requested": {
+    "surface": "terminal"
+  },
+  "observed": {
+    "provider": "openai-responses",
+    "model": "gpt-6.2-sol",
+    "tool_count": 4,
+    "surface": "interactive-tty"
+  },
+  "published_at": "2026-12-21T22:22:18.640Z",
+  "tarball_url": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.11.0.tgz",
+  "binary_version": "1.11.0",
+  "captured_at": "2026-12-22T01:47:19.157848+00:00",
+  "tap_client": "pi",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "duration_seconds": 5.545,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "pi",
+    "--no-yolo",
+    "--export-prompt",
+    ".tap/tap-export.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--",
+    "Reply with one short sentence."
+  ]
+}

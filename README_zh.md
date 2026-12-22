@@ -8,7 +8,7 @@ Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Buil
 
 **从这里开始：** [phistory.cc](https://phistory.cc/)
 
-> 每小时自动检查新版本，归档最近更新于 **2026-12-21 19:22 UTC**。
+> 每小时自动检查新版本，归档最近更新于 **2026-12-22 01:47 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,11 +73,11 @@ python -m http.server --directory .phistory-cache/site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-21 19:22 UTC
+最近抓取更新：2026-12-22 01:47 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
-| Claude Code | [2.1.353 - 2026-12-18](captures/claude-code/2.1.353/variants/default/prompt.md) | 474 | 845 | 2026-12-18 23:00 UTC |
+| Claude Code | [2.1.354 - 2026-12-21](captures/claude-code/2.1.354/variants/default/prompt.md) | 475 | 848 | 2026-12-22 01:46 UTC |
 | Codex CLI | [0.179.0 - 2026-12-17](captures/codex/0.179.0/variants/default/prompt.md) | 124 | 230 | 2026-12-21 07:00 UTC |
 | DeepSeek Harness | [0.3.0-rc.4 - 2026-12-17](captures/dsh/0.3.0-rc.4/variants/default/prompt.md) | 21 | 117 | 2026-12-18 14:18 UTC |
 | Antigravity CLI | [1.6.1 - 2026-12-18](captures/antigravity/1.6.1/variants/default/prompt.md) | 106 | 106 | 2026-12-21 07:00 UTC |
@@ -90,8 +90,8 @@ python -m http.server --directory .phistory-cache/site
 | Hermes Agent | [v1.0.8 - 2026-12-20](captures/hermes/v1.0.8/variants/default/prompt.md) | 38 | 38 | 2026-12-21 09:21 UTC |
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-12-21 09:18 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-12-21 06:57 UTC |
-| Pi | [1.10.0 - 2026-12-11](captures/pi/1.10.0/variants/default/prompt.md) | 68 | 68 | 2026-12-21 09:20 UTC |
-| Oh My Pi | [19.8.6 - 2026-12-20](captures/omp/19.8.6/variants/default/prompt.md) | 196 | 196 | 2026-12-21 06:58 UTC |
+| Pi | [1.11.0 - 2026-12-21](captures/pi/1.11.0/variants/default/prompt.md) | 69 | 69 | 2026-12-22 01:47 UTC |
+| Oh My Pi | [19.8.8 - 2026-12-21](captures/omp/19.8.8/variants/default/prompt.md) | 197 | 197 | 2026-12-22 01:47 UTC |
 
 ## 项目趋势
 

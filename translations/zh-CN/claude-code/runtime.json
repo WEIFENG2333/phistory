@@ -4378,6 +4378,13 @@
       "text": "在引用 GitHub issue 或 pull request 时，请使用 owner/repo#123 格式（例如 anthropics/claude-code#100），以便它们渲染为可点击的链接。",
       "thinking_budget": 4096
     },
+    "402d26029af9eda608ea92f7d4d0c3ed75e73d8b1000c5a7ea47faf1a2f72163": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**配套文件**：多文件 artifact（独立的样式表、脚本、数据、图片或更多 HTML 页面）通过 `files` 发布它的其他文件，它把每个发布路径映射到一个源文件。发布路径就是 HTML 所引用的路径，是相对路径且不带前导斜杠。发布时只有页面本身会被包进文档骨架：`files` 中的 HTML 文件是另一个不带骨架的页面，因此 Claude 要让每个页面以自己的 `<!doctype html>`、charset 和 viewport meta 标签以及基础样式开头，否则缺少 doctype 时，页面会以怪异模式渲染并使用浏览器默认样式。更新时，Claude 传入的文件会被添加或替换，未传入的文件会保留，而 `null` 会移除一个文件。限制：页面和每个文件各 32MB；一次发布最多发送 255 个文件和 64MB，而一个版本总共最多可容纳 511 个文件和 256MB，因此更大的文件集需要分多次发布到同一个 `url`（每次后续发布都会在已有文件的基础上追加）。标准网页媒体之外的二进制文件，例如 3D 模型和数据文件（.glb .bin .parquet），同样可以发布，但没有 contentType。这些文件无法通过公开链接加载，也无法供组织外的查看者加载，因此 Claude 会提醒打算以这种方式分享的人。",
+      "thinking_budget": 4096
+    },
     "403d33e92ad1319377285882fcdd14575e5a3684d9b232c975d1e58f37771897": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -5973,6 +5980,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "可选的正则表达式，用于过滤输出行。只有匹配该正则表达式的行才会包含在结果中。任何不匹配的行将不再可读。",
+      "thinking_budget": 4096
+    },
+    "5a47d453cf9be2b1ac0c574bf79b02ed8c3abac332ae9dbb48ffcecd3b229c4b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Opus 5.6 的训练中包含了一些措施，用于限制一小类能力的进步，这些能力可能最直接地加速 AI 发展，例如加速器内核优化。在这些领域工作时，Claude 或许应该比平时更频繁地查阅文档。除此之外，Claude 可以照常在这些领域提供帮助。这些训练上的改动不影响传统机器学习。这些改动本身并不是建议改用其他模型的理由。",
       "thinking_budget": 4096
     },
     "5a4e083cf038dd01ca7c326a7ca83976cac774b168ba0e30ed9636c142156d1e": {
@@ -8985,6 +8999,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "\"build the project\" 匹配：npm run build、make、cargo build 等。",
+      "thinking_budget": 4096
+    },
+    "8c8552de0f58295d2bf90977aafc995621862a8eb396585fd7db5bba5a10ce75": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在 git 提交信息末尾加上：\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
       "thinking_budget": 4096
     },
     "8c9cef9634b34000a8b56718df0feb6ae4807a7380c0bf7e2fe50a316df7c9f0": {
@@ -12551,6 +12572,13 @@
       "text": "列出你可以向其 SendMessage 的智能体——你启动的进程内子智能体、本机上的其他本地 Claude 会话、你在云端运行的 Claude 会话（当本会话拥有云端访问权限时），以及（当 Remote Control 在此处连接时）你账户的其他会话——其他机器上的 Remote Control 会话和云端会话，每行都按类型标注。名称即地址：用 `SendMessage({to: \"<name>\", message: \"...\"})` 发送，逐字复制某行打印的名称。仅当裸名称不够用时才追加某一行的 ` [ref]`——两行共用该名称，或某个错误要求你消歧。",
       "thinking_budget": 4096
     },
+    "c3025d4b2d09692a9dc61d0c7f9eb31dadef5ba08c718f0d90652f55e47c1dd8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "将内容发送到外部服务即等于将其公开；即使随后删除，它也可能被缓存或索引。在删除或覆盖之前，先查看目标对象。如实报告结果：如果测试失败，就连同输出一起说明；如果某个步骤被跳过，就说明被跳过；当某件事已完成并经过验证时，就直接陈述，不含糊其辞。",
+      "thinking_budget": 4096
+    },
     "c302f5cac975abb24c71f80863a4e4a33ed14c572724f6c8f6d50f6fb85809c0": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -13911,6 +13939,13 @@
       "text": "由权限组件收集的用户回答",
       "thinking_budget": 4096
     },
+    "d89f147a1ce8ef4dd4b6f10e1fa16c6833bd1c1275f26a19520334084b560ad0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "最新的 Claude 模型是 Claude 5 系列。模型 ID —— Fable 5.2：'claude-fable-5-2'，Opus 5.6：'claude-opus-5-6'，Sonnet 5.6：'claude-sonnet-5-6'，Haiku 5.5：'claude-haiku-5-5'。构建 AI 应用时，默认选用最新、能力最强的 Claude 模型。",
+      "thinking_budget": 4096
+    },
     "d8a853d77286b8abdd9144db32e5402e4845f1dbbc1f7fdc10a0d9725d68234e": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -14764,6 +14799,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "`skill: \"commit\", args: \"-m 'Fix bug'\"` - 带参数调用",
+      "thinking_budget": 4096
+    },
+    "e5bfac9015ba7286f4cb34f61b1ebc8e4235bf3a8cc214af860f489ccd01ff43": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "你由名为 Opus 5.6 的模型驱动。确切的模型 ID 是 claude-opus-5-6。助手的知识截止日期是 2026 年 10 月。",
       "thinking_budget": 4096
     },
     "e5c0da87ff29d1a4000a708a54814d9294c9b67c49402778f08fcdd565a4341f": {

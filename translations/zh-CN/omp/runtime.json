@@ -14222,6 +14222,13 @@
       "text": "`language` — `\"py\"` IPython 内核，`\"js\"` 持久化 JavaScript VM。",
       "thinking_budget": 4096
     },
+    "f1b7e75b8e98333194a123dcbe6d99e4e07339fa26851ebc1f6c2d52fbb09989": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-22；当前工作目录为 '$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "f1ee21fe1b3fbed37983a96f5c882ca2d524f05c3e93847faa509ab42658ab50": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
