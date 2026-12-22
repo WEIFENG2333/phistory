@@ -4926,6 +4926,13 @@
       "text": "有语言服务器可用时，必须使用 `lsp` 处理 definition、type_definition、implementation、references 和 hover；对于重构、导入和修复，先列出代码操作，再应用其中一项。绝不使用搜索或手动编辑来获取代码智能信息。",
       "thinking_budget": 4096
     },
+    "5526e60317501ec5418557e91ae91edcc30f222ee5dc820ca2f623a26cccb2d6": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`sonic`（配置的模型：`@smol` = `stencil/deepseek/deepseek-v4.1-flash`，否则 `claude-haiku-5-5`，否则 `claude-haiku-5.5`，否则 `haiku-5-5`，否则 `haiku-5.5`，否则 `gemini-3.8-flash`，否则 `gemini-3-8-flash`，否则 `gemini-3.7-flash`，否则 `gemini-3-7-flash`，否则 `gemini-3.6-flash`，否则 `gemini-3-6-flash`，否则 `gemini-3.5-flash`，否则 `gemini-3-5-flash`，否则 `openai-codex/gpt-5.3-codex-spark`，否则 `openai-codex/gpt-6-luna`，否则 `gpt-6-luna`，否则 `gpt-5.3-codex-spark`，否则 `5.3-spark`，否则 `spark`，否则 `zai/glm-5.3-flash`，否则 `glm-5.3-flash`，否则 `gemini-3.5-flash-lite`，否则 `gemini-3-5-flash-lite`，否则 `flash-lite`，否则 `cerebras/gpt-oss-120b`，否则 `gpt-oss-120b`，否则 `oss-120b`，否则 `cerebras/zai-glm-4.7`，否则 `cerebras/zai-glm-4.6`，否则 `claude-haiku-4-5`，否则 `claude-haiku-4.5`，否则 `haiku-4-5`，否则 `haiku-4.5`，否则 `haiku`，否则 `openai-codex/gpt-5.6-luna`，否则 `gpt-5.6-luna`，否则 `-mini`，否则 `google-ai-ultra/gemini-3.5-flash-lite`；若均不可用则使用你的模型）：低推理智能体，仅用于纯机械性的更新或数据收集",
+      "thinking_budget": 4096
+    },
     "5545d36e8b30470b14ee6c984b349bb3eb4e4e10f6957d1e7ad1bfd603b0a349": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6191,6 +6198,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "服务就绪后用于接受连接的 TCP 端口",
+      "thinking_budget": 4096
+    },
+    "6a5a98d9ca03aaa5b61acd01b06293a852ceab31e97c0ac55a6144adbeed4b47": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`scout`（配置的模型：`@smol` = `stencil/deepseek/deepseek-v4.1-flash`，否则 `claude-haiku-5-5`，否则 `claude-haiku-5.5`，否则 `haiku-5-5`，否则 `haiku-5.5`，否则 `gemini-3.8-flash`，否则 `gemini-3-8-flash`，否则 `gemini-3.7-flash`，否则 `gemini-3-7-flash`，否则 `gemini-3.6-flash`，否则 `gemini-3-6-flash`，否则 `gemini-3.5-flash`，否则 `gemini-3-5-flash`，否则 `openai-codex/gpt-5.3-codex-spark`，否则 `openai-codex/gpt-6-luna`，否则 `gpt-6-luna`，否则 `gpt-5.3-codex-spark`，否则 `5.3-spark`，否则 `spark`，否则 `zai/glm-5.3-flash`，否则 `glm-5.3-flash`，否则 `gemini-3.5-flash-lite`，否则 `gemini-3-5-flash-lite`，否则 `flash-lite`，否则 `cerebras/gpt-oss-120b`，否则 `gpt-oss-120b`，否则 `oss-120b`，否则 `cerebras/zai-glm-4.7`，否则 `cerebras/zai-glm-4.6`，否则 `claude-haiku-4-5`，否则 `claude-haiku-4.5`，否则 `haiku-4-5`，否则 `haiku-4.5`，否则 `haiku`，否则 `openai-codex/gpt-5.6-luna`，否则 `gpt-5.6-luna`，否则 `-mini`，否则 `google-ai-ultra/gemini-3.5-flash-lite`；若均不可用则使用你的模型）（只读，不做编辑）（工具：read、find、grep、glob、ast_grep、web_search）：快速侦察型智能体，用于探索性代码库调研、快速代码分析和广泛的模式搜索；返回压缩后的上下文以供交接。",
       "thinking_budget": 4096
     },
     "6a6ca4a76aa37ed299c38a7a09ac897641d465551bf88ee6e5635f6c4d5519ed": {
@@ -11392,6 +11406,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "irc 操作",
+      "thinking_budget": 4096
+    },
+    "c32733641d76a5141ca13eff97f3255ef25b8d7ffa7d6db4c48b7e0e9235ddc0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`reviewer`（配置的模型：`@slow` = `stencil/openai/gpt-6.3-astra`，否则 `openai-codex/gpt-6.3-astra`，否则 `openai-codex/gpt-6.2-sol`，否则 `gpt-6.2-sol`，否则 `anthropic/claude-opus-5-6`，否则 `claude-opus-5-6`，否则 `claude-opus-5.6`，否则 `opus-5-6`，否则 `opus-5.6`，否则 `anthropic/claude-fable-5-2`，否则 `claude-fable-5-2`，否则 `claude-fable-5.2`，否则 `fable-5.2`，否则 `fable-5-2`，否则 `anthropic/claude-fable-5-1`，否则 `claude-fable-5-1`，否则 `claude-fable-5.1`，否则 `fable-5.1`，否则 `fable-5-1`，否则 `anthropic/claude-fable-5`，否则 `claude-fable-5`，否则 `fable-5`，否则 `kimi-code/k3.1-pro`，否则 `kimi-k3.1-pro`，否则 `moonshotai/kimi-k3.1-pro`，否则 `kimi-code/k3`，否则 `kimi-k3`，否则 `moonshotai/kimi-k3`，否则 `k3`，否则 `zai/glm-5.4`，否则 `glm-5.4`，否则 `zai/glm-5.3`，否则 `glm-5.3`，否则 `anthropic/claude-opus-5-5`，否则 `claude-opus-5-5`，否则 `opus-5-5`，否则 `anthropic/claude-opus-5`，否则 `claude-opus-5`，否则 `opus-5`，否则 `gpt-5.6-sol`，否则 `gpt-5.5`，否则 `claude-opus-4-8`，否则 `claude-opus-4.8`，否则 `opus-4-8`，否则 `opus-4.8`；若均不可用则使用你的模型）（工具：read、find、grep、glob、bash、lsp、web_search、ast_grep）：代码审查专家，用于质量/安全分析",
       "thinking_budget": 4096
     },
     "c3298dbb12255ee95c388b5a49e96bd64184d4872914476aa6d46d667bbdc6d4": {

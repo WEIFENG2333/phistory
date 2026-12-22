@@ -13,7 +13,7 @@ Paths in `captures/index.json` are relative to the site root. Archived prompts a
 
 ## Latest prompts
 
-- [Claude Code 2.1.355 — Terminal](https://phistory.cc/captures/claude-code/2.1.355/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Claude Code 2.1.356 — Terminal](https://phistory.cc/captures/claude-code/2.1.356/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Codex CLI 0.179.0 — Terminal](https://phistory.cc/captures/codex/0.179.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [DeepSeek Harness 0.3.0-rc.4 — Default](https://phistory.cc/captures/dsh/0.3.0-rc.4/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Antigravity CLI 1.6.2 — Terminal](https://phistory.cc/captures/antigravity/1.6.2/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
@@ -22,12 +22,12 @@ Paths in `captures/index.json` are relative to the site root. Archived prompts a
 - [Grok Build 2.0.25 — Terminal](https://phistory.cc/captures/grok/2.0.25/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Kimi Code 2.10.2 — Terminal](https://phistory.cc/captures/kimi-code/2.10.2/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [MiMo Code 0.1.18 — Terminal](https://phistory.cc/captures/mimo/0.1.18/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
-- [OpenClaw 2026.12.17 — Terminal](https://phistory.cc/captures/openclaw/2026.12.17/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [OpenClaw 2026.12.18 — Terminal](https://phistory.cc/captures/openclaw/2026.12.18/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Hermes Agent v1.0.8 — Terminal](https://phistory.cc/captures/hermes/v1.0.8/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Kimi CLI 1.51.0 — Terminal](https://phistory.cc/captures/kimi/1.51.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [opencode 1.19.6 — Terminal](https://phistory.cc/captures/opencode/1.19.6/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 - [Pi 1.11.0 — Terminal](https://phistory.cc/captures/pi/1.11.0/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
-- [Oh My Pi 19.8.9 — Terminal](https://phistory.cc/captures/omp/19.8.9/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
+- [Oh My Pi 19.8.10 — Terminal](https://phistory.cc/captures/omp/19.8.10/variants/default/prompt.md): Latest archived normalized prompt snapshot for this agent.
 
 ## Optional
 
