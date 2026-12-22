@@ -1920,6 +1920,13 @@
       "text": "今天：2026-09-23；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
       "thinking_budget": 4096
     },
+    "1f70a28ac811ff5f18abe9bde9092e07a0ed4f7bf0bff4d627ba9c2e461b282d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`reviewer`（已配置的模型：`@slow` = `stencil/openai/gpt-6.3-astra`，否则 `openai-codex/gpt-5.6-sol`，否则 `gpt-5.6-sol`，否则 `anthropic/claude-fable-5-2`，否则 `claude-fable-5-2`，否则 `claude-fable-5.2`，否则 `fable-5.2`，否则 `fable-5-2`，否则 `anthropic/claude-fable-5-1`，否则 `claude-fable-5-1`，否则 `claude-fable-5.1`，否则 `fable-5.1`，否则 `fable-5-1`，否则 `anthropic/claude-fable-5`，否则 `claude-fable-5`，否则 `fable-5`，否则 `kimi-code/k3`，否则 `kimi-k3`，否则 `moonshotai/kimi-k3`，否则 `k3`，否则 `zai/glm-5.4`，否则 `glm-5.4`，否则 `zai/glm-5.3`，否则 `glm-5.3`，否则 `anthropic/claude-opus-5-6`，否则 `claude-opus-5-6`，否则 `claude-opus-5.6`，否则 `opus-5-6`，否则 `opus-5.6`，否则 `anthropic/claude-opus-5-5`，否则 `claude-opus-5-5`，否则 `opus-5-5`，否则 `anthropic/claude-opus-5`，否则 `claude-opus-5`，否则 `opus-5`，否则 `gpt-5.5`，否则 `claude-opus-4-8`，否则 `claude-opus-4.8`，否则 `opus-4-8`，否则 `opus-4.8`；若无可用模型则使用你的模型）（工具：read、find、grep、glob、bash、lsp、web_search、ast_grep）：负责质量/安全分析的代码审查专家",
+      "thinking_budget": 4096
+    },
     "1f777883b853f5557222c4d6208b3f2230aae005ad00372810e5b9a9bbafe49f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
