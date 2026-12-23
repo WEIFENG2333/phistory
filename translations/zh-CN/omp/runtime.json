@@ -12584,6 +12584,13 @@
       "text": "必须观察确认就绪状态；仅创建进程并不等于就绪。",
       "thinking_budget": 4096
     },
+    "d682dcb09724b7ff89d58f41e235775dcf62e98dd357885dbd57a6328245b1dd": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-23；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "d6be735e653c64548d91750ad5426fc6e7cdc9304499941e67b447cff5cc6de5": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
