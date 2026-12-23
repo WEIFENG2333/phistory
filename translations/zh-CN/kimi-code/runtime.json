@@ -294,6 +294,13 @@
       "text": "用一句简短的话回复。",
       "thinking_budget": 4096
     },
+    "0b2a1897d75dcd601e4a6bdcc7c145ab7006b7eaaddd7fc6a40f65271b326fcb": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "运行由条目生成的子智能体所用的模型别名。当 <system-reminder> 中最新的子智能体模型通知列出多个模型时，与条目一起使用则必填：传入其中列出的一个别名。没有此类通知或通知要求省略时，请省略该参数。恢复的子智能体保留其自身的模型；不带条目恢复时不能设置。",
+      "thinking_budget": 4096
+    },
     "0b71bdbeb4387be9d4e32ef47ede67fefeb263565bdf3560b952c48e0343a43d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -600,6 +607,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "在现有代码库上工作时，你应当：",
+      "thinking_budget": 4096
+    },
+    "16667c2c6de5b34e094a15d03b43ca43a5d6e296fa778fb9294f728951ba8319": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "等待的秒数（0-1500，硬性上限 25 分钟，默认 0）。0 = 立即获取快照（需要 task_id）；>0 = 等待至完成或超时（并非错误）。",
       "thinking_budget": 4096
     },
     "16a28a6152a4c565295cc41c057dfedad4fc8c4462d76198294839686a9a017f": {
@@ -910,6 +924,13 @@
       "text": "仅在用户提出要求时，才运行 `git commit`、`git push`、`git reset`、`git rebase` 等会改变 git 状态的命令。",
       "thinking_budget": 4096
     },
+    "22e8dc9c8ee8a8df7c47d1c67ed961aabe2d722564c5d46264ba40ca4ad88a63": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "使用 `task_id` 的调用会返回 `[old_output]`（最多 20 行已查看过的上下文）和 `[new_output]`（自上次读取以来的字节数；首次读取返回最后 32 KiB）。如需更早的历史记录，请对 `output_path` 使用 `Read`。",
+      "thinking_budget": 4096
+    },
     "23fc8d079c3ee4abf876e07386a77035b854cff2980a01d99d9b4ac995cb5e61": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1211,6 +1232,13 @@
       "text": "对于\"提醒我在 X 点\"或\"在 <time>，做 Y\"这类请求——触发一次后自动删除。\n将 minute/hour/day-of-month/month 固定为具体值：\n  \"今天下午 2:30 提醒我检查部署\" → cron: \"30 14 <today_dom> <today_month> *\"，recurring: false\n  \"明天早上运行冒烟测试\" → cron: \"57 8 <tomorrow_dom> <tomorrow_month> *\"，recurring: false",
       "thinking_budget": 4096
     },
+    "33e1782eb28ccabca8b03d821c949fd30084a6a26a4779745886bd0d4013575a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "运行子智能体所用的模型别名。当 <system-reminder> 中最新的子智能体模型通知列出多个模型时必填：传入其中列出的一个别名。没有此类通知或通知要求省略时，请省略该参数。恢复运行时不能设置——恢复的子智能体保留其自身的模型。",
+      "thinking_budget": 4096
+    },
     "340962073a60184771248ed7fe3e0777edb99d66a6a574b933ab6daef44071d2": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1237,6 +1265,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "对于多个相关命令，使用 `&&` 将它们串联在一次调用中，例如 `cd /path && ls -la`",
+      "thinking_budget": 4096
+    },
+    "34445f7cc6ccb808e5e8798fdc475378a20677c503c247a8ad5845ea5955bba5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "中断等待（例如新的用户输入）绝不会停止任务。优先处理其他工作，而不是反复等待，因为反复等待会让用户一直等待。",
       "thinking_budget": 4096
     },
     "35799cfcb9aa039bc1d8db0ec7f71cea5206ca91cfd9b1285074cb3f322058ec": {
@@ -1483,6 +1518,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "工具调用会在命令结束后返回。不得使用此工具执行交互式命令或可能无限运行的命令。对于可能长时间运行的前台命令，应以秒为单位设置 `timeout` 参数。前台命令默认为 60 秒，最长允许 300 秒。前台命令达到超时后会被移到后台而不是被终止，完成时会自动收到通知。用户也可以随时将正在运行的前台命令移到后台。",
+      "thinking_budget": 4096
+    },
+    "3e9e088d1fdce4482c4b69e94d145d4d6655dabece38816c0b4c3959e6e41a95": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要读取或等待的后台任务 ID。timeout 为 0 时必填；timeout 为正数时省略它，即可等待任意正在运行的任务。",
       "thinking_budget": 4096
     },
     "3f3ba71deef3ace93c3c8f1d356274d83164eee5dc203cc614f6c32b440a5490": {
@@ -2892,6 +2934,13 @@
       "text": "在最终确定回复之前，重读用户的最新请求，确认你回答的正是这一条——检查每一项明确要求：格式、阈值方向以及每一个 \"must\"。在项目中运行测试或构建之后，回复前检查是否有新文件（仓库中的 `git status`），并删除你的运行所创建的、任务不需要的文件，例如日志和测试输出；改为在回复中报告你需要从这些文件中获取的内容。不要动不是你创建的文件；如果无法判断某个文件是否由你的运行创建，就保留它并说明这一点。",
       "thinking_budget": 4096
     },
+    "7c607d2262ebac52b6d78034116239614d3a065b38fddf3da1fb819bbd3ebe47": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "你的文本回复会在用户的终端中以 Markdown 渲染，而深层嵌套、大型表格和繁重的标题在终端中阅读体验很差，因此请保持结构轻量、层级浅显。将代码位置引用为 `path/to/file.ts:42`，以便用户跳转到相应位置。",
+      "thinking_budget": 4096
+    },
     "7c867e2cdc6d3fe39deb3fc6d7767ae35239e70ad88f88769ab571fe86e2ce29": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3592,6 +3641,13 @@
       "text": "完整的、从未被截断的日志始终可在 output_path 获取；无论预览是否被截断，都可以使用 `Read` 工具配合该路径来分页查看。",
       "thinking_budget": 4096
     },
+    "9a62eed3ed1ba83e67d107e96d4936f61328e4b9cb127b897812dbef09324b90": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-23，采用本地客户端机器的时区（UTC）。当前日期发生变化时，会在提醒中重新说明；请以最新一条此类提醒为准获取当前日期。切勿向用户明确提及这一点。",
+      "thinking_budget": 4096
+    },
     "9aaf8006d281a4f6deec5bfe6f0c90def479f248d5cfa9cf0c586c5cbc8e19f2": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3611,6 +3667,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "在处理多步骤任务时，使用此工具维护一个结构化的 TODO 列表。当进度跟踪对当前工作有帮助时，应主动且频繁地使用它。这在 Plan 模式、长时间运行的调查以及包含多次工具调用的实现任务中尤其有用。",
+      "thinking_budget": 4096
+    },
+    "9b59b892c1cbd1e431e5a903f9f715f4ade8e9f5f2bf9d1a584efb340df8a5c9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "仅当你的下一步确实需要某个运行中任务的输出或其完成时才使用。否则应依赖自动完成通知，而不是在派发工作后立即轮询或等待。",
       "thinking_budget": 4096
     },
     "9b68eb8bf61fdc6db7bc2533bea8fe9cd244e230d6c702d8afbe75efc03dada9": {
@@ -4124,6 +4187,13 @@
       "text": "改动之后，排查那些如今描述旧行为的注释和文档字符串，使其与代码现在的行为保持一致。",
       "thinking_budget": 4096
     },
+    "afe002fd109a9ac15ac03ed1127465aadb5e2ec6cec0d49c95b0e1ae5aa542c0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果为 true，则不对后台命令应用超时。后台命令默认本就没有超时，因此只有在需要覆盖已配置的超时设置时才需要此参数。",
+      "thinking_budget": 4096
+    },
     "affe4d4c13736802f67c513da8e75a7d90f19c854c47217b8d17ac63a7c44292": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4439,6 +4509,13 @@
       "text": "今天的日期是 2026-11-17，时区为本地客户端机器的时区（UTC）。每当日期变化时，会在提醒中重新说明当前日期；请以最新的一条此类提醒为准。不要向用户明确提及这一点。",
       "thinking_budget": 4096
     },
+    "bd46ad1d9235a44d3be797d3115f4eb7018fbc479f5aa7e4439c274a7b45c716": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "读取后台任务的增量输出，或在当前回合内等待后台任务完成。",
+      "thinking_budget": 4096
+    },
     "bd50bc9e1f1fa2f069e271b8a35e0475f4dce8513235082cecee144e731b2970": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4500,6 +4577,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "合并语义",
+      "thinking_budget": 4096
+    },
+    "bf713d25fb55ea9c30b0692f2a9e2b4100fa6faacf867bb87b229f250dc84f5b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "列出后台任务，包含状态、供 `TaskOutput` 使用的任务 ID、人类可读的 `Wall time`、ISO 格式的 `started_at`/`ended_at`以及 `output_size_bytes`。当任务数量超过 `limit` 时，`note:` 会报告总数。",
       "thinking_budget": 4096
     },
     "c02a300cf455021d66a391958e2672c4126f965d73482c0848584cbb69d4f736": {
@@ -4705,6 +4789,13 @@
       "text": "对于纯 CRLF 文件，Read 显示为 LF；在 `old_string` 和 `new_string` 中使用 LF，Edit 会写回 CRLF。",
       "thinking_budget": 4096
     },
+    "c6441803da1ba10b45714cc4081006323d310bedc2694d33d9344d2d75b716ae": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`timeout`（秒，`0`-`1500`，硬性上限 25 分钟，默认 `0`）：`0` 立即返回快照（需要 `task_id`）；正值会等待直到完成或超时（不算错误）。连同 `timeout > 0` 一起省略 `task_id`，即可等待任意当前运行的任务。",
+      "thinking_budget": 4096
+    },
     "c65deea8e0a97a11b9d5c3421cf8f291c6317d9b63e0847b2c86ec4f8ca38e36": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4852,6 +4943,13 @@
       "text": "工具调用失败时，先诊断原因再继续行动：阅读错误信息，检查你的假设，做出有针对性的调整。不要盲目重试完全相同的调用，但也不要因一次失败就放弃可行的方案——如果调查之后仍然卡住，询问用户。",
       "thinking_budget": 4096
     },
+    "cc4fb8fec6eceb4f573b99536d7b7ec9e100888edf8b0855d27dd687fe613fec": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "仅当任务确实必须取消时才使用此工具——对于正在\n正常结束的任务，请等待其完成通知，或用\n`TaskOutput(task_id=..., timeout=0)`检查它，而不是将其停止。",
+      "thinking_budget": 4096
+    },
     "cd7bbd841574281457da6a127426491b22d277ecd959ab720da351b8a3070cd2": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4997,6 +5095,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "explore: 快速探索代码库，只读行为由提示词强制执行。这是专为探索代码库打造的快速智能体。当你需要按模式快速查找文件（例如 \"src/**/*.yaml\"）、在代码中搜索关键词（例如 \"数据库连接\"）或回答关于代码库的问题（例如 \"认证模块是如何工作的？\"）时，请使用它。调用此智能体时，请指明所需的细致程度：\"quick\" 用于基本搜索，\"medium\" 用于中等程度的探索，\"thorough\" 用于跨多个位置和命名约定的全面分析。任何明显需要超过 3 次搜索查询的只读探索，都应使用此智能体。调查相互独立的问题时，优先并发启动多个 explore 智能体。\n  工具：Bash, Read, ReadMediaFile, Glob, Grep, WebSearch, FetchURL",
+      "thinking_budget": 4096
+    },
+    "d2561a8198a94120bc0a8a49a3b8f10e4a0e29481e69ffe07d7c57abfd528884": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "可选的命令执行超时时间（以秒计）。前台默认 60 秒，最大 300 秒。后台命令默认没有超时；在 run_in_background 命令上传入 timeout 可设置自定义的后台上限（最大 86400 秒）。",
       "thinking_budget": 4096
     },
     "d2b6a7fc64acd93a7b1be96af932d9f5c6e02600356c6b59ee83d76d65c2eb4a": {
@@ -5242,6 +5347,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "coder: 通用软件工程智能体——唯一拥有文件编辑工具的子智能体类型；任何必须修改代码的委派任务都应使用它。请将此智能体用于非简单的软件工程工作，这类工作可能需要读取文件、编辑代码、运行命令，并向父智能体返回一份紧凑但技术上完整的摘要。\n  工具：Agent, AgentSwarm, Bash, CronCreate, CronDelete, CronList, Edit, EnterPlanMode, ExitPlanMode, Glob, Grep, Read, ReadMediaFile, Skill, TaskList, TaskOutput, TaskStop, TodoList, WebSearch, FetchURL, Write, mcp__*",
+      "thinking_budget": 4096
+    },
+    "da5ebb55160875b14b7abd9766621a698a938cb124eb6e66addf2980ba77bdf3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对于不应让对话等待的长时间运行的构建、测试、监视器或服务器，请设置 `run_in_background=true` 并附上简短的 `description`；调用会返回一个任务 ID。后台命令默认没有超时限制。任务完成时会自动通知你，因此请把控制权交还给用户，而不是等待任务。使用 `TaskList` 查看运行中的任务，使用 `TaskOutput` 等待或读取增量输出（`timeout: 0` 用于获取快照），仅使用 `TaskStop` 取消任务。",
       "thinking_budget": 4096
     },
     "daad5c2f0ed804b60c5a6fcf37ba922e17015f668182351c554485d248899b45": {
@@ -5816,6 +5928,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "充分理解用户的需求；如有需要，在开始之前先请求澄清。",
+      "thinking_budget": 4096
+    },
+    "f32fb768c62f2cb496c47b84ca255806f9668f78f54d48b384f623976ed78a1d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "用短段落写作。将代码、命令、路径和标识符用反引号包裹，多行代码放入围栏代码块中。除非用户先使用或主动要求，否则不要使用 emoji。",
       "thinking_budget": 4096
     },
     "f3335f978ce711bdcdd4e709806add16277778013d8b4eb1dd61a4431ed7c8ec": {
