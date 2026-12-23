@@ -1267,6 +1267,13 @@
       "text": "kanban-codex-lane：当 Hermes Kanban 工作进程想要以……身份运行 Codex CLI 时使用",
       "thinking_budget": 4096
     },
+    "31bdfd9f2d7201438951f96ffbeefe8f3ce0ac2e6d0435a88d3aedc6baabb28d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "computer-use：通过截图和 UI 控件操作桌面应用。",
+      "thinking_budget": 4096
+    },
     "31d51448190ecce9770170aba3cf3c04ee84aaaea0ac39dd9baf43f5eb7f0678": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1778,6 +1785,13 @@
       "text": "将图像加载到对话中，以便你能看到它。接受 URL、本地文件路径或 data URL。当你当前使用的模型具有原生视觉能力时，图像会直接附加到你的上下文中，由你在下一轮亲自读取像素——只要用户提到图像（消息中的文件路径、工具输出中的 URL、浏览器截图等），就随时调用此工具。对于非视觉模型，会回退到一个返回文本描述的辅助视觉模型。",
       "thinking_budget": 4096
     },
+    "4452fde2ecb085baaaceedb0b50664568d6beb12081b0fc3773d9735cbef805c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "主机：Linux (7.0.0-1024-azure)\n用户主目录：$PHISTORY_HOME\n当前工作目录：$PHISTORY_WORKSPACE\nScratch 目录：$PHISTORY_HOME/.hermes/cache/scratch（TMPDIR 指向此处；临时文件和探测文件写到这里，绝不写在系统临时目录下；闲置 24 小时的条目会被清理）",
+      "thinking_budget": 4096
+    },
     "44936a42bca6040f5c89f7c31f3d881ca34a97b1858dcf34817342560437a573": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1811,6 +1825,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "可选的任务 ID，其最近一次已完成的输出会在每次运行时注入为上下文——用于串联任务（A 收集，B 处理）。要引用某个任务自身上一次的输出，请优先使用 `continuity`。更新时传入 [] 即清空。",
+      "thinking_budget": 4096
+    },
+    "452ffb4736f659b0ce83df932c70a2bdef6f7fa6f9253840365924e53376d538": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "你拥有持久记忆，它会跨会话保留并加载到每个新会话的上下文中；memory 工具的 schema 定义了哪些内容属于那里。技能优先：当你在执行任务时学到某些东西——一项流程、一个坑，以及用户对这类工作的偏好和纠正——就把它记录到你为该任务使用或构建的技能中（skill_manage），它只会在相关时加载。记忆是一个狭窄的例外，用于存放无论任务如何都适用于每一个会话的事实（用户是谁、环境事实、没有任务归属的长期约定）；它有严格的字符预算，因此当它写满时，应替换或合并过时的条目，而不是跳过保存。条目要写成陈述性事实，而不是给自己的指令：'用户偏好简洁的回复' ✓ —— '始终简洁地回复' ✗（祈使句措辞在之后的会话中会被重新解读为指令，可能覆盖用户当前的请求）。一周内就会过时的事实属于会话历史；流程和工作流属于技能。当你摸索出一套不简单的工作流时，用 skill_manage 记录下来以便将来复用。对 cronjob_manage 要主动：当用户提到对自身有时间限制或值得持续关注的事情（一次旅行、约会、截止日期、习惯、他们欠的回复、需要再次查看的价格或页面）时，不等用户开口就创建一个能帮上忙的任务，通常是一次性或少数几次运行，然后用一行告诉用户你安排了什么。先列出现有任务：如果已有任务覆盖了这件事，就保留或更新它，而不是再加一个。不要为他人的计划、已完成的事情、用户已经在坚持的例行事项，或任何他们说过会自己处理、已推迟或不想被提醒的事情创建任务。用户主动要求的任务经过快速检查后即可保存；你提议的任务则直接创建，不必事先询问，因为这些任务在保存前会一起显示在同一张卡片上供用户查看，而向用户自身聊天以外的任何地方发送、发布或写入内容的任务总是单独占一张卡片。",
       "thinking_budget": 4096
     },
     "45b36a7f7efc1745d0a503a1a9e5709aae4a4e1198452bb19a553919809438aa": {
@@ -3043,6 +3064,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "True = 该任务的投递是可延续的（CONTINUABLE）——用户可以回复，且智能体上下文中保有该简报（在支持线程的平台上使用线程，在其他平台则镜像到私信）。用于对话式的周期性任务（简报）；对于发后即忘的提醒，则保持未设置。范围：仅限该任务自身的对话——即原始聊天；当 deliver='origin' 未捕获到原始来源（脚本创建的任务）时的主频道回退；或该任务的单个显式 platform:chat 目标（此标志是附加显式目标的唯一途径）。广播目标永远不会被附加；当 deliver='local' 时无效果。",
+      "thinking_budget": 4096
+    },
+    "73c16d5e18f689c2ecfe173403b81405fbc1673bee4bf9a1ad77da7dcf9a6594": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "连接用户的应用账号并安装 MCP 服务器。如果当前智能体已经拥有该连接器的工具，直接使用它们，无需提供设置。当任务明显需要某个未连接的应用（例如 Gmail）时，直接调用 'connect'，让 Connect 卡片在第一次请求时出现，而不是多出一次\"要连接吗？\"的往返。展示卡片并不等于同意：用户的点击会启动既有的授权流程。对于咨询或比较类请求，解释利弊，而不是展示 Connect 卡片；内置工具够用时使用内置工具。尊重被跳过的条目，未经要求绝不重新打开。动作 'status' 可检查托管连接器（Nous Portal）和普通 MCP 服务器（每次安装均支持；有缓存；支持 kind/state/query）。托管连接器动作：display、connect、reconnect、rename（断开连接仅限 portal/桌面端）。普通 MCP 动作（需要 mcp:true）：install（添加/更新 HTTP/OAuth 或 stdio 服务器；传入 url 或 command/args/cwd/headers/env/env_keys/auth；密钥在 env_keys 中列出并引用 ${VAR} —— 绝不传入原始 token 或 mcp-remote）、enable、disable、remove、authorize。插件 MCP 服务器不在此处修改。变更操作需要用户明确同意；Cron/无头运行为只读。已连接的工具可立即通过 tool_describe/tool_call 调用。跳过或超时后不要再次询问，除非用户再次提出。",
       "thinking_budget": 4096
     },
     "73d9712daa39244b19d37405fe6681a5e0a4c6b62b0734b075a1e47e477c6700": {
@@ -4826,6 +4854,13 @@
       "text": "两种模式都在后台运行。delegate_task 立即返回——你和用户继续工作，每个子智能体完成后，其完整结果会作为一条独立的新消息重新进入对话。批量只是 N 个独立的后台子智能体（N 个句柄，各自独立完成）。不要等待或轮询；派发后继续其他工作即可。",
       "thinking_budget": 4096
     },
+    "b8edfab86cacb4be6aa6aa987bbdc009e5f00152e479058160f9f799fa63f18d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "Python 工具链：python3=3.14.4（无 pip 模块），pip→python3.14，PEP 668=yes（使用 venv 或 uv），uv=installed。",
+      "thinking_budget": 4096
+    },
     "b90f2ae98518a91b2aedf10d769b582649cfb95e2edad79885128f566328538f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5926,6 +5961,13 @@
       "text": "命名的隔离浏览器会话——拥有自己的守护进程，并且（在云后端上）拥有自己的浏览器，因此并发任务不会共享标签页。在每次相关调用中复用同一名称；如需使用共享的默认会话则省略。",
       "thinking_budget": 4096
     },
+    "e134946a579d628c0f5acfe64926f92dbd49346db93548c6f306624a4cd8342f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "信任子智能体已完成的工作：绝不重做或重新测试。结果中列出了它运行过的检查，由 Hermes 记录；只运行缺失、失败或过时的检查。例外：外部副作用（上传、远程写入、发布）需要一个可验证的依据（URL、ID、绝对路径），你须在报告成功前确认它。",
+      "thinking_budget": 4096
+    },
     "e1dac35cdd671223a16c7b0cf1a5992eac09b5ad19586dbb2a9c01057b45d200": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6232,6 +6274,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "FTS5 语法",
+      "thinking_budget": 4096
+    },
+    "ebf2ffee08c689233524e9598fd7f6e5690e6a4e25e7043cc43e6b6179c74cca": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "cronjob_manage：安排提醒、跟进和检查：一次、几次或定期重复。",
       "thinking_budget": 4096
     },
     "ec2bec904210381743e6660ed1f21252d0d076c521c4f3433bcaf7397eed8778": {

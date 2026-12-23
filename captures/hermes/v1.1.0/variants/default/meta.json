@@ -1,0 +1,49 @@
+{
+  "agent_id": "hermes",
+  "agent": "Hermes Agent",
+  "package": "NousResearch/hermes-agent",
+  "version": "v1.1.0",
+  "variant": {
+    "id": "default",
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
+  },
+  "requested": {
+    "surface": "terminal"
+  },
+  "observed": {
+    "provider": "openai-chat",
+    "model": "phistory-dummy",
+    "tool_count": 20,
+    "surface": "interactive-tty"
+  },
+  "published_at": "2026-12-23T20:36:48Z",
+  "tarball_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+  "binary_version": "Hermes Agent vunknown (2026.9.24)",
+  "captured_at": "2026-12-23T23:27:02.032782+00:00",
+  "tap_client": "hermes",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "duration_seconds": 40.594,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "hermes",
+    "--no-yolo",
+    "--export-prompt",
+    ".tap/tap-export.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "reverse",
+    "--",
+    "chat"
+  ]
+}
