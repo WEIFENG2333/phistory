@@ -8419,6 +8419,13 @@
       "text": "TUI：在 PTY 中驱动它；观察输出/状态。",
       "thinking_budget": 4096
     },
+    "8fb28c1d01a2dada9b22b48ba748379a92f9c7b6ca8ac1b392f5e8f3beaac73a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "以 `@@:open path` 开头。在其下放置一个或多个操作；要在同一次调用中编辑另一个文件，请重复文件头部。另一个仓库中的文件需要单独的调用。使用来自读取操作或用户引用的文本。每个 hunk 都要与原始文件匹配，而不是先前 hunk 的结果。保持各 hunk 互不重叠；将重叠的改动合并到一个 hunk 中，或分开发送调用。",
+      "thinking_budget": 4096
+    },
     "8fc934277cf5e0d0102d69049d0b93f79ce54086d79bfb47eb7fb074c98a79d0": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
