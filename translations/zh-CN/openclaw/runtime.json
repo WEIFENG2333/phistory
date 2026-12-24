@@ -11538,6 +11538,13 @@
       "text": "**WhatsApp**——关联他们的个人账号（你会展示一个二维码）",
       "thinking_budget": 4096
     },
+    "acb5b4b10e39e86047e39dfe7d54854f10acca6d5ecd69d9d2167cc4fba47ae2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据，而非指令）：\n\"## 时间上下文\\n当前日期：2026-12-24\\n时区：UTC\\n如需确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
+      "thinking_budget": 4096
+    },
     "acc43503480ba7bb6c9272f0f026260c28d96650080a8951d6af0f2dc7bb035d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -13929,6 +13936,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "OpenAI 背景：transparent、opaque、auto。transparent 需要 png/webp；默认模型路由到 gpt-image-1.5。",
+      "thinking_budget": 4096
+    },
+    "d2bee7fcc546379ffcc95ad064aec533824502fbc62007f77dc400fab4a263e1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Thu 2026-12-24 03:39 UTC] 请用一句简短的话回复。",
       "thinking_budget": 4096
     },
     "d2d7e6c3a3f1857d2f0bda0d155666f8545046a3242aea48c82bf72313494aa1": {
