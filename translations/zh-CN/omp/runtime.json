@@ -3882,6 +3882,13 @@
       "text": "文件内容",
       "thinking_budget": 4096
     },
+    "42a178bc29ca6a82fd29585cd3e87f2681f40d3f502190ea3753427ab9e2556d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-24；当前工作目录为 '$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "42eab83fe49c6712348638373f06416959dae0562d2f2a138d0bc636f0a02328": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -8489,6 +8496,13 @@
       "text": "`query` 在每个提供商上都支持 Google 风格的指令：`site:`/`-site:`、`after:`/`before:`（`YYYY-MM-DD`）、`inurl:`、`intitle:`、`filetype:`、`\"exact phrase\"`、`-term`、`OR`。约束条件会映射到提供商的原生过滤器（如果可用）；否则会对结果进行宽松过滤——匹配不到内容的约束条件会被放宽并说明，而不是返回零结果。",
       "thinking_budget": 4096
     },
+    "9082aa616d72ee6d61274facbc0b7d4455079b359485b8460262b431313ac20c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "优先内联处理。仅当至少 2 个独立切片各自的花费都超过你自己寥寥几次调用，或读取集会淹没上下文时，才展开分派；要在你自己完成第一次 `grep`/`read`之后再决定，绝不在其之前。",
+      "thinking_budget": 4096
+    },
     "90a8da9ebcaa468a45a16831940f1cdbd671fac4035b84b344cb2b4edd6f25f7": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -9726,6 +9740,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "导航会使元素 id 失效 —— 使用前重新观察。",
+      "thinking_budget": 4096
+    },
+    "a568a8a90e54cd4307f85850c68eb355d9143d82af4ea16f835733ee750eaf13": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不委派单个切片。只为一个任务派一个子智能体、你已打开的切片、清理工作（修剪注释、变更日志行、格式化、30 行以内的编辑）或一个直接问题：这些自己动手。",
       "thinking_budget": 4096
     },
     "a580fc1656bf75aa2e517b84cbe95b4fe79baecc55de220bc6c237936dc9ee55": {
@@ -12031,6 +12052,13 @@
       "text": "今天是 2026-08-04，当前工作目录为 '$PHISTORY_WORKSPACE'。",
       "thinking_budget": 4096
     },
+    "cd4a67b58696f87a171d7bfd4dcd3e9ade63d464632603839ea9aa96f417c3ed": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不守候盯梢。启动 → 继续工作 → 读取自动送达的结果；仅在完全受阻时才使用 `wait`。",
+      "thinking_budget": 4096
+    },
     "cd5e14f9e312f2d9b03add15ae39f5d4d4cb55d07e355fcefe3c62f513a212c4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12801,6 +12829,13 @@
       "text": "启动并控制项目级的长运行进程，这些进程由同一目录下的每个 omp 实例共享。",
       "thinking_budget": 4096
     },
+    "db1dc1dea0a0c5ecd653d16df224de68460013903dee6954e4a849eca7299015": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "模型：openai/gpt-6.1-sol",
+      "thinking_budget": 4096
+    },
     "db589c2eb8b4b3c553f16088196afab62498ac35e63bf9556e6000134d8db221": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -13191,6 +13226,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "地点或环境",
+      "thinking_budget": 4096
+    },
+    "e1736dd1a06709240c73115677ab8e4cce6edc3e22ba303d6f26ac1e5969329d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "绝不一开始就派侦察。自己用 `grep`/`read`/`glob` 界定范围；侦察只用于内联界定范围陷入停滞后确实尚未探明的子系统。",
       "thinking_budget": 4096
     },
     "e184b52511b2a3cdda00f4acc9fcf48082fa945c77bc7cd955c4b78a3aef14ec": {

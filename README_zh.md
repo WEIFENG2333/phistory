@@ -8,7 +8,7 @@ Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Buil
 
 **从这里开始：** [phistory.cc](https://phistory.cc/)
 
-> 每小时自动检查新版本，归档最近更新于 **2026-12-24 03:39 UTC**。
+> 每小时自动检查新版本，归档最近更新于 **2026-12-24 11:53 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,14 +73,14 @@ python -m http.server --directory .phistory-cache/site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-24 03:39 UTC
+最近抓取更新：2026-12-24 11:53 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
-| Claude Code | [2.1.357 - 2026-12-23](captures/claude-code/2.1.357/variants/default/prompt.md) | 478 | 857 | 2026-12-23 10:45 UTC |
+| Claude Code | [2.1.358 - 2026-12-24](captures/claude-code/2.1.358/variants/default/prompt.md) | 479 | 860 | 2026-12-24 11:52 UTC |
 | Codex CLI | [0.180.0 - 2026-12-23](captures/codex/0.180.0/variants/default/prompt.md) | 125 | 233 | 2026-12-23 02:49 UTC |
 | DeepSeek Harness | [0.3.0-rc.4 - 2026-12-17](captures/dsh/0.3.0-rc.4/variants/default/prompt.md) | 21 | 117 | 2026-12-18 14:18 UTC |
-| Antigravity CLI | [1.6.3 - 2026-12-23](captures/antigravity/1.6.3/variants/default/prompt.md) | 108 | 108 | 2026-12-23 10:46 UTC |
+| Antigravity CLI | [1.6.4 - 2026-12-24](captures/antigravity/1.6.4/variants/default/prompt.md) | 109 | 109 | 2026-12-24 11:53 UTC |
 | Claude Tag | [2026-10-18 - 2026-10-18](captures/claude-tag/2026-10-18/variants/default/prompt.md) | 4 | 4 | 2026-10-18 08:57 UTC |
 | Grokbot | [2026-12-04 - 2026-12-04](captures/grokbot/2026-12-04/variants/default/prompt.md) | 2 | 2 | 2026-12-04 03:03 UTC |
 | Grok Build | [2.0.25 - 2026-12-18](captures/grok/2.0.25/variants/default/prompt.md) | 157 | 157 | 2026-12-21 06:58 UTC |
@@ -91,7 +91,7 @@ python -m http.server --directory .phistory-cache/site
 | Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-12-21 09:18 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-12-21 06:57 UTC |
 | Pi | [1.11.0 - 2026-12-21](captures/pi/1.11.0/variants/default/prompt.md) | 69 | 69 | 2026-12-22 01:47 UTC |
-| Oh My Pi | [19.8.12 - 2026-12-23](captures/omp/19.8.12/variants/default/prompt.md) | 201 | 201 | 2026-12-23 18:08 UTC |
+| Oh My Pi | [19.8.14 - 2026-12-24](captures/omp/19.8.14/variants/default/prompt.md) | 202 | 202 | 2026-12-24 11:53 UTC |
 
 ## 项目趋势
 

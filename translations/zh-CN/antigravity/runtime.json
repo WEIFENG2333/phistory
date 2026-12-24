@@ -2329,6 +2329,13 @@
       "text": "> [!TIP]\n  > 性能优化、最佳实践或效率建议",
       "thinking_budget": 4096
     },
+    "8d3c6772e0489ba215cedcbd6635e952719be270e3eea47cf84c03296d23cdfc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在工作区中执行命令。操作系统：linux。Shell：bash。每条命令都在新的会话中运行（工作目录的更改和环境变量不会跨调用保留）。未在指定等待时间内完成的命令会作为任务继续在后台运行；系统会在其完成时通知你，因此不要轮询它们的状态，也不要设置计时器来检查它们。作为替代，请设置 NotificationTimeoutSeconds，这样当命令运行超过该时长仍未结束时，你会收到通知。",
+      "thinking_budget": 4096
+    },
     "8d3fe73301b47bb9b9a34458b1459f9ce85d9ca23ed82619818f45177619df32": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3062,6 +3069,13 @@
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
       "text": "仅当你要对同一文件进行单个连续的编辑块（即替换一段连续的文本）时，才使用此工具。",
+      "thinking_budget": 4096
+    },
+    "bee087e787fc8e274243138742fa89c63d5602a7a5df3bd68f51f7f1771496cf": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "可选。如果命令在等待时间（WaitMsBeforeAsync）之后又运行了超过该时长（以秒计），系统会通知你它仍在运行。请使用此参数，而不是设置手动计时器来检查命令状态。只要命令预期会终止，就强烈建议设置此参数。对于预期会无限期运行的守护进程命令，不要设置此参数。",
       "thinking_budget": 4096
     },
     "bf656ff2084e6987c802648ba2558cffe72cc662a8dc3e7fc895f5f42ab8f3d3": {
