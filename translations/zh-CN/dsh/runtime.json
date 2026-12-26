@@ -584,6 +584,13 @@
       "text": "在准备第 1 轮第 1 步时采样的时间：2026-12-16T12:51:53+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息的经过时间：不可用。",
       "thinking_budget": 4096
     },
+    "2792440f162dd1e3e8a4eb9512bbbb9c41d163cdddb8151ca73dd32d67ae6eae": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮、第 1 步时采样的时间：2026-12-26T15:11:04+00:00[UTC]\n本次请求的浏览器时区：不可用。请让用户澄清未另行限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
+      "thinking_budget": 4096
+    },
     "27b4894a29c9fd6d4d25dafb7cd52ff3839ac9870337edb410de79be76ebcb77": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-9",
@@ -1257,6 +1264,13 @@
       "text": "用户是否可以选择多个选项。默认为 false。",
       "thinking_budget": 4096
     },
+    "52ddb978afd715e0447b0430bb0b61c51fe5586a20de45401a20cb173da9cab0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮、第 1 步时采样的时间：2026-12-26T15:11:13+00:00[UTC]\n本次请求的浏览器时区：不可用。请让用户澄清未另行限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
+      "thinking_budget": 4096
+    },
     "52e945fc751e76ea6305120c78ca8b56a424cc0aeecd48c268a991369c1f41c4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1861,6 +1875,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "以 @ 为前缀的标记是用户明确引用的路径。相对路径从工作区根目录解析；绝对路径标识宿主机上的文件或目录。末尾的斜杠表示目录：当其内容相关时，列出该目录。其余的都是文件：需要其内容时使用 read 工具，并且在读取之前不要声称已检查过它。@\"...\" 用于引用包含空格的路径。",
+      "thinking_budget": 4096
+    },
+    "768cf8567f01901c06abd949a3c77c41954ba5ba87b64a85047d55a1315d22a0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮、第 1 步时采样的时间：2026-12-26T15:10:59+00:00[UTC]\n本次请求的浏览器时区：不可用。请让用户澄清未另行限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
       "thinking_budget": 4096
     },
     "769775d82d0f3aecaab5b64e158237d5c824ffb54718e9366e07311ffc450448": {
@@ -2678,6 +2699,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "消息 1 · 用户 · 文本",
+      "thinking_budget": 4096
+    },
+    "b320ccb32d52130cb11f44e1764dfb056be6affc246cc566dc95d90e3caa0dc0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "在准备第 1 轮、第 1 步时采样的时间：2026-12-26T15:11:07+00:00[UTC]\n本次请求的浏览器时区：不可用。请让用户澄清未另行限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
       "thinking_budget": 4096
     },
     "b34ce55da0a7cc404ce7902861ef298d2846753cd3ca3663b04b5dd441742a09": {
