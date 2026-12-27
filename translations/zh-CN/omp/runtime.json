@@ -6522,6 +6522,13 @@
       "text": "按 glob 模式匹配文件/目录：`;` 分隔的路径或内部 URL（`local://*.md`、`omp://**/*.md`）；默认为工作区根目录。\n`gitignore`和 `hidden`默认为 true；要忽略点文件需要 `gitignore: false`。目录内按最新优先排序；目录以 `/`结尾。",
       "thinking_budget": 4096
     },
+    "6e9d150bf41fa6411d5fdbf094921e068749b6d74916e7e13b5c697ecac8447e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天：2026-12-27；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "6eff923ac61cb0488e71874aa7b2e550e875008be986d76b4a0bf66b6c68ef9c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6975,6 +6982,13 @@
       "prompt_version": "zh-CN-11",
       "status": "preserved",
       "text": "eval(language=\"js\", code=\"%load ./analysis.ts\", title=\"load analysis\")",
+      "thinking_budget": 4096
+    },
+    "765a3ef486bd4e4b5286715fed86c058edd3da70c52668da8c94f433ed029ddc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "SQLite、归档文件（ZIP、TAR、7z、RAR 等）、通过 jq 过滤器读取的 JSON/JSONL、可执行文件元数据、音频、视频（整个文件或 :start-end 片段）、作为图像的 SVG、合并冲突。",
       "thinking_budget": 4096
     },
     "765c310bfcfa37feafb85ca6c949951cd974445e7b5f20f863ca8233c890dd01": {

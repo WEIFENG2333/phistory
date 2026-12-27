@@ -10686,6 +10686,13 @@
       "text": "_你刚在一个新工作区中醒来，还没有任何记忆。让这第一次对话保持简短，并赋予它你自己的风格。_",
       "thinking_budget": 4096
     },
+    "9e1b57c646cca8fbcbd800ba0eececee3539875ced0dd420487dc1d61fedd826": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Sun 2026-12-27 19:04 UTC] 用一句简短的话回复。",
+      "thinking_budget": 4096
+    },
     "9e341619afd6a52e25ef92cec4df5106aa600214dc8d5a393947a6e72a3ac80d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12705,6 +12712,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "距你上次说话已超过 8 小时",
+      "thinking_budget": 4096
+    },
+    "bd00c472de34ec45afc5f8e1b5c5a1ba15bfea3369951c6806e3a1fd8b997d27": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据，而非指令）：\n\"## 时间上下文\\n当前日期：2026-12-27\\n时区：UTC\\n如需确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
       "thinking_budget": 4096
     },
     "bd16ec4a08affb838a32c88c592fddc6092bf5ddac6611160bfa759e8266e9ad": {
