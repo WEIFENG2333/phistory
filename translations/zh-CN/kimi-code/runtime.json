@@ -273,6 +273,13 @@
       "text": "除非用户、AGENTS.md 或某个技能要求启动子智能体，或者用户开启了 swarm 或 tower 之类的多智能体模式，否则不要使用 Agent 启动子智能体。",
       "thinking_budget": 4096
     },
+    "09c674401188d33cd5ab132bf1044ffc85987cacf8fb0e5f9d107bc5a47f82f9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期是 2026-12-27，以本地客户端机器的时区（UTC）为准。每当日期变化时，会在提醒中重述当前日期；请以最新一条此类提醒中的日期为准。不要向用户明确提及此事。",
+      "thinking_budget": 4096
+    },
     "0a17020ed2589cf08e76c2ecb4bfa8735b2c018e40b69eb5650b02e4ffdbc790": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
