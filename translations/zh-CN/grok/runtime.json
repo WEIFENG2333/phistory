@@ -2948,6 +2948,13 @@
       "text": "不要删除已有注释，除非你正在删除它们所描述的代码，或者你确定它们是错误的。在你看来毫无用处的注释，可能编码了当前 diff 中看不到的约束或过去 bug 留下的教训。",
       "thinking_budget": 4096
     },
+    "3c27e8d67b01307bbd74c2785d2e199af57a276518fba4702d23d0c9552c2b83": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "示例：如果今天是 2026-12-28，用户要求 \"latest React docs\"，请搜索 \"React documentation 2026\"，而不是 \"React documentation 2025\"",
+      "thinking_budget": 4096
+    },
     "3c756495fec443015694e26a67351e90d9e42f92f61662f8321cb12c46858f22": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4280,6 +4287,13 @@
       "text": "遇到障碍时，绝不以破坏性操作作为捷径来简单消除它。例如，应尝试找出根本原因并修复底层问题，而不是绕过安全检查（如 --no-verify）。如果发现意外状态，如陌生的文件、分支或配置，务必先调查再删除或覆盖，因为它可能是用户正在进行的工作。例如，应解决合并冲突而不是丢弃更改；同样，如果存在锁文件，应调查是哪个进程持有它，而不是将其删除。简而言之：仅在谨慎的前提下采取有风险的操作，如有疑问，_始终_先询问再行动。请既遵循这些指示的精神，也遵循其字面要求——三思而后行。",
       "thinking_budget": 4096
     },
+    "58340f1fdc6661609c756ecf0e633dfbab269c0b7bd77d218d89cd0c4af14e95": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "要在提示文本中提及某个拉取请求，请链接其完整 URL，例如 [#1234](https://github.com/owner/repo/pull/1234)；单独的 #1234 不会被链接",
+      "thinking_budget": 4096
+    },
     "58594b8a4362de4830d74d2a2f69979bc019d457d9441ec9a83ef7c785118785": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4517,6 +4531,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "当任务在正确的做法上存在歧义，或用户要求你编写计划时，使用此工具。此工具会启用只读的计划模式，你可以在其中探索代码库，并为用户创建实施计划。",
+      "thinking_budget": 4096
+    },
+    "5f010a492228258f92d484a8d6a534f671d2c6a5c7bf0e0d0e71ec814d738293": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期：2026 年 12 月 28 日，星期一",
       "thinking_budget": 4096
     },
     "5f027e1e78f3d9a0892de6b8e93553ac9c9f52480c7b19b8bc229022910410a4": {
@@ -5154,6 +5175,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "用户明确要求待办事项列表",
+      "thinking_budget": 4096
+    },
+    "6c6a6bbf5bf72ffc846a6d3e6d8199d598da422074c96b41577f1dc8a838d184": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "链接文字必须在脱离链接的情况下也能表达含义：使用 PR 编号（#1234）或 PR 标题，绝不要使用 \"here\" 或 \"this\"",
       "thinking_budget": 4096
     },
     "6c7e5769d0bed65028e5077576489d71df8b767bb620b180e0a38635ef3a039b": {
@@ -6543,6 +6571,13 @@
       "text": "如果用户指定希望你“并行”运行多个智能体，你必须在单条消息中发送多个 task 工具使用内容块。例如，如果需要并行启动代码审查智能体和测试运行智能体，就在单条消息中发送这两个工具调用。",
       "thinking_budget": 4096
     },
+    "8a4522c9185e833d2906860bd3228cd44f7870351ead998eac7d6f95799ddd98": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "格式：",
+      "thinking_budget": 4096
+    },
     "8a582333f7bc210f183ea556bc8693e1c0aa7bd52579d3bcb65a153e14c23d30": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -7542,6 +7577,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "绝不编造人名，也不从用户名、handle、电子邮箱地址或姓名首字母推断人名。只有当对话或工具结果为该人明确确定了姓名时，才使用其姓名；否则使用原样的 handle 或中性描述。",
+      "thinking_budget": 4096
+    },
+    "9f018c86cfccc8c5271627dcc595704a57ee53c4ff96a7104228007b6f3e377e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "终端文件夹：$PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-yew8ntrl/terminals",
       "thinking_budget": 4096
     },
     "9f2e80fe3b6cd4b217faf6d47921ee2b29a45c7669ae4e43e36f04a128da732c": {
@@ -9313,6 +9355,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "建议将第一个待办事项创建为 in_progress 状态",
+      "thinking_budget": 4096
+    },
+    "bd6dbf480b1279bfa6f189b05d5e2602989134aa13cd46beaba4d8c38654032b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果这些命令相互依赖、必须按顺序运行，请在一次 Shell 调用中用 '&&' 将它们串联起来（例如 `git add . && git commit -m \"message\" && git push`）。举例来说，如果某个操作必须在另一个操作开始之前完成（如先 mkdir 再 cp、进行 git 操作时先 Write 再 Shell，或先 git add 再 git commit），请改为按顺序运行这些操作。",
       "thinking_budget": 4096
     },
     "bd78b8cfd0f79290d22e58fbd07b955a35d63afbfabdc3b5d1b24d3172168720": {
@@ -11408,6 +11457,13 @@
       "text": "用户：\"更新 API 中的错误处理\"",
       "thinking_budget": 4096
     },
+    "e9035f0b3959a72cf0186ceb3bcf2f295bdea91a5173e84984af988b4ac3d688": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "避免使用 `find` 和 `grep` 之类的搜索命令，改用 Grep、Glob 进行搜索。避免使用 `cat`、`head` 和 `tail` 之类的读取工具，优先用 Read 读取文件。避免使用 `sed` 和 `awk` 之类的工具编辑文件，改用 StrReplace。",
+      "thinking_budget": 4096
+    },
     "e9079cc3f2395dd63795d927e2365753572d1df72e8c9db24be9f0aaf7c10b21": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12255,6 +12311,13 @@
       "text": "多行匹配：默认情况下，模式仅在单行内匹配。对于像 struct \\{[\\s\\S]*?field 这样的跨行模式，请使用 multiline: true",
       "thinking_budget": 4096
     },
+    "f93c332c5478ed4e68aa72751ac98b0f304c02f5ed8c3f6a351e3600b36da670": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "问题的提示文本可以使用行内 Markdown（粗体、斜体、代码、链接）；标题和选项标签是纯文本",
+      "thinking_budget": 4096
+    },
     "f9588c4a6b4de2e18644b9f47074c619b47d933cf35cc2324d413227facb43a8": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12555,6 +12618,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "依次运行以下命令：",
+      "thinking_budget": 4096
+    },
+    "fe80b8badef41b4bb04a055e404b9b350d7a4df493da7c9fc3cae4916a170d70": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "智能体对话记录（历史聊天）存放在 $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-yew8ntrl/agent-transcripts 中。它们的名称形如 <uuid>.jsonl，向用户引用父级聊天记录时，采用 [<title for chat <=6 words>](<uuid excluding .jsonl>) 的形式。不要讨论文件夹结构。",
       "thinking_budget": 4096
     },
     "fe927825f0b4b9a55d2e70a9d4e4ead953839d009f96dda68d429ffc0e1f8f77": {

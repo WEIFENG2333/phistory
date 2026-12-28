@@ -8,7 +8,7 @@ Open the web viewer to compare prompt snapshots across versions and see how agen
 
 **Start here:** [phistory.cc](https://phistory.cc/)
 
-> Checks for new releases hourly. Archive last updated: **2026-12-28 03:10 UTC**.
+> Checks for new releases hourly. Archive last updated: **2026-12-28 22:54 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,7 +73,7 @@ python -m http.server --directory .phistory-cache/site
 
 ## Capture Status
 
-Last capture update: 2026-12-28 03:10 UTC
+Last capture update: 2026-12-28 22:54 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
@@ -83,7 +83,7 @@ Last capture update: 2026-12-28 03:10 UTC
 | Antigravity CLI | [1.6.4 - 2026-12-24](captures/antigravity/1.6.4/variants/default/prompt.md) | 109 | 109 | 2026-12-24 11:53 UTC |
 | Claude Tag | [2026-10-18 - 2026-10-18](captures/claude-tag/2026-10-18/variants/default/prompt.md) | 4 | 4 | 2026-10-18 08:57 UTC |
 | Grokbot | [2026-12-04 - 2026-12-04](captures/grokbot/2026-12-04/variants/default/prompt.md) | 2 | 2 | 2026-12-04 03:03 UTC |
-| Grok Build | [2.0.25 - 2026-12-18](captures/grok/2.0.25/variants/default/prompt.md) | 157 | 157 | 2026-12-21 06:58 UTC |
+| Grok Build | [2.0.30 - 2026-12-28](captures/grok/2.0.30/variants/default/prompt.md) | 158 | 158 | 2026-12-28 22:54 UTC |
 | Kimi Code | [2.11.1 - 2026-12-27](captures/kimi-code/2.11.1/variants/default/prompt.md) | 101 | 101 | 2026-12-27 13:52 UTC |
 | MiMo Code | [0.1.18 - 2026-11-27](captures/mimo/0.1.18/variants/default/prompt.md) | 18 | 18 | 2026-12-21 07:00 UTC |
 | OpenClaw | [2026.12.22 - 2026-12-27](captures/openclaw/2026.12.22/variants/default/prompt.md) | 120 | 120 | 2026-12-27 19:04 UTC |
