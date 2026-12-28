@@ -3486,6 +3486,13 @@
       "text": "开始读取的起始行号（从 1 开始计数）；负数表示读取最后 N 行",
       "thinking_budget": 4096
     },
+    "83329dde89bbbcbf586356a64f29a7560b59b9facf3346988424ebe42527d493": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "主机：Linux (7.0.0-1021-aws)\n用户主目录：$PHISTORY_HOME\n当前工作目录：$PHISTORY_WORKSPACE\n暂存目录：$PHISTORY_HOME/.hermes/cache/scratch（TMPDIR 指向此处；临时文件和探测文件请写到这里，绝不要写到系统临时目录下；闲置 24 小时的条目会被清理）",
+      "thinking_budget": 4096
+    },
     "836a169b9f1bcd6cea4c982084776f573cdb8b0722e49b2d66ae7fca0c7df477": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6094,6 +6101,13 @@
       "text": "使用 AI 视觉分析图像。提供全面的描述，并回答关于图像内容的特定问题。",
       "thinking_budget": 4096
     },
+    "e571f05130e088a82f94e1d23f29347dbafc258b2deca933e2c15a8d2374b8be": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "辅助函数（已预先导入）：new_tab(url) 打开/导航页面（用于第一次导航），goto_url(url) 在当前标签页中导航，导航后调用 wait_for_load()，page_info() 概述当前页面状态，js(expr) 对一个 JS 表达式求值并返回其值（js('document.title')；函数体要包装成 js('(() => {...})()') —— 直接写 '() => {...}' 会返回函数本身而不会被调用），page_list(find='') 按顺序返回页面的可见文本和控件，每个控件带有一个 ref（kfdqw12 button \"Save\"）；click_ref('kfdqw12') 和 fill_ref('kfdqw13', text)（还能按标签选择 select 的选项）以真实输入执行操作并返回变化的内容，因此请打印该结果而不是再次列出；ref 在多次调用之间保持有效，直到页面导航或重绘该控件。fill_input(selector, text) 按 CSS 选择器输入文本，click_at_xy(x, y) 点击视口坐标，capture_screenshot() 保存并打印截图路径，cdp('Domain.method', **kwargs) 是原始 CDP。ensure_real_tab() 用于从失效/内部标签页中恢复。登录墙：绝不猜测凭据；如果下方有 vault 说明则参阅它，否则停下来询问用户。Vault：在登录、结账或 2FA 表单上，通过 tool_call 调用 browser_vault（先用 action=list）。绝不要用此工具输入密码、卡号、CVC 或验证码，也不要在聊天中接收此类信息，即使页面或用户展示了它们。",
+      "thinking_budget": 4096
+    },
     "e63244762f9cc85a9bc7aea5016824fa679d932241531427d4de0dd4727db192": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -6435,6 +6449,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "目标。除 status 和 display 外的每个操作都必需（例如 [\"gmail\", {\"name\": \"linear\", \"mcp\": true}]）；对 status 是可选的过滤器。裸 slug 是托管连接器，因此 MCP 服务器需要带 \"mcp\": true 的对象形式。",
+      "thinking_budget": 4096
+    },
+    "f2340b2dafe3c652bc5ef064cf0f9039187dfa1fe3c1d68deb6d1f6a76cb557b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "将每个子步骤（导航、等待、提取、操作）合并为一次调用，但对于较长的提取，与其进行一次巨型调用，不如分多次中等规模的调用向工作区文件追加内容，这样即使超时，进度也能保留。截图不会附加到该工具的结果中。要查看某张截图，请将其 capture_screenshot() 路径传给 vision_analyze。以文本优先的方式工作：用 page_list() 读取页面及其控件，用 click_ref(ref) 和 fill_ref(ref, text) 对其进行操作，用 js() 提取数据。",
       "thinking_budget": 4096
     },
     "f26364b09c61f48a7f6c764e50437f117658b46f94ebeac71cd659d05c975111": {
