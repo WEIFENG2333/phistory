@@ -215,6 +215,13 @@
       "text": "特定于模型的推理力度 id。",
       "thinking_budget": 4096
     },
+    "0d8ca41523758e2cd8b8828eee98fd343fc56f2e8539b9a21cba7785f6e7ca91": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "准备第 1 轮、第 1 步时采样的时间：2026-12-29T21:29:10+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
+      "thinking_budget": 4096
+    },
     "0e5e968f9b9c8382e34034dce0f618dc9a8967c236e7580ef2592302dd47c994": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3442,6 +3449,13 @@
       "text": "Host 和 Client 代码不会经过 TypeScript、JSX 或打包器转换。",
       "thinking_budget": 4096
     },
+    "d804f8ee451598448d9f399ebdbfa32fb8365e980eb6e018636c05f99f2be0b5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "准备第 1 轮、第 1 步时采样的时间：2026-12-29T21:29:02+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
+      "thinking_budget": 4096
+    },
     "d8fdc19cb6523e01d4ae1a758a558b0b19f4d6b94df77fc4a067443e1bfa2cb9": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3700,6 +3714,13 @@
       "text": "不要对活数据执行 JSON.stringify、structuredClone、递归枚举、完整复制或整对象展示。",
       "thinking_budget": 4096
     },
+    "e6ef56703652480daf9649f87f9a091688819634e9655930c383486ddecbc44c": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "准备第 1 轮、第 1 步时采样的时间：2026-12-29T21:29:16+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
+      "thinking_budget": 4096
+    },
     "e704859e14faf330483de643e7c3932bf7857695ffe41745232bc3d6899b43e0": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3795,6 +3816,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "可选的查询输入；它必须满足该方法的输入 schema。",
+      "thinking_budget": 4096
+    },
+    "ec44f55e1f713e48c6f5cd6a3c85997baa5440d7e3f735b3f9911cf4a5ae6d83": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "准备第 1 轮、第 1 步时采样的时间：2026-12-29T21:29:07+00:00[UTC]\n本次请求的浏览器时区：不可用。请用户澄清未加限定的日期和时间。\n距上一条模型可见消息经过的时间：不可用。",
       "thinking_budget": 4096
     },
     "ec70d4a4b7a1ea0fed13e915a3ae97d6f7f4ab14e1f413c558aecc6cc89af2af": {

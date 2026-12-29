@@ -8,7 +8,7 @@ Open the web viewer to compare prompt snapshots across versions and see how agen
 
 **Start here:** [phistory.cc](https://phistory.cc/)
 
-> Checks for new releases hourly. Archive last updated: **2026-12-29 08:07 UTC**.
+> Checks for new releases hourly. Archive last updated: **2026-12-29 21:29 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,13 +73,13 @@ python -m http.server --directory .phistory-cache/site
 
 ## Capture Status
 
-Last capture update: 2026-12-29 08:07 UTC
+Last capture update: 2026-12-29 21:29 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
 | Claude Code | [2.1.358 - 2026-12-24](captures/claude-code/2.1.358/variants/default/prompt.md) | 479 | 860 | 2026-12-24 11:52 UTC |
 | Codex CLI | [0.180.0 - 2026-12-23](captures/codex/0.180.0/variants/default/prompt.md) | 125 | 233 | 2026-12-23 02:49 UTC |
-| DeepSeek Harness | [0.4.0-rc.1 - 2026-12-26](captures/dsh/0.4.0-rc.1/variants/default/prompt.md) | 23 | 129 | 2026-12-27 19:03 UTC |
+| DeepSeek Harness | [0.4.0-rc.2 - 2026-12-29](captures/dsh/0.4.0-rc.2/variants/default/prompt.md) | 24 | 135 | 2026-12-29 21:29 UTC |
 | Antigravity CLI | [1.6.5 - 2026-12-29](captures/antigravity/1.6.5/variants/default/prompt.md) | 110 | 110 | 2026-12-29 04:52 UTC |
 | Claude Tag | [2026-10-18 - 2026-10-18](captures/claude-tag/2026-10-18/variants/default/prompt.md) | 4 | 4 | 2026-10-18 08:57 UTC |
 | Grokbot | [2026-12-04 - 2026-12-04](captures/grokbot/2026-12-04/variants/default/prompt.md) | 2 | 2 | 2026-12-04 03:03 UTC |
