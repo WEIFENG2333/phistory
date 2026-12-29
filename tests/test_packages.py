@@ -215,32 +215,6 @@ def test_github_release_versions_are_sorted_by_publish_time(monkeypatch):
     assert [item.version for item in all_versions(agent, include_prerelease=True)] == ["v1", "v2", "v3-beta"]
 
 
-def test_last_supported_version_bounds_latest_capture_and_backfill(monkeypatch):
-    agent = AgentSpec(
-        id="retired",
-        display_name="Retired",
-        package="owner/repo",
-        source="github-release",
-        tap_client="retired",
-        fake_env={},
-        last_supported_version="v2",
-    )
-    releases = [
-        {
-            "tag_name": f"v{number}",
-            "published_at": f"2026-05-0{number}T00:00:00Z",
-            "draft": False,
-            "prerelease": False,
-        }
-        for number in (3, 2, 1)
-    ]
-    monkeypatch.setattr("phistory.packages._github_releases", lambda _repo: releases)
-
-    assert latest_version(agent).version == "v2"
-    assert [item.version for item in versions_between(agent, "v1", "latest")] == ["v1", "v2"]
-    assert [item.version for item in all_versions(agent)] == ["v1", "v2", "v3"]
-
-
 def test_github_release_asset_versions_use_matching_asset(monkeypatch):
     agent = AgentSpec(
         id="x",

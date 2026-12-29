@@ -188,8 +188,6 @@ def _capture_env(
         _write_antigravity_config(home)
     if target.agent.home_profile == "hermes":
         _write_hermes_config(home)
-    if target.agent.home_profile == "kimi":
-        _write_kimi_config(home)
     if target.agent.home_profile == "kimi-code":
         _write_kimi_code_config(home)
     if target.agent.home_profile == "mimo":
@@ -228,8 +226,6 @@ def _capture_env(
         grok_home = home / ".grok"
         grok_home.mkdir(parents=True, exist_ok=True)
         env["GROK_HOME"] = str(grok_home)
-    if target.agent.home_profile == "kimi":
-        env["KIMI_SHARE_DIR"] = str(home / ".kimi")
     if target.agent.home_profile == "kimi-code":
         env["KIMI_CODE_HOME"] = str(home / ".kimi-code")
     if target.agent.home_profile == "mimo":
@@ -363,30 +359,6 @@ def _write_hermes_config(home: Path) -> None:
                 "display:",
                 "  streaming: false",
                 "  persistent_output: false",
-                "",
-            ]
-        ),
-        encoding="utf-8",
-    )
-
-
-def _write_kimi_config(home: Path) -> None:
-    kimi_home = home / ".kimi"
-    kimi_home.mkdir(parents=True, exist_ok=True)
-    (kimi_home / "config.toml").write_text(
-        "\n".join(
-            [
-                'default_model = "phistory-dummy"',
-                "",
-                "[providers.phistory]",
-                'type = "openai_responses"',
-                'base_url = "https://api.openai.com/v1"',
-                'api_key = "phistory-fake-api-key"',
-                "",
-                "[models.phistory-dummy]",
-                'provider = "phistory"',
-                'model = "gpt-4.1"',
-                "max_context_size = 200000",
                 "",
             ]
         ),

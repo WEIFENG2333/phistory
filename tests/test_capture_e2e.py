@@ -221,14 +221,6 @@ def test_capture_env_writes_agent_profile_configs(tmp_path: Path):
         fake_env={"XAI_API_KEY": "fake"},
         home_profile="grok",
     )
-    kimi = AgentSpec(
-        id="kimi",
-        display_name="Kimi",
-        package="kimi-cli",
-        tap_client="kimi",
-        fake_env={},
-        home_profile="kimi",
-    )
     kimi_code = AgentSpec(
         id="kimi-code",
         display_name="Kimi Code",
@@ -277,7 +269,6 @@ def test_capture_env_writes_agent_profile_configs(tmp_path: Path):
     openclaw_env = _capture_env(_target(openclaw, VersionInfo("1.0.0"), tmp_path), tmp_path / "bin", tmp_path / "oc")
     hermes_env = _capture_env(_target(hermes, VersionInfo("1.0.0"), tmp_path), tmp_path / "bin", tmp_path / "hm")
     grok_env = _capture_env(_target(grok, VersionInfo("1.0.0"), tmp_path), tmp_path / "bin", tmp_path / "grok")
-    kimi_env = _capture_env(_target(kimi, VersionInfo("1.0.0"), tmp_path), tmp_path / "bin", tmp_path / "km")
     kimi_code_env = _capture_env(_target(kimi_code, VersionInfo("1.0.0"), tmp_path), tmp_path / "bin", tmp_path / "kc")
     mimo_env = _capture_env(_target(mimo, VersionInfo("1.0.0"), tmp_path), tmp_path / "bin", tmp_path / "mm")
     opencode_env = _capture_env(_target(opencode, VersionInfo("1.0.0"), tmp_path), tmp_path / "bin", tmp_path / "op")
@@ -290,7 +281,6 @@ def test_capture_env_writes_agent_profile_configs(tmp_path: Path):
         )
     )
     openclaw_config = json.loads(Path(openclaw_env["OPENCLAW_CONFIG_PATH"]).read_text(encoding="utf-8"))
-    kimi_config = (Path(kimi_env["KIMI_SHARE_DIR"]) / "config.toml").read_text(encoding="utf-8")
     kimi_code_config = (Path(kimi_code_env["KIMI_CODE_HOME"]) / "config.toml").read_text(encoding="utf-8")
     mimo_config = json.loads(Path(mimo_env["MIMOCODE_CONFIG"]).read_text(encoding="utf-8"))
     opencode_config = json.loads(Path(opencode_env["OPENCODE_CONFIG"]).read_text(encoding="utf-8"))
@@ -306,7 +296,6 @@ def test_capture_env_writes_agent_profile_configs(tmp_path: Path):
     assert openclaw_config["models"]["providers"]["phistory"]["api"] == "openai-responses"
     assert "model:" in (Path(hermes_env["HERMES_HOME"]) / "config.yaml").read_text(encoding="utf-8")
     assert grok_env["GROK_HOME"].endswith(".grok")
-    assert 'type = "openai_responses"' in kimi_config
     assert 'default_model = "kimi-code/kimi-for-coding"' in kimi_code_config
     assert kimi_code_env["KIMI_CODE_HOME"].endswith(".kimi-code")
     assert mimo_config["model"] == "openai/gpt-5.4"
@@ -636,3 +625,18 @@ def test_tap_command_always_selects_capture_only_mode(tmp_path: Path):
 
     assert "--export-prompt" in argv
     assert argv[argv.index("--export-prompt") + 1].startswith(str(tmp_path / ".tap"))
+
+
+def test_qwen_workspace_noise_preserves_memory_paths_and_version():
+    text = (
+        "--- Context from: ../phistory-home-xyz/.qwen/output-language.md ---\n"
+        "/tmp/phistory-home-xyz/.qwen/projects/-tmp-phistory-work-abc-abc012/memory\n"
+        "Today's date is Tuesday, December 29, 2026.\n"
+        "Qwen Code version: 0.34.0"
+    )
+    assert sanitize(text) == (
+        "--- Context from: $PHISTORY_HOME/.qwen/output-language.md ---\n"
+        "$PHISTORY_HOME/.qwen/projects/$PHISTORY_PROJECT/memory\n"
+        "Today's date is $PHISTORY_DATE.\n"
+        "Qwen Code version: 0.34.0"
+    )

@@ -79,11 +79,6 @@
     "contains": "When the user asks you to build, run, or verify something"
   },
   {
-    "id": "kimi-prohibition",
-    "source": "captures/kimi/1.50.0/variants/default/prompt.md",
-    "contains": "if it involves creating, modifying, or running code or files"
-  },
-  {
     "id": "kimi-code-path-policy",
     "source": "captures/kimi-code/0.41.0/variants/default/prompt.md",
     "contains": "When a dedicated tool fits the job"
@@ -135,11 +130,6 @@
     "id": "fresh-hermes-schema",
     "source": "captures/hermes/v2026.8.31/variants/default/prompt.md",
     "contains": "Optional JSON Schema this child's final answer must validate against"
-  },
-  {
-    "id": "fresh-kimi-multiline",
-    "source": "captures/kimi/1.50.0/variants/default/prompt.md",
-    "contains": "Enable multiline mode where `.` matches newlines"
   },
   {
     "id": "fresh-grok-directory",

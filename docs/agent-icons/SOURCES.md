@@ -11,8 +11,8 @@ Phistory uses compact local copies of product-level visual assets for the agent 
 | Codex CLI | `codex.png` | Codex product icon cropped from the official OpenAI Codex setup screenshot on `https://openai.com/codex/get-started/`: `https://images.ctfassets.net/kftzwdyauwt9/6JttRtGUPpCuYGQvs0PCjP/9c54a8e25f76148598e903bed1bddac0/Installer2.png` |
 | DeepSeek Harness | `dsh.svg` | DeepSeek favicon bundled in the DSH test source at `website/public/favicon.svg`; the source README identifies the future official repository as `https://github.com/deepseek-ai/deepseek-harness` |
 | Hermes Agent | `hermes.png` | Hermes Agent product site apple-touch-icon from `https://hermes-agent.org/about/`: `https://hermes-agent.org/apple-touch-icon.png` |
-| Kimi CLI | `kimi.png` | Kimi product icon from Moonshot/Kimi site: `https://statics.moonshot.cn/moonshot-ai/assets/static/kimi-icon.ByIGCGon.webp` |
-| Kimi Code | `kimi-code.png` | Kimi/Moonshot product icon reused for Kimi Code from `kimi.png`; Kimi Code official repo: `https://github.com/MoonshotAI/kimi-code` |
+| Qwen Code | `qwen-code.png` | Qwen product favicon served by the official Qwen web app at `https://chat.qwen.ai/`: `https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png` |
+| Kimi Code | `kimi-code.png` | Kimi product icon from `https://statics.moonshot.cn/moonshot-ai/assets/static/kimi-icon.ByIGCGon.webp`; Kimi Code official repo: `https://github.com/MoonshotAI/kimi-code` |
 | MiMo Code | `mimo.png` | Tightly cropped from the official MiMo Code README banner in `https://github.com/XiaomiMiMo/MiMo-Code` so the mark stays legible at selector size: `https://raw.githubusercontent.com/XiaomiMiMo/MiMo-Code/main/assets/readme/mimocode-banner.png` |
 | OpenClaw | `openclaw.png` | OpenClaw product site apple-touch-icon from `https://openclaw.ai/`: `https://openclaw.ai/apple-touch-icon.png` |
 | opencode | `opencode.png` | opencode product site apple-touch-icon from `https://opencode.ai/`: `https://opencode.ai/apple-touch-icon-v3.png` |

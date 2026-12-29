@@ -2,13 +2,13 @@
 
 [English](README.md)
 
-Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Build、Kimi Code、MiMo Code、OpenClaw、Hermes、Kimi CLI、opencode、Pi、Oh My Pi 等热门 coding-agent CLI 的系统提示词如何随版本变化。
+Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Build、Kimi Code、Qwen Code、MiMo Code、OpenClaw、Hermes、opencode、Pi、Oh My Pi 等热门 coding-agent CLI 的系统提示词如何随版本变化。
 
 打开网页查看器，可以对比不同版本的提示词快照，从 prompts、tools、策略和运行时指令里观察 agent 设计如何变化。
 
 **从这里开始：** [phistory.cc](https://phistory.cc/)
 
-> 每小时自动检查新版本，归档最近更新于 **2026-12-29 04:52 UTC**。
+> 每小时自动检查新版本，归档最近更新于 **2026-12-29 08:03 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -36,7 +36,7 @@ GitHub Actions 每小时检查一次已自动追踪的 CLI 版本；发现新版
 uv sync --all-groups
 
 # 抓取每个 CLI 的最新版本及其全部已配置快照。
-uv run phistory capture --latest --agents claude-code,codex,dsh,antigravity,grok,kimi-code,mimo,openclaw,hermes,kimi,opencode,pi,omp
+uv run phistory capture --latest --agents claude-code,codex,dsh,antigravity,grok,kimi-code,qwen-code,mimo,openclaw,hermes,opencode,pi,omp
 
 # 只抓取 Codex 的指定快照。
 uv run phistory capture --latest --agents codex --variants default,gpt-5.5,gpt-5.6
@@ -63,17 +63,17 @@ python -m http.server --directory .phistory-cache/site
 - Antigravity CLI (`google-antigravity/antigravity-cli`)
 - Grok Build ([unified stable](https://x.ai/cli/unified/latest))
 - Kimi Code (`@moonshot-ai/kimi-code`)
+- Qwen Code (`@qwen-code/qwen-code`)
 - MiMo Code (`@mimo-ai/cli`)
 - OpenClaw (`openclaw`)
 - Hermes Agent (`hermes-agent`)
-- Kimi CLI (`MoonshotAI/kimi-cli`)
 - opencode (`opencode-ai`)
 - Pi (`@earendil-works/pi-coding-agent`)
 - Oh My Pi (`@oh-my-pi/pi-coding-agent`)
 
 ## 抓取状态
 
-最近抓取更新：2026-12-29 04:52 UTC
+最近抓取更新：2026-12-29 08:03 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
@@ -85,10 +85,10 @@ python -m http.server --directory .phistory-cache/site
 | Grokbot | [2026-12-04 - 2026-12-04](captures/grokbot/2026-12-04/variants/default/prompt.md) | 2 | 2 | 2026-12-04 03:03 UTC |
 | Grok Build | [2.0.31 - 2026-12-29](captures/grok/2.0.31/variants/default/prompt.md) | 159 | 159 | 2026-12-29 04:52 UTC |
 | Kimi Code | [2.11.1 - 2026-12-27](captures/kimi-code/2.11.1/variants/default/prompt.md) | 101 | 101 | 2026-12-27 13:52 UTC |
+| Qwen Code | [0.34.0 - 2026-12-29](captures/qwen-code/0.34.0/variants/default/prompt.md) | 3 | 3 | 2026-12-29 08:03 UTC |
 | MiMo Code | [0.1.18 - 2026-11-27](captures/mimo/0.1.18/variants/default/prompt.md) | 18 | 18 | 2026-12-21 07:00 UTC |
 | OpenClaw | [2026.12.22 - 2026-12-27](captures/openclaw/2026.12.22/variants/default/prompt.md) | 120 | 120 | 2026-12-27 19:04 UTC |
 | Hermes Agent | [v1.1.2 - 2026-12-28](captures/hermes/v1.1.2/variants/default/prompt.md) | 41 | 41 | 2026-12-28 03:10 UTC |
-| Kimi CLI | [1.51.0 - 2026-09-21](captures/kimi/1.51.0/variants/default/prompt.md) | 23 | 23 | 2026-12-21 09:18 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-12-21 06:57 UTC |
 | Pi | [1.12.0 - 2026-12-25](captures/pi/1.12.0/variants/default/prompt.md) | 70 | 70 | 2026-12-25 20:48 UTC |
 | Oh My Pi | [19.8.16 - 2026-12-29](captures/omp/19.8.16/variants/default/prompt.md) | 204 | 204 | 2026-12-29 04:52 UTC |

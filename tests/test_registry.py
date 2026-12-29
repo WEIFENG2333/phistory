@@ -20,10 +20,10 @@ def test_parse_default_agents():
         "antigravity",
         "grok",
         "kimi-code",
+        "qwen-code",
         "mimo",
         "openclaw",
         "hermes",
-        "kimi",
         "opencode",
         "pi",
         "omp",
@@ -67,7 +67,6 @@ def test_new_agents_define_install_and_capture_profiles():
     mimo = get_agent("mimo")
     openclaw = get_agent("openclaw")
     hermes = get_agent("hermes")
-    kimi = get_agent("kimi")
     opencode = get_agent("opencode")
     pi = get_agent("pi")
     omp = get_agent("omp")
@@ -127,11 +126,6 @@ def test_new_agents_define_install_and_capture_profiles():
     assert hermes.python_version == "3.14"
     assert "chat" in hermes.default_variant.run_args
 
-    assert kimi.source == "github-release"
-    assert kimi.package == "MoonshotAI/kimi-cli"
-    assert kimi.home_profile == "kimi"
-    assert kimi.last_supported_version == "1.51.0"
-
     assert opencode.source == "npm"
     assert opencode.package == "opencode-ai"
     assert opencode.home_profile == "opencode"
@@ -160,3 +154,14 @@ def test_interactive_defaults_use_the_terminal_without_batch_flags():
         assert variant.dimensions["surface"] == "terminal"
         assert variant.pty_message
         assert batch.isdisjoint(variant.run_args), name
+
+
+def test_qwen_uses_interactive_prompt_and_client_default_model():
+    agent = get_agent("qwen-code")
+    variant = agent.default_variant
+    assert agent.executable == agent.tap_client == "qwen"
+    assert agent.tap_mode == "forward"
+    assert agent.fake_env["OPENAI_BASE_URL"] == "https://qwen.invalid/v1"
+    assert "OPENAI_MODEL" not in agent.fake_env
+    assert variant.driver == "pty"
+    assert variant.run_args[-2:] == ("-i", variant.pty_message)

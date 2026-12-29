@@ -50,7 +50,7 @@ Phistory does not call the real model provider when exporting prompts. It relies
 Typical latest capture:
 
 ```bash
-uv run phistory capture --latest --agents claude-code,codex,dsh,antigravity,grok,kimi-code,mimo,openclaw,hermes,kimi,opencode,pi,omp
+uv run phistory capture --latest --agents claude-code,codex,dsh,antigravity,grok,kimi-code,qwen-code,mimo,openclaw,hermes,opencode,pi,omp
 ```
 
 For each agent/version/variant, the flow is:
@@ -88,10 +88,10 @@ Current agents are defined in `phistory/registry.py`:
 - `antigravity`: GitHub release asset source `google-antigravity/antigravity-cli`, tap client `agy`, isolated Antigravity config and forward capture mode. The terminal uses local simulated startup responses in `phistory/bootstrap/antigravity.json` to exercise subagents and workflow tools. The CLI supplies all tool definitions.
 - `grok`: official unified stable binary feed (historical snapshots remain browsable; backfill one exact release at a time), tap client `grok`, isolated Grok home and fake xAI API key.
 - `kimi-code`: npm package `@moonshot-ai/kimi-code`, tap client `kimi-code`, executable `kimi`, isolated Kimi Code config.
+- `qwen-code`: npm package `@qwen-code/qwen-code`, tap client `qwen`, forward capture with an isolated OpenAI-compatible endpoint. Use `-i` for the interactive prompt and let Qwen choose its model.
 - `mimo`: npm package `@mimo-ai/cli`, tap client `mimo`, reverse tap mode with OpenAI-compatible provider config.
 - `openclaw`: npm package `openclaw`, tap client `openclaw`, Node 24 wrapper, isolated OpenClaw config.
 - `hermes`: GitHub release source `NousResearch/hermes-agent`, tap client `hermes`, OpenRouter provider path.
-- `kimi`: GitHub release source `MoonshotAI/kimi-cli`, tap client `kimi`, isolated Kimi TOML config.
 - `opencode`: npm package `opencode-ai`, tap client `opencode`, reverse tap mode so opencode can fetch its model registry while the model request is redirected locally.
 - `pi`: npm package `@earendil-works/pi-coding-agent`, tap client `pi`, isolated Pi provider config.
 - `omp`: npm package `@oh-my-pi/pi-coding-agent` for version discovery, official `can1357/oh-my-pi` release binary for installation, tap client `omp`, isolated Oh My Pi provider config.
@@ -133,7 +133,7 @@ uv run pytest
 For capture-affecting changes, also run a local latest smoke:
 
 ```bash
-uv run phistory --root /tmp/phistory-smoke --cache-dir /tmp/phistory-smoke-cache capture --latest --agents claude-code,codex,dsh,antigravity,grok,kimi-code,mimo,openclaw,hermes,kimi,opencode,pi,omp --force
+uv run phistory --root /tmp/phistory-smoke --cache-dir /tmp/phistory-smoke-cache capture --latest --agents claude-code,codex,dsh,antigravity,grok,kimi-code,qwen-code,mimo,openclaw,hermes,opencode,pi,omp --force
 ```
 
 For generated artifacts:
