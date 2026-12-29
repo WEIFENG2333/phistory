@@ -273,6 +273,13 @@
       "text": "**阶段名称**：简短名词短语（例如 `Foundation`、`Auth`、`Verification`）。唯一标识符。绝不添加前缀 `1.`、`A)`、`Phase 1:`。",
       "thinking_budget": 4096
     },
+    "02e55293c2d79aa9fed52ffb49970cebe995bbce69188be18791150c9c2f5318": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天：2026-12-29；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "02ed7d53af94fdda497fcfedc0a3d5920c6db60fe760e69dd78c614d1598a1d2": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

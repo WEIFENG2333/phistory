@@ -1631,6 +1631,13 @@
       "text": "如果需要编辑现有单元格，请将 'is_new_cell' 设为 false，并提供 'old_string' 和 'new_string'。\n\t\t-- 该工具会将指定单元格中 'old_string' 的一次出现替换为 'new_string'。",
       "thinking_budget": 4096
     },
+    "211bfa26c446be3371207d8ef5bf60a17963e12bd481805419cc2bf3804110e1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "终端文件夹：$PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-4yizg2uo/terminals",
+      "thinking_budget": 4096
+    },
     "212892f63babf76dabf0c1626ad84f058b6f8e514f7eb87914d65c68f2c9987c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3340,6 +3347,13 @@
       "text": "输出中的行从 1 开始编号，采用以下格式：LINE_NUMBER|LINE_CONTENT",
       "thinking_budget": 4096
     },
+    "437d3be32f4d65038e2d31eb203e040e009e977333333da17babaf7445db9ed2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "示例：如果今天是 2026-12-29，用户要求查找 \"latest React docs\"，请搜索 \"React documentation 2026\"，而不是 \"React documentation 2025\"",
+      "thinking_budget": 4096
+    },
     "43c6952c78af1e871c175459e818189da3b899756baa773109984b9dfcaa306d": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4512,6 +4526,13 @@
       "text": "可选参数：replace_all（布尔值，默认为 false）。如果为 true，则替换文件中出现的所有 old_string。",
       "thinking_budget": 4096
     },
+    "5e69a226d06c02f33aff1f43571bcc0d4ec43dca29d10a9c331d1c7f55158c01": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "操作系统版本：linux 7.0.0-1021-aws",
+      "thinking_budget": 4096
+    },
     "5ec2938a79a52f33d2df183953b72ef178e93d1a9458d617540a0de568606a65": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -5280,6 +5301,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "本次会话的草稿及其 ID 位于 $PHISTORY_HOME/.grok/sessions/%2Ftmp%2Fphistory-work-goznabl5/01a0f542-a82c-7933-8f88-61c64d2298a2/feedback_drafts.json 中。",
+      "thinking_budget": 4096
+    },
+    "6df0fea8406daf5afed82815d4b9d302aff99695949e984791a0213c8599efa5": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "智能体对话记录（过往聊天）保存在 $PHISTORY_HOME/.grok/agent-host/projects/tmp-phistory-work-4yizg2uo/agent-transcripts 中。这些文件的名称形如 <uuid>.jsonl；向用户引用父级聊天记录时，请使用 [<title for chat <=6 words>](<uuid excluding .jsonl>) 的格式。不要讨论文件夹结构。",
       "thinking_budget": 4096
     },
     "6df89257f0d15ef248ab97c0b9570e3c9b5f63807d935da61d7ae2bcea584315": {
@@ -6078,6 +6106,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "你可以通过配置 `notify_on_output` 来监视命令。每当 stdout/stderr 输出匹配正则表达式 `pattern` 时，你会在回合结束时收到通知（不要匹配所有输出）。仅重定向到文件的输出不会触发通知。你只会在结束回合后收到通知。请配置一个不超过 5 个单词的 `reason`，用来说明你在监视什么。UI 会为其添加前缀，显示为 \"Monitored `reason`\"。配置 `debounce_ms` 来控制两次通知之间必须间隔多少毫秒；harness 会将小于 5000ms 的值按 5000ms 处理。请将 shell 命令配置为输出稳定的哨兵行，并使用简单的锚定正则表达式；如有需要，可将嘈杂的输出通过 jq/awk/脚本进行管道处理。如果通知过于嘈杂，系统会终止该监视器，这种情况下你会收到通知。",
+      "thinking_budget": 4096
+    },
+    "8048f5ba9d7ea2274324c459f6de0536fc893ec13d6277ebe52d5f775d3bafc0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期：2026 年 12 月 29 日，星期二",
       "thinking_budget": 4096
     },
     "806318b3e4d495e45e3cdba3422999f4bb1c678b06dc2bf1836466f1976796e1": {
