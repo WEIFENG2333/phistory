@@ -1,7 +1,7 @@
 {
   "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, Qwen Code, MiMo Code, OpenClaw, Hermes, opencode, Pi, and Oh My Pi.",
   "site": "https://phistory.cc/",
-  "updated_at": "2026-12-29T08:03:40.971138Z",
+  "updated_at": "2026-12-29T08:07:10.606283Z",
   "agents": [
     {
       "agent_id": "claude-code",
@@ -96,11 +96,11 @@
     {
       "agent_id": "openclaw",
       "agent": "OpenClaw",
-      "latest_version": "2026.12.22",
-      "latest_published_at": "2026-12-27T13:53:05.579Z",
-      "latest_captured_at": "2026-12-27T19:04:33.650599+00:00",
-      "versions": 120,
-      "snapshots": 120
+      "latest_version": "2026.12.23",
+      "latest_published_at": "2026-12-29T06:13:29.781Z",
+      "latest_captured_at": "2026-12-29T08:07:10.606283+00:00",
+      "versions": 121,
+      "snapshots": 121
     },
     {
       "agent_id": "hermes",
@@ -32189,6 +32189,27 @@
       "prompt": "captures/mimo/0.1.1/variants/default/prompt.md",
       "trace": "captures/mimo/0.1.1/variants/default/trace.jsonl",
       "meta": "captures/mimo/0.1.1/variants/default/meta.json"
+    },
+    {
+      "agent_id": "openclaw",
+      "agent": "OpenClaw",
+      "version": "2026.12.23",
+      "variant_id": "default",
+      "variant_label": "Terminal",
+      "variant_dimensions": {
+        "surface": "terminal"
+      },
+      "observed": {
+        "provider": "openai-responses",
+        "model": "phistory-dummy",
+        "tool_count": 16,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-29T06:13:29.781Z",
+      "captured_at": "2026-12-29T08:07:10.606283+00:00",
+      "prompt": "captures/openclaw/2026.12.23/variants/default/prompt.md",
+      "trace": "captures/openclaw/2026.12.23/variants/default/trace.jsonl",
+      "meta": "captures/openclaw/2026.12.23/variants/default/meta.json"
     },
     {
       "agent_id": "openclaw",
