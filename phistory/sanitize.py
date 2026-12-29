@@ -13,7 +13,7 @@ from collections.abc import Iterable
 # Capture scaffolding first: later rules match against the placeholder paths.
 _CAPTURE_PATHS = (
     (re.compile(r"(?:/[\w.@+-]+)+/installs/[\w.@+-]+/[\w.@+-]+"), "$PHISTORY_INSTALL"),
-    (re.compile(r"(?:/[\w.@+-]+)*/phistory-home-[A-Za-z0-9_]+"), "$PHISTORY_HOME"),
+    (re.compile(r"(?:\.\./|(?:/[\w.@+-]+)*/)phistory-home-[A-Za-z0-9_]+"), "$PHISTORY_HOME"),
     (re.compile(r"(?:/[\w.@+-]+)*/phistory-work-[A-Za-z0-9_]+"), "$PHISTORY_WORKSPACE"),
     # Some releases print the capture machine's own paths (extra working dirs, tool locations).
     (re.compile(r"(?:/[\w.-]+)*/home/[A-Za-z0-9_][\w.-]*"), "$PHISTORY_USER_HOME"),
@@ -26,7 +26,10 @@ _VOLATILE = (
     (re.compile(r"http://(?:127\.0\.0\.1|localhost):\d+"), "http://127.0.0.1:$PHISTORY_PORT"),
     (re.compile(r"(?m)^ - OS Version: .+$"), " - OS Version: $PHISTORY_OS_VERSION"),
     (re.compile(r" - OS Version: [^\\\n]*(?=\\n)"), " - OS Version: $PHISTORY_OS_VERSION"),
-    (re.compile(r"Today's date is \d{4}[-/]\d{2}[-/]\d{2}\."), "Today's date is $PHISTORY_DATE."),
+    (
+        re.compile(r"Today's date is (?:\d{4}[-/]\d{2}[-/]\d{2}|[A-Z][a-z]+, [A-Z][a-z]+ \d{1,2}, \d{4})\."),
+        "Today's date is $PHISTORY_DATE.",
+    ),
     (re.compile(r"(?m)^Today's date: \d{4}[-/]\d{2}[-/]\d{2}$"), "Today's date: $PHISTORY_DATE"),
     (
         re.compile(r"The current date and time in ISO format is `[^`]+`\."),
@@ -42,8 +45,8 @@ _VOLATILE = (
         "$PHISTORY_HOME/.gemini/antigravity-cli/brain/$PHISTORY_CONVERSATION",
     ),
     (
-        re.compile(r"\$PHISTORY_HOME/\.claude/projects/-[\w-]*phistory-work-[^/\s]+"),
-        "$PHISTORY_HOME/.claude/projects/$PHISTORY_PROJECT",
+        re.compile(r"(\$PHISTORY_HOME/\.(?:claude|qwen)/projects/)-[\w-]*phistory-work-[^/\s]+"),
+        r"\1$PHISTORY_PROJECT",
     ),
     (
         re.compile(r"\$PHISTORY_HOME/\.local/share/mimocode/memory/sessions/ses_[A-Za-z0-9_]+"),

@@ -238,6 +238,25 @@ KIMI_CODE = AgentSpec(
     default_variant=_terminal(startup_choice=("Trust and continue", 1)),
 )
 
+QWEN_CODE = AgentSpec(
+    id="qwen-code",
+    display_name="Qwen Code",
+    package="@qwen-code/qwen-code",
+    tap_client="qwen",
+    executable="qwen",
+    fake_env={
+        "OPENAI_API_KEY": "phistory-fake-api-key",
+        "OPENAI_BASE_URL": "https://qwen.invalid/v1",
+    },
+    extra_env={
+        "QWEN_CODE_SKIP_UPDATE_CHECK_ONCE": "1",
+        "QWEN_USAGE_STATISTICS_ENABLED": "false",
+    },
+    tap_mode="forward",
+    default_variant=_terminal("--auth-type", "openai", "-i", _MESSAGE),
+)
+
+
 MIMO = AgentSpec(
     id="mimo",
     display_name="MiMo Code",
@@ -297,28 +316,6 @@ HERMES = AgentSpec(
     home_profile="hermes",
     tap_mode="reverse",
     default_variant=_terminal("chat", ready_text="❯"),
-)
-
-KIMI = AgentSpec(
-    id="kimi",
-    display_name="Kimi CLI",
-    package="MoonshotAI/kimi-cli",
-    source="github-release",
-    tap_client="kimi",
-    fake_env={
-        "OPENAI_API_KEY": "phistory-fake-api-key",
-        "KIMI_API_KEY": "phistory-fake-api-key",
-        "MOONSHOT_API_KEY": "phistory-fake-api-key",
-    },
-    extra_env={
-        "DISABLE_AUTOUPDATER": "1",
-        "DISABLE_UPDATES": "1",
-        "KIMI_TELEMETRY_DISABLED": "1",
-    },
-    home_profile="kimi",
-    # 1.52.0 replaces the CLI with an end-of-life notice and emits no request.
-    last_supported_version="1.51.0",
-    default_variant=_terminal(),
 )
 
 OPENCODE = AgentSpec(
@@ -381,10 +378,10 @@ AGENTS: dict[str, AgentSpec] = {
         ANTIGRAVITY,
         GROK,
         KIMI_CODE,
+        QWEN_CODE,
         MIMO,
         OPENCLAW,
         HERMES,
-        KIMI,
         OPENCODE,
         PI,
         OMP,

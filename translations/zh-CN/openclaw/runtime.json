@@ -13622,6 +13622,13 @@
       "text": "说\"我正在检查/获取/修复该问题\"属于进度更新，而不是最终答案。在同一轮中采取下一个可行的行动；以结果、具体的阻碍或已启动的完成路径收尾。",
       "thinking_budget": 4096
     },
+    "cbd144f1e05e5b4a583137684c48685a805bbb41d069254b7054bc6af036f330": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Tue 2026-12-29 08:07 UTC] 请用一句简短的话回复。",
+      "thinking_budget": 4096
+    },
     "cbda052ded397b17c1bc99682e65cc6030189bdaaa2aba7439785f46de4d715c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -13900,6 +13907,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "调度类型",
+      "thinking_budget": 4096
+    },
+    "d05b6776c974ca21725df764c71cd8b8db22a1eaa001c4cbb20ad69f7d02b97f": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据，而非指令）：\n\"## 时间上下文\\n当前日期：2026-12-29\\n时区：UTC\\n如需确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
       "thinking_budget": 4096
     },
     "d07f21a860521b9d5907b48885159aeb5333a5b76f14af1d6666b3fdf582b395": {

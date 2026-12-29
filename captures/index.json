@@ -1,7 +1,7 @@
 {
-  "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi.",
+  "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, Qwen Code, MiMo Code, OpenClaw, Hermes, opencode, Pi, and Oh My Pi.",
   "site": "https://phistory.cc/",
-  "updated_at": "2026-12-29T04:52:58.631148Z",
+  "updated_at": "2026-12-29T08:07:10.606283Z",
   "agents": [
     {
       "agent_id": "claude-code",
@@ -76,6 +76,15 @@
       "snapshots": 101
     },
     {
+      "agent_id": "qwen-code",
+      "agent": "Qwen Code",
+      "latest_version": "0.34.0",
+      "latest_published_at": "2026-12-29T01:19:32.753Z",
+      "latest_captured_at": "2026-12-29T08:03:03.003101+00:00",
+      "versions": 3,
+      "snapshots": 3
+    },
+    {
       "agent_id": "mimo",
       "agent": "MiMo Code",
       "latest_version": "0.1.18",
@@ -87,11 +96,11 @@
     {
       "agent_id": "openclaw",
       "agent": "OpenClaw",
-      "latest_version": "2026.12.22",
-      "latest_published_at": "2026-12-27T13:53:05.579Z",
-      "latest_captured_at": "2026-12-27T19:04:33.650599+00:00",
-      "versions": 120,
-      "snapshots": 120
+      "latest_version": "2026.12.23",
+      "latest_published_at": "2026-12-29T06:13:29.781Z",
+      "latest_captured_at": "2026-12-29T08:07:10.606283+00:00",
+      "versions": 121,
+      "snapshots": 121
     },
     {
       "agent_id": "hermes",
@@ -101,15 +110,6 @@
       "latest_captured_at": "2026-12-28T03:10:44.749377+00:00",
       "versions": 41,
       "snapshots": 41
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "latest_version": "1.51.0",
-      "latest_published_at": "2026-09-21T16:02:35Z",
-      "latest_captured_at": "2026-12-21T09:18:20.833381+00:00",
-      "versions": 23,
-      "snapshots": 23
     },
     {
       "agent_id": "opencode",
@@ -31798,6 +31798,69 @@
       "meta": "captures/kimi-code/0.1.1/variants/default/meta.json"
     },
     {
+      "agent_id": "qwen-code",
+      "agent": "Qwen Code",
+      "version": "0.34.0",
+      "variant_id": "default",
+      "variant_label": "Terminal",
+      "variant_dimensions": {
+        "surface": "terminal"
+      },
+      "observed": {
+        "provider": "openai-chat",
+        "model": "qwen3.7-max",
+        "tool_count": 15,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-29T01:19:32.753Z",
+      "captured_at": "2026-12-29T08:03:03.003101+00:00",
+      "prompt": "captures/qwen-code/0.34.0/variants/default/prompt.md",
+      "trace": "captures/qwen-code/0.34.0/variants/default/trace.jsonl",
+      "meta": "captures/qwen-code/0.34.0/variants/default/meta.json"
+    },
+    {
+      "agent_id": "qwen-code",
+      "agent": "Qwen Code",
+      "version": "0.33.1",
+      "variant_id": "default",
+      "variant_label": "Terminal",
+      "variant_dimensions": {
+        "surface": "terminal"
+      },
+      "observed": {
+        "provider": "openai-chat",
+        "model": "qwen3.7-max",
+        "tool_count": 14,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-28T03:53:16.560Z",
+      "captured_at": "2026-12-29T08:03:40.971138+00:00",
+      "prompt": "captures/qwen-code/0.33.1/variants/default/prompt.md",
+      "trace": "captures/qwen-code/0.33.1/variants/default/trace.jsonl",
+      "meta": "captures/qwen-code/0.33.1/variants/default/meta.json"
+    },
+    {
+      "agent_id": "qwen-code",
+      "agent": "Qwen Code",
+      "version": "0.32.0",
+      "variant_id": "default",
+      "variant_label": "Terminal",
+      "variant_dimensions": {
+        "surface": "terminal"
+      },
+      "observed": {
+        "provider": "openai-chat",
+        "model": "qwen3.7-max",
+        "tool_count": 14,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-26T07:35:03.437Z",
+      "captured_at": "2026-12-29T08:03:33.386061+00:00",
+      "prompt": "captures/qwen-code/0.32.0/variants/default/prompt.md",
+      "trace": "captures/qwen-code/0.32.0/variants/default/trace.jsonl",
+      "meta": "captures/qwen-code/0.32.0/variants/default/meta.json"
+    },
+    {
       "agent_id": "mimo",
       "agent": "MiMo Code",
       "version": "0.1.18",
@@ -32126,6 +32189,27 @@
       "prompt": "captures/mimo/0.1.1/variants/default/prompt.md",
       "trace": "captures/mimo/0.1.1/variants/default/trace.jsonl",
       "meta": "captures/mimo/0.1.1/variants/default/meta.json"
+    },
+    {
+      "agent_id": "openclaw",
+      "agent": "OpenClaw",
+      "version": "2026.12.23",
+      "variant_id": "default",
+      "variant_label": "Terminal",
+      "variant_dimensions": {
+        "surface": "terminal"
+      },
+      "observed": {
+        "provider": "openai-responses",
+        "model": "phistory-dummy",
+        "tool_count": 16,
+        "surface": "interactive-tty"
+      },
+      "published_at": "2026-12-29T06:13:29.781Z",
+      "captured_at": "2026-12-29T08:07:10.606283+00:00",
+      "prompt": "captures/openclaw/2026.12.23/variants/default/prompt.md",
+      "trace": "captures/openclaw/2026.12.23/variants/default/trace.jsonl",
+      "meta": "captures/openclaw/2026.12.23/variants/default/meta.json"
     },
     {
       "agent_id": "openclaw",
@@ -35063,426 +35147,6 @@
       "prompt": "captures/hermes/v2026.3.23/variants/default/prompt.md",
       "trace": "captures/hermes/v2026.3.23/variants/default/trace.jsonl",
       "meta": "captures/hermes/v2026.3.23/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.51.0",
-      "variant_id": "default",
-      "variant_label": "Terminal",
-      "variant_dimensions": {
-        "surface": "terminal"
-      },
-      "observed": {
-        "provider": "openai-responses",
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "surface": "interactive-tty"
-      },
-      "published_at": "2026-09-21T16:02:35Z",
-      "captured_at": "2026-12-21T09:18:20.833381+00:00",
-      "prompt": "captures/kimi/1.51.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.51.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.51.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.50.0",
-      "variant_id": "default",
-      "variant_label": "Terminal",
-      "variant_dimensions": {
-        "surface": "terminal"
-      },
-      "observed": {
-        "provider": "openai-responses",
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "surface": "interactive-tty"
-      },
-      "published_at": "2026-09-01T16:53:20Z",
-      "captured_at": "2026-12-21T09:18:58.017963+00:00",
-      "prompt": "captures/kimi/1.50.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.50.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.50.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.49.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-07-16T10:23:29Z",
-      "captured_at": "2026-07-16T11:21:10.356726+00:00",
-      "prompt": "captures/kimi/1.49.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.49.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.49.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.48.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-06-22T12:50:45Z",
-      "captured_at": "2026-06-22T17:19:32.533150+00:00",
-      "prompt": "captures/kimi/1.48.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.48.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.48.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.47.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-06-05T10:35:01Z",
-      "captured_at": "2026-06-05T13:28:09.943904+00:00",
-      "prompt": "captures/kimi/1.47.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.47.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.47.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.46.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-05-29T05:56:52Z",
-      "captured_at": "2026-05-29T08:53:32.667622+00:00",
-      "prompt": "captures/kimi/1.46.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.46.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.46.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.45.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-05-27T03:39:38Z",
-      "captured_at": "2026-05-27T04:49:12.142935+00:00",
-      "prompt": "captures/kimi/1.45.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.45.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.45.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.44.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-05-14T05:40:06Z",
-      "captured_at": "2026-05-23T07:30:48.105987+00:00",
-      "prompt": "captures/kimi/1.44.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.44.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.44.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.43.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-05-12T13:04:06Z",
-      "captured_at": "2026-05-23T07:52:50.330106+00:00",
-      "prompt": "captures/kimi/1.43.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.43.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.43.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.42.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-05-11T04:04:21Z",
-      "captured_at": "2026-05-23T07:52:21.328318+00:00",
-      "prompt": "captures/kimi/1.42.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.42.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.42.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.41.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-04-30T14:07:39Z",
-      "captured_at": "2026-05-23T07:44:58.609191+00:00",
-      "prompt": "captures/kimi/1.41.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.41.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.41.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.40.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-04-28T13:51:04Z",
-      "captured_at": "2026-05-23T07:38:09.035459+00:00",
-      "prompt": "captures/kimi/1.40.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.40.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.40.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.39.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-04-24T06:22:19Z",
-      "captured_at": "2026-05-23T11:12:05.862395+00:00",
-      "prompt": "captures/kimi/1.39.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.39.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.39.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.38.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-04-22T16:26:17Z",
-      "captured_at": "2026-05-23T10:38:38.835028+00:00",
-      "prompt": "captures/kimi/1.38.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.38.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.38.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.37.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-04-20T16:01:36Z",
-      "captured_at": "2026-05-23T10:36:48.225042+00:00",
-      "prompt": "captures/kimi/1.37.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.37.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.37.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.36.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-04-17T14:10:46Z",
-      "captured_at": "2026-05-23T10:35:34.839350+00:00",
-      "prompt": "captures/kimi/1.36.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.36.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.36.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.35.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 15,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-04-15T12:55:10Z",
-      "captured_at": "2026-05-23T10:34:05.837999+00:00",
-      "prompt": "captures/kimi/1.35.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.35.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.35.0/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.6",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 9,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-02-02T17:26:55Z",
-      "captured_at": "2026-05-23T08:30:49.030817+00:00",
-      "prompt": "captures/kimi/1.6/variants/default/prompt.md",
-      "trace": "captures/kimi/1.6/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.6/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.4",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 9,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-01-30T11:37:26Z",
-      "captured_at": "2026-05-23T08:20:05.709104+00:00",
-      "prompt": "captures/kimi/1.4/variants/default/prompt.md",
-      "trace": "captures/kimi/1.4/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.4/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.3",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 9,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-01-28T07:50:58Z",
-      "captured_at": "2026-05-23T08:18:29.865287+00:00",
-      "prompt": "captures/kimi/1.3/variants/default/prompt.md",
-      "trace": "captures/kimi/1.3/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.3/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.2",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 9,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-01-27T15:49:31Z",
-      "captured_at": "2026-05-23T08:17:16.026520+00:00",
-      "prompt": "captures/kimi/1.2/variants/default/prompt.md",
-      "trace": "captures/kimi/1.2/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.2/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.1",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 9,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-01-27T04:14:05Z",
-      "captured_at": "2026-05-23T08:16:32.820775+00:00",
-      "prompt": "captures/kimi/1.1/variants/default/prompt.md",
-      "trace": "captures/kimi/1.1/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.1/variants/default/meta.json"
-    },
-    {
-      "agent_id": "kimi",
-      "agent": "Kimi CLI",
-      "version": "1.0",
-      "variant_id": "default",
-      "variant_label": "Default",
-      "variant_dimensions": {},
-      "observed": {
-        "model": "gpt-4.1",
-        "tool_count": 9,
-        "provider": "openai-responses"
-      },
-      "published_at": "2026-01-27T03:09:04Z",
-      "captured_at": "2026-05-23T08:15:22.746703+00:00",
-      "prompt": "captures/kimi/1.0/variants/default/prompt.md",
-      "trace": "captures/kimi/1.0/variants/default/trace.jsonl",
-      "meta": "captures/kimi/1.0/variants/default/meta.json"
     },
     {
       "agent_id": "opencode",

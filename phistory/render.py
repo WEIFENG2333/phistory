@@ -14,7 +14,7 @@ _VERSION_PART_RE = re.compile(r"\d+|[A-Za-z]+")
 
 PROJECT_DESCRIPTION = (
     "Phistory automatically archives versioned system prompt snapshots from agent CLIs "
-    "like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi."
+    "like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, Qwen Code, MiMo Code, OpenClaw, Hermes, opencode, Pi, and Oh My Pi."
 )
 CAPTURE_DOC = Path("docs/captures.md")
 CAPTURE_JSON = Path("captures/index.json")
@@ -78,7 +78,7 @@ def _readme_markdown(rows: list[dict[str, Any]], base: Path) -> str:
         "",
         "[中文](README_zh.md)",
         "",
-        "Phistory tracks how system prompts change across popular coding-agent CLIs like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, MiMo Code, OpenClaw, Hermes, Kimi CLI, opencode, Pi, and Oh My Pi.",
+        "Phistory tracks how system prompts change across popular coding-agent CLIs like Claude Code, Codex, DeepSeek Harness, Antigravity, Grok Build, Kimi Code, Qwen Code, MiMo Code, OpenClaw, Hermes, opencode, Pi, and Oh My Pi.",
         "",
         (
             "Open the web viewer to compare prompt snapshots across versions and see how agent design "
@@ -136,7 +136,7 @@ def _readme_markdown(rows: list[dict[str, Any]], base: Path) -> str:
             "uv sync --all-groups",
             "",
             "# Capture the latest release and every configured snapshot for each CLI.",
-            "uv run phistory capture --latest --agents claude-code,codex,dsh,antigravity,grok,kimi-code,mimo,openclaw,hermes,kimi,opencode,pi,omp",
+            "uv run phistory capture --latest --agents claude-code,codex,dsh,antigravity,grok,kimi-code,qwen-code,mimo,openclaw,hermes,opencode,pi,omp",
             "",
             "# Capture only selected Codex snapshots.",
             "uv run phistory capture --latest --agents codex --variants default,gpt-5.5,gpt-5.6",
@@ -163,10 +163,10 @@ def _readme_markdown(rows: list[dict[str, Any]], base: Path) -> str:
             "- Antigravity CLI (`google-antigravity/antigravity-cli`)",
             "- Grok Build ([unified stable](https://x.ai/cli/unified/latest))",
             "- Kimi Code (`@moonshot-ai/kimi-code`)",
+            "- Qwen Code (`@qwen-code/qwen-code`)",
             "- MiMo Code (`@mimo-ai/cli`)",
             "- OpenClaw (`openclaw`)",
             "- Hermes Agent (`hermes-agent`)",
-            "- Kimi CLI (`MoonshotAI/kimi-cli`)",
             "- opencode (`opencode-ai`)",
             "- Pi (`@earendil-works/pi-coding-agent`)",
             "- Oh My Pi (`@oh-my-pi/pi-coding-agent`)",
@@ -212,7 +212,7 @@ def _readme_zh_markdown(rows: list[dict[str, Any]], base: Path) -> str:
         "",
         "[English](README.md)",
         "",
-        "Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Build、Kimi Code、MiMo Code、OpenClaw、Hermes、Kimi CLI、opencode、Pi、Oh My Pi 等热门 coding-agent CLI 的系统提示词如何随版本变化。",
+        "Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Build、Kimi Code、Qwen Code、MiMo Code、OpenClaw、Hermes、opencode、Pi、Oh My Pi 等热门 coding-agent CLI 的系统提示词如何随版本变化。",
         "",
         (
             "打开网页查看器，可以对比不同版本的提示词快照，从 prompts、tools、策略和运行时指令里观察 "
@@ -268,7 +268,7 @@ def _readme_zh_markdown(rows: list[dict[str, Any]], base: Path) -> str:
             "uv sync --all-groups",
             "",
             "# 抓取每个 CLI 的最新版本及其全部已配置快照。",
-            "uv run phistory capture --latest --agents claude-code,codex,dsh,antigravity,grok,kimi-code,mimo,openclaw,hermes,kimi,opencode,pi,omp",
+            "uv run phistory capture --latest --agents claude-code,codex,dsh,antigravity,grok,kimi-code,qwen-code,mimo,openclaw,hermes,opencode,pi,omp",
             "",
             "# 只抓取 Codex 的指定快照。",
             "uv run phistory capture --latest --agents codex --variants default,gpt-5.5,gpt-5.6",
@@ -295,10 +295,10 @@ def _readme_zh_markdown(rows: list[dict[str, Any]], base: Path) -> str:
             "- Antigravity CLI (`google-antigravity/antigravity-cli`)",
             "- Grok Build ([unified stable](https://x.ai/cli/unified/latest))",
             "- Kimi Code (`@moonshot-ai/kimi-code`)",
+            "- Qwen Code (`@qwen-code/qwen-code`)",
             "- MiMo Code (`@mimo-ai/cli`)",
             "- OpenClaw (`openclaw`)",
             "- Hermes Agent (`hermes-agent`)",
-            "- Kimi CLI (`MoonshotAI/kimi-cli`)",
             "- opencode (`opencode-ai`)",
             "- Pi (`@earendil-works/pi-coding-agent`)",
             "- Oh My Pi (`@oh-my-pi/pi-coding-agent`)",

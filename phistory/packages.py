@@ -25,11 +25,6 @@ INSTALL_TIMEOUT_SECONDS = 1800
 def latest_version(agent: AgentSpec) -> VersionInfo:
     if agent.source == "grok-unified":
         return grok_unified.latest()
-    if agent.last_supported_version is not None:
-        for version in all_versions(agent):
-            if version.version == agent.last_supported_version:
-                return version
-        raise RuntimeError(f"last supported version {agent.last_supported_version!r} not found for {agent.id}")
     if agent.source == "npm":
         return _npm_latest(agent)
     if agent.source == "pypi":
@@ -67,7 +62,7 @@ def versions_between(agent: AgentSpec, start: str, end: str, *, include_prerelea
         return [exact_version(agent, start, include_prerelease=include_prerelease)]
     versions = all_versions(agent, include_prerelease=include_prerelease)
     if end == "latest":
-        end = agent.last_supported_version or versions[-1].version
+        end = versions[-1].version
     start_idx = _index_of(versions, start)
     end_idx = _index_of(versions, end)
     if start_idx > end_idx:
