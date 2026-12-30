@@ -8,7 +8,7 @@ Phistory 追踪 Claude Code、Codex、DeepSeek Harness、Antigravity、Grok Buil
 
 **从这里开始：** [phistory.cc](https://phistory.cc/)
 
-> 每小时自动检查新版本，归档最近更新于 **2026-12-29 21:29 UTC**。
+> 每小时自动检查新版本，归档最近更新于 **2026-12-30 02:07 UTC**。
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,7 +73,7 @@ python -m http.server --directory .phistory-cache/site
 
 ## 抓取状态
 
-最近抓取更新：2026-12-29 21:29 UTC
+最近抓取更新：2026-12-30 02:07 UTC
 
 | Agent | 最新版本 | 版本数 | 快照数 | 最近抓取 |
 | --- | --- | ---: | ---: | --- |
@@ -91,7 +91,7 @@ python -m http.server --directory .phistory-cache/site
 | Hermes Agent | [v1.1.2 - 2026-12-28](captures/hermes/v1.1.2/variants/default/prompt.md) | 41 | 41 | 2026-12-28 03:10 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-12-21 06:57 UTC |
 | Pi | [1.12.0 - 2026-12-25](captures/pi/1.12.0/variants/default/prompt.md) | 70 | 70 | 2026-12-25 20:48 UTC |
-| Oh My Pi | [19.8.16 - 2026-12-29](captures/omp/19.8.16/variants/default/prompt.md) | 204 | 204 | 2026-12-29 04:52 UTC |
+| Oh My Pi | [19.9.0 - 2026-12-29](captures/omp/19.9.0/variants/default/prompt.md) | 205 | 205 | 2026-12-30 02:07 UTC |
 
 ## 项目趋势
 

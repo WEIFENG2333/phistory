@@ -2571,6 +2571,13 @@
       "text": "`issue://<N>`（或 `issue://<owner>/<repo>/<N>`）：GitHub issue，磁盘缓存。不带编号时列出最近的 issue；`?state=open|closed|all&limit=&author=&label=`。",
       "thinking_budget": 4096
     },
+    "2a81a40ecbc08824e13b08ef53cd307586bc728bfea32704e1b5ebf740313074": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`dsm`：打开、检查、编辑二进制分析数据库并为其编写脚本。→ help://eval/dsm",
+      "thinking_budget": 4096
+    },
     "2a94b842eea00f4fdd102d03cb5b964224345185d4684fa704d45117fc028a09": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -12829,6 +12836,13 @@
       "text": "**缺陷修复** → 复现该缺陷，应用修复，确认复现不再触发。",
       "thinking_budget": 4096
     },
+    "da4f283cabab4afbbb4b84f780ba90285caa37422a1ef2d85216bcf93e279807": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "`media`：生成和编辑图像、语音、音频、视频及网格；发现模型并调度任务。→ help://eval/media\n首次使用前无需 `read`；指南紧随首次调用的结果之后（完整参考已链接）：",
+      "thinking_budget": 4096
+    },
     "da5db07930e1575367c2f2bf121c57ec56c30fcc2a21f649dfccd38637dbacbe": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -14164,6 +14178,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "必填字段",
+      "thinking_budget": 4096
+    },
+    "ef6cf3a9daec91771d3c321b6eedf6744f492b6ad7bb0d9b2f040567cd99d865": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天是 2026-12-30；当前工作目录为 '$PHISTORY_WORKSPACE'。请勿在回复中重复此信息。",
       "thinking_budget": 4096
     },
     "ef712d9dff6d7cbe5d0cfe762c36077614c31dc768aeae9fe054b3f080b09cb9": {
