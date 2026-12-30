@@ -119,6 +119,13 @@
       "text": "要查看目录树略去的隐藏路径，请优先使用专用工具而不是 `ls -A`。`Glob` 默认匹配点文件——查看顶层点文件请用 `.*`，或者锚定到某个目录（如 `.github/**` 或 `.agents/**`）来遍历它；避免使用裸的 `.git/**` 或 `node_modules/**`，`Glob` 会完整遍历它们并达到结果上限。查看已知的隐藏文件用 `Read`，搜索隐藏文件内容用 `Grep`。`Grep` 默认搜索隐藏文件，但会跳过 VCS 元数据（`.git` 之类），并从结果中过滤掉密钥；`Read`、`Write` 和 `Edit` 会在设计上拒绝一组固定的知名密钥文件——`.env`、SSH 私钥和少数凭证文件；该防护并不能识别所有密钥格式，因此其他包含凭证的文件需要你自己判断。`Bash` 不强制执行任何这些路径或密钥防护——它运行你给它的任何命令——所以同样的纪律要靠你自己遵守：不要使用 shell 命令（`cat`、`cp`、`curl` 之类）读取、复制或传输密钥文件，并且除非用户明确指示，否则保持在当前工作目录之内。",
       "thinking_budget": 4096
     },
+    "03c1f402d31067cec4b9a3820d3ca70ba655d0fe379c3d6110bdda9784cc7d7d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "该路径可以是 `kimi-file://` 附件引用。其字节来自当前会话的存储，与工作区环境无关。后续 Read 会保留该引用，因此在分叉（fork）之后分页仍然可用。对于不支持的二进制附件，错误信息会在可用时包含一个服务器本地路径；转换器必须能够访问该文件系统。",
+      "thinking_budget": 4096
+    },
     "03eb5c10544044db382b8477f0396975ea8b45b0c39b771d049b7d782b373569": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -336,6 +343,13 @@
       "text": "遵循项目中现有代码的编码风格。",
       "thinking_budget": 4096
     },
+    "0bc525a3832bbc5e6adcfa0c8e78c41c42318e9cdb8201834240741272d1c45a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "启用 `task_id` 时，`[new_output]` 会显示新输出的最后 32 KiB。首次预览最多可在 `[earlier_context]` 中包含前 20 行。后续读取可在 `[old_output]` 中重复显示之前已看过的最多 20 行。被省略的历史内容请对 `output_path` 使用 `Read` 查看。",
+      "thinking_budget": 4096
+    },
     "0ca41cafc531091d486469905a83f880b2872fed06f892a31f4e5e9e44ac0dda": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -362,6 +376,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "从活动环境的文件系统读取 UTF-8 或 UTF-16 文本文件，或读取本会话的 `kimi-file://` 附件。",
+      "thinking_budget": 4096
+    },
+    "0cdbaabd27e918330279ff787a67c5193d64054cbec0908369234e5e7b183707": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "文本、图片或视频文件的路径，或当前会话中 kimi-file:// 形式的附件引用。相对文件系统路径基于工作目录解析；工作目录之外的路径必须使用绝对路径。不支持目录；已知目录请通过 Bash 使用 `ls`，或用 Glob 进行模式搜索。",
       "thinking_budget": 4096
     },
     "0e2a2233a41cf0d866685bc1446c144b95cdff6bc77b4eaa25821310dde6432e": {
@@ -700,6 +721,13 @@
       "text": "当对话变得很长时，系统会在接近上下文限制时自动压缩较早的部分；你的指令、工具 schema 和工作目录信息不受影响。此后，上下文会按保留预算尽可能多地逐字保留用户消息，其后是一份关于迄今为止工作的第一人称总结。请将该总结视为准确的记录：不要重做其中报告为已完成的工作，也不要重新询问其中包含的信息。它保留的是结论，而非实时的工具状态。请使用你的工具重建瞬态状态（打开的文件、命令状态、后台工作），而不是信任可能早于该总结的值。当保留的消息比总结更新时，以较新的消息为准。如果确实缺少所需的内容，请用工具恢复或询问用户；不要猜测。",
       "thinking_budget": 4096
     },
+    "1a2de79dd806e3935b134688f51a62d4ddf66258eb9652cd09ac9f56ea7a92b2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "文本结果以 `max_chars` 为上限：默认 100000，最大 100000。`line_offset`、`column_offset`、`n_lines` 和 `max_chars` 仅适用于文本文件。",
+      "thinking_budget": 4096
+    },
     "1ab73196646ee3d13f1c4a597b55b27b6ec81e39560aa1ac54afdac7c2d9c86c": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1029,6 +1057,13 @@
       "text": "调用时传入 `todos: []`，以清空列表。",
       "thinking_budget": 4096
     },
+    "2686866f5f844a04b231fb4f90a55a0798e04bf5a7c5d300dc24149e73a98c73": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "仅支持完整格式的 `http`/`https` URL；其他 scheme 不会被获取。非常大的页面可能被截断或拒绝。抓取不携带目标站点的登录信息或会话，因此位于身份验证之后的页面（私有仓库、内部仪表板）会返回登录页或错误，而非真实内容——如果取回的文本看起来像是通用的落地页或登录页，请将其视为登录墙而非答案，并改用有凭据的途径（经过身份验证的 CLI 或 MCP 工具）来获取内容。",
+      "thinking_budget": 4096
+    },
     "2692d615ff7f65d9b9736b6d87c57b574b10a4d7ba76b2e2c2fb6b1ee4d45514": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1085,6 +1120,13 @@
       "text": "不要在刚派发尚不需要结果的工作后就立即调用 WaitFor——已完成的后台任务会自动通知你。WaitFor 用于你确实没有结果就无法继续推进的时刻。",
       "thinking_budget": 4096
     },
+    "28db0e98041b999487143d559b91b72e44cefa2f594e93040ff2c0faa352a3f0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期是 2026-12-30，采用本地客户端机器的时区（UTC）。当前日期发生变化时会在提醒中重新说明；请以最新一条此类提醒为准获取当前日期。不要向用户明确提及这一点。",
+      "thinking_budget": 4096
+    },
     "2ab5a963c6a56c0a2f0445131553b328cdb064e57013fa223063ed34c1f9bc14": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1097,6 +1139,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "此工具是只读的，不会更改任何状态，因此始终可以安全\n  调用，包括在计划模式下。",
+      "thinking_budget": 4096
+    },
+    "2b8eb86093232f47c7a5a92e67ca6e52c494c6d40230472c267b50bc07a2c877": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "如果用户提供了具体的文件路径，请直接调用 Read。不要 `Glob`、`ls` 或以其他方式预先检查已知的文件路径；缺失或无效的文件路径会返回你可以处理的错误。",
       "thinking_budget": 4096
     },
     "2c4796421ecf8d6d33a369bfa69b2e466ae1ef63d7dabead5d6b3c07aad8ddd0": {
@@ -1202,6 +1251,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "通用编码指南",
+      "thinking_budget": 4096
+    },
+    "31380de25e0a5d1c43d5388bfdf61995878da7ece4603342f29a1749af2a7107": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "文本输出为每行 `<line-number>\\t<content>`。后面可能跟随 `<system>` 状态块；它不属于文件内容。",
       "thinking_budget": 4096
     },
     "31ab4f4d096244ff14a6c8a49b151fe44e36a77900e20b435ab78a430cbb68e1": {
@@ -1400,6 +1456,13 @@
       "text": "仅当任务确实必须取消时才使用此工具——对于正在\n正常结束的任务，应等待其完成通知，或用\n`TaskOutput`查看它，而不是停止它。",
       "thinking_budget": 4096
     },
+    "3a215bea865d4720afe82d6e18fb912001f677e4c6011c438f63b6e5402ad7ee": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "消息 4 · 用户 · system-reminder",
+      "thinking_budget": 4096
+    },
     "3a31dc9456288f4308bb79fc818dcd69e5a4018a331bebc4603cbcff50eeebc4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1448,6 +1511,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "等待对被等待的任务没有副作用：WaitFor 从不停止任务，而中断等待（例如一条新的用户消息）后，每个任务都仍会继续运行。",
+      "thinking_budget": 4096
+    },
+    "3b528b7031c5f5c67e4dfc1c8cc12c2f53c75435a2ebe7cf68e723821dd7d5e0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "同时匹配被忽略文件（如 `.gitignore`、`.ignore` 和 `.rgignore`）排除的文件（例如 `node_modules` 或构建输出）。对于由 `path` 或 `pattern` 的开头命名的已忽略文件夹，无需启用此选项。出于安全考虑，敏感文件（如 `.env`）仍会被过滤掉。VCS 元数据目录（`.git` 及类似目录）始终会被跳过，即使此选项为 true 也是如此。默认为 false。",
       "thinking_budget": 4096
     },
     "3b6709cc6b8e3f52d1097f30278c5dac272fdc44d007b22f69d9014cad793090": {
@@ -1546,6 +1616,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "项目信息",
+      "thinking_budget": 4096
+    },
+    "4142fcda5e8a874579d4b6a9cb28809dc47183b5f0f7b7234150d8133c3c6842": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "此技能列表取代任何较早的技能列表。",
       "thinking_budget": 4096
     },
     "415b12d351f107374c14831f51825c47f2399d74bf10631ab42b4375700c6241": {
@@ -1905,6 +1982,13 @@
       "text": "update-config：查看或编辑 kimi-code 自身的配置——`config.toml`（model、provider、permission、hooks）和 `tui.toml`（theme、editor、notifications、auto-update）。当用户询问某项设置的作用或想要更改某项设置时使用。\n  路径：builtin://update-config",
       "thinking_budget": 4096
     },
+    "510d4f212752318895b212ba3b7c442ca05a4038aac7f63ce4cb4cfe049f7fc8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对于对话不应等待的长时间运行的构建、测试、监视器或服务器，请设置 `run_in_background=true` 并配以较短的 `description`；调用会返回一个任务 ID。后台命令默认在没有超时的情况下运行。任务完成时会自动通知你。使用 `TaskList` 检查运行中的任务，使用 `TaskOutput` 等待或读取增量输出（`timeout: 0` 用于快照），`TaskStop` 仅用于取消。不要为此使用 `&` 或 `nohup`：这类进程不是你可以检查或停止的任务，它们会随会话结束而终止。",
+      "thinking_budget": 4096
+    },
     "513b640096daf23e0523bedfb1efdbfd88aed089e7bb536107a75ef248da42ac": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2017,6 +2101,13 @@
       "text": "在最终回答中，聚焦最重要的信息。仅在内容确有需要时才使用结构——标题、列表、表格——并让解释保持在主题允许的最简程度。优先使用平实的语言而非行话：把读者可能不熟悉的术语解释清楚。",
       "thinking_budget": 4096
     },
+    "562ac18b17e48bc7a8489de0036802d24972936a5fc23bc40d418b31759281c9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "专用工具会跳过 VCS 元数据，并拒绝诸如 `.env` 和 SSH 私钥之类的常见机密文件。`Bash` 不会强制执行这些防护中的任何一条——绝不要使用 shell 命令读取、复制或传输机密文件。",
+      "thinking_budget": 4096
+    },
     "5657689826d5b5179bdccef6b9d57ecfd60f63b137761e4c80ee8dcd558b434f": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2064,6 +2155,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "如果 `Bash`、`TaskList`、`TaskOutput` 和 `TaskStop` 工具可用，且你是根智能体，你可以为长时间运行的 shell 命令使用后台 `Bash`。通过 `Bash` 启动它，并附上 `run_in_background=true` 和一段简短的 `description`。当后台任务达到终止状态时，系统会通知你。需要时使用 `TaskList` 重新枚举活动任务，尤其是在上下文压缩之后。使用 `TaskOutput` 获取非阻塞的状态/输出快照；仅当你有意等待其完成时才设置 `block=true`。启动后台任务后，默认应将控制权交还给用户，而不是立即等待它。仅在你需要取消任务时才使用 `TaskStop`。对于交互式 shell 中的人类用户，唯一的任务管理斜杠命令是 `/tasks`。不要让用户运行 `/task`、`/tasks list`、`/tasks output`、`/tasks stop` 或任何其他编造的斜杠子命令。如果你是子智能体，或这些工具不可用，不要假设你可以创建或控制后台任务。",
+      "thinking_budget": 4096
+    },
+    "56e357252eeaa270a1429c410aa44f971d6f1bd3a44795650f36ec9f3514b1e0": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "从当前活动环境的文件系统读取 UTF-8 或 UTF-16 文本文件、图片或视频文件，或读取本会话的 `kimi-file://` 附件。",
       "thinking_budget": 4096
     },
     "573ffdefdd10c9b1039ac41cc12035d5a45234136963f8c7024ff69deffd89d7": {
@@ -2127,6 +2225,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "此工具是只读的，在计划模式下可以安全使用；它不返回任务输出。",
+      "thinking_budget": 4096
+    },
+    "598d53379532204dc944dc1e90db68fac0bd47d78de72849072927ba69269ecc": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "此环境快照取代任何较早的环境、工作目录或目录列表信息。",
       "thinking_budget": 4096
     },
     "5992cdae57cf50d8996cd068cc05d6c1667b4c455edd6c16a6f0c40e594ca2fe": {
@@ -2386,6 +2491,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "如果任务需要查看隐藏路径，使用 `Glob` 来发现它们（例如 `.*`、`.github/**`、`.agents/**` 或 `.git/**`），对已知的非敏感隐藏文件使用 `Read`，并使用 `Grep` 搜索隐藏文件内容。`Grep` 默认搜索隐藏文件，但会排除 VCS 元数据以及 `.env`、凭据存储和 SSH 密钥等敏感文件。仅当专用工具不适用时，才使用 `Bash` 获取 `ls -A` 之类的原始列表。",
+      "thinking_budget": 4096
+    },
+    "63c3724aeb09fa192143ff43aad239517af4c674bd7bd9b67576963d27bd1560": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "最新 <system-reminder> 中列出的可用智能体类型之一。省略时默认为 \"coder\"。",
       "thinking_budget": 4096
     },
     "640835b568e6e6f3e951313dfa6b766d5cb5496e72293c0efc2d18bdcfb5c845": {
@@ -2787,6 +2899,13 @@
       "text": "当 block=true 时等待的最大秒数。",
       "thinking_budget": 4096
     },
+    "742f81f01c1f6728301a97849ed14b1ca3de22c5d3078d128c5f04f07cab2f9d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "命令执行的可选超时时间（秒）。前台默认 60 秒，最大 300 秒。前台命令达到超时后会被移到后台，而不是被终止。后台命令默认没有超时；在 run_in_background 命令上传入 timeout 可设置自定义的后台超时上限（最大 86400 秒）。",
+      "thinking_budget": 4096
+    },
     "74772a73454af86ed11bd5a4b29758a069cc53b877d9a3c3b3ca7b67adce7ce1": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -2967,6 +3086,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "混合行尾或单独的回车行尾显示为 `\\r`，需要精确的 `Edit.old_string` 转义。",
+      "thinking_budget": 4096
+    },
+    "7db530ce5689f5555c3efe17504bbf0d0146a22c4e5b663426db45f57b414ea2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "消息 5 · 用户 · system-reminder",
       "thinking_budget": 4096
     },
     "7dd6af827ede09366cac39d4818c718a31c9f30051b1f0891bd47428ed040cf8": {
@@ -3312,6 +3438,13 @@
       "text": "不要用 TaskOutput 等待一个继续之前需要的结果——如果你的下一步依赖该任务的结果，应改为在前台运行该任务。TaskOutput 用于主动检查进度并据此行动而不阻塞，不是守着等待一个刚启动的后台任务的办法。",
       "thinking_budget": 4096
     },
+    "8d7fcff2a5ef1476be6df033fb50ef30aa394795ef098d31bb712c72d52f11e1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "大图片会被降采样或重新编码以符合模型限制；如需查看细节，请使用 Bash 或图像处理工具将该区域裁剪为单独的文件，再用 Read 读取。",
+      "thinking_budget": 4096
+    },
     "8d897d579d4d408a751ee0650dcd78b0fa38baf799189df743f88780fefe37f4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -3394,6 +3527,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "按任务类型的行为：",
+      "thinking_budget": 4096
+    },
+    "8faa02690fe26f0cae262e5da9305c4dea70e22da88983856257c3c12e7837a3": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "同时搜索被忽略文件（如 `.gitignore`、`.ignore` 和 `.rgignore`）排除的文件（例如 `node_modules` 或构建输出）。对于由 `path` 或 `glob` 的开头命名的已忽略文件夹，无需启用此选项。出于安全考虑，敏感文件（如 `.env`）仍会被过滤掉。VCS 元数据目录（`.git` 及类似目录）始终会被跳过，即使此选项为 true 也是如此。默认为 false。",
       "thinking_budget": 4096
     },
     "91ebe14399f816326d26ef5e80d57e6b64c9acf9c2837b64b82596e3cadfda60": {
@@ -3844,6 +3984,13 @@
       "text": "你正在 **Linux**上运行；Bash 工具使用 **bash (`/bin/bash`)**执行命令。该环境不是沙箱：你的操作会立即在用户的系统上生效。",
       "thinking_budget": 4096
     },
+    "a112f76da854eaee72fa84bf8cd74cbc70fdd5373f2c99e12b63e69f42c8544a": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "不超过 100MB 的图片和视频会在当前模型支持该输入类型时直接返回。通过命令或脚本生成或编辑媒体后，应先读回结果再继续。",
+      "thinking_budget": 4096
+    },
     "a15bf0cc2d08e4794601a77d24de8c1f672a40772342b30098e0e0f3fc2a11af": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4229,6 +4376,13 @@
       "text": "Cron 任务存在于当前的 kimi CLI 会话中。退出时，它们\n会被持久化到会话主目录下；恢复同一会话\n会重新加载它们，调度器从每个任务的 `createdAt` 恢复运行。离线窗口期间落下的触发时间\n会通过 `coalescedCount` 合并为一次投递（超过 7 天窗口的周期性\n任务则以 `stale: true` 作为其最终\n投递到达）。",
       "thinking_budget": 4096
     },
+    "b0c13665e2149a0df74cbfd130660f94a3c84f08f704590088c7ee5a2aa960ea": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "explore：快速代码库探索，通过提示词强制实施只读行为。专为探索代码库而设计的快速智能体：它按模式查找文件（例如 \"src/**/*.yaml\"），在代码中搜索关键词（例如 \"数据库连接\"），并回答关于代码库的问题（例如 \"认证模块是如何工作的？\"）。调用此智能体时，请指定所需的细致程度：\"quick\" 用于基本搜索，\"medium\" 用于适度探索，\"thorough\" 用于跨多个位置和命名约定的全面分析。",
+      "thinking_budget": 4096
+    },
     "b0cfa36a94f3ad03457b18bbe72f52b0a15a4cb3a656a3abfff6ddbe529c0bc6": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4409,6 +4563,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "版本控制：`git`；对于 GitHub 上的操作（PR、issue、CI 运行、API 查询），在已安装的情况下优先使用 `gh` CLI——它带有用户的 GitHub 凭据，并能返回结构化的 JSON",
+      "thinking_budget": 4096
+    },
+    "b8f75c16373da9293d657719022d96ceaac3ca02840fd543d35b64bdde17288d": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "可选的 glob 过滤器，用于指定要搜索哪些文件。`*.ts` 可匹配任意深度的文件；含斜杠的模式（如 `src/**/*.ts`）相对于 `path`（省略 `path` 时则相对于当前工作目录）。以 `!` 开头可排除文件。",
       "thinking_budget": 4096
     },
     "b90df439fab6b0cbf90e1209f5c6e152d28da96c6e235bf58144b945f6e20faa": {
@@ -5914,6 +6075,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "`paused` — 暂时搁置当前目标（例如把控制权交还给用户）。之后可以恢复。",
+      "thinking_budget": 4096
+    },
+    "f1fe0e305db2cade3d28c079cb7a70bc875fd411333ead9cebfa696f67d8e1dd": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "当前工作目录是 `$PHISTORY_WORKSPACE`。",
       "thinking_budget": 4096
     },
     "f205ca355bff4e6960d4c5e3d89aa4030fa55f3dbbdb72072fe690f21a8c7b05": {
