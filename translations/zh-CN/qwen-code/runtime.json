@@ -1589,6 +1589,13 @@
       "text": "对于仅供下载的 HTML，一次性写入完整文件即可（无需发布）。要发布时，先写入文件（Write/Edit），再用其绝对路径调用 Artifact；对任何仅用于发布的临时文件，设置 `record_as_artifact: false`。",
       "thinking_budget": 4096
     },
+    "dfdbe85901960d4fdce3cb2e0c763f05143bf0a8bde1e9d85f687490ced886a1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期是 $PHISTORY_DATE。\nQwen Code 版本：0.35.0\n我的操作系统是：linux\nShell 命令运行于：bash\n我当前工作的目录是：$PHISTORY_WORKSPACE\n以下是当前工作目录的文件夹结构：",
+      "thinking_budget": 4096
+    },
     "e06a32f704912958ba844999d74b795414cf2137aa05c4d63dd36cc64fdf59ac": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

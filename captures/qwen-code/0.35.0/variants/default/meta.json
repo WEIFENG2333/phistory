@@ -1,0 +1,52 @@
+{
+  "agent_id": "qwen-code",
+  "agent": "Qwen Code",
+  "package": "@qwen-code/qwen-code",
+  "version": "0.35.0",
+  "variant": {
+    "id": "default",
+    "label": "Terminal",
+    "dimensions": {
+      "surface": "terminal"
+    }
+  },
+  "requested": {
+    "surface": "terminal"
+  },
+  "observed": {
+    "provider": "openai-chat",
+    "model": "qwen3.7-max",
+    "tool_count": 15,
+    "surface": "interactive-tty"
+  },
+  "published_at": "2026-12-30T05:15:55.985Z",
+  "tarball_url": "https://registry.npmjs.org/@qwen-code/qwen-code/-/qwen-code-0.35.0.tgz",
+  "binary_version": "0.35.0",
+  "captured_at": "2026-12-30T09:47:01.562982+00:00",
+  "tap_client": "qwen",
+  "target": "claude-tap capture-only",
+  "client_exit_code": 0,
+  "duration_seconds": 7.872,
+  "command": [
+    "python",
+    "-m",
+    "claude_tap",
+    "run",
+    "qwen",
+    "--no-yolo",
+    "--export-prompt",
+    ".tap/tap-export.md",
+    "--no-live",
+    "--no-open",
+    "--no-update-check",
+    "--output-dir",
+    ".tap",
+    "--mode",
+    "forward",
+    "--",
+    "--auth-type",
+    "openai",
+    "-i",
+    "Reply with one short sentence."
+  ]
+}
