@@ -1428,6 +1428,13 @@
       "text": "`skill: \"ms-office-suite:pdf\"` - 调用 ms-office-suite 扩展所拥有的 pdf 技能",
       "thinking_budget": 4096
     },
+    "ce165466c504d36f2778eab8b641f220b8fa7bcd9679730184d4113a3c6c97b9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期是 $PHISTORY_DATE。\nQwen Code 版本：0.35.1\n我的操作系统是：linux\nShell 命令运行于：bash\n我当前工作的目录是：$PHISTORY_WORKSPACE\n以下是当前各工作目录的文件夹结构：",
+      "thinking_budget": 4096
+    },
     "cee98908f7fb416ac1a248b8875fb88544eeebaca449120948de2b7c29351993": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

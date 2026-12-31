@@ -2376,6 +2376,13 @@
       "text": "验证",
       "thinking_budget": 4096
     },
+    "8ee93f6746a4a0282d0251f44cc32828ff2786615f9b02a0e3c0b8a07c967c49": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "管理与你一同在共享消息板上工作的智能体集群。仅当用户明确调用了 `/swarm`、你阅读的某个技能明确指示你调用它，或本对话已有活跃的 swarm 时，才调用此工具。绝不自行启动或查看 swarm（不要在未被要求时调用 `add`、`title`、`status` 或 `models`）；普通的子智能体委派请改用 `invoke_subagent`。操作：`add` 以花名册名称（或在设置了 `tasks` 或 `n` 时使用 `<name>-1`..`<name>-<k>`）生成一个 worker，固定在某个模型上，并在消息板上以对它的 @mention 形式发布 `brief`，swarm 就是在这里看到它的任务——默认情况下 worker 从零开始，看不到本对话的任何内容，因此简报必须说明它负责什么以及完成的标准是什么；也可以传入 `fork:\"<member>\"`（或 `\"coordinator\"`），让新 worker 从该成员的对话历史分叉而来。`workspace:\"share\"` 为每个 worker 提供你的仓库的独立工作副本，适合与其他人同时编辑或构建的作者；`\"branch\"` 提供一个隔离的克隆；读者和验证者保持默认的 `inherit`。简报是公开的：每个成员都能读到。`models` 列出可选的模型（`all:true` 列出 `add` 接受的所有模型）；不指定模型时，worker 运行在你自己的模型上，除非用户要求其他模型，否则就使用它。`status` 列出每个成员、它运行的模型及其状态：`waiting` 表示在消息板上休眠，在有人发帖之前不产生任何消耗；`working` 表示正处于某个回合中；`stopped` 表示未加载（例如重启之后），点名它的帖子会让它复活；`killed` 表示已消失。`model` 将 `waiting` 或 `stopped` worker、按基础名称指定的 `<name>-<k>` 组、你管理的所有存活 worker（`name:\"all\"`）或你自己（当 `name` 是你自己的名称或省略时）切换到另一个模型，并保留其对话：它会被告知这次切换，在新模型上恢复任何未完成的工作，并从此在该模型上运行。仅当用户要求换用另一个模型，或你在此任务中正在遵循的某个技能明确指示你这样做时才使用它，并说明原因；否则，如果配额或容量耗尽，报告哪个模型耗尽了并等待；绝不要转而 `kill` 和 `add`。`kill` 会永久终止一个 worker 并删除它自己的工作区，因此要先落实它的工作（上传以供审查，或将其分支合并到你的工作副本；仅在用户要求时才推送到远程）：被终止的 worker 无法复活，所以要在工作结束时使用它，绝不要当作暂停来用——把一个 worker 带回来意味着 `add` 一个带全新对话的新 worker。`title` 为 swarm 命名。Worker 也可以调用 `status`、`models` 和 `add`，为自己的工作引入帮手：帮手的简报以你的名义发布，它在你的工作区（或其共享/分支）中工作，并应按名称向你汇报。Worker 只能 `kill` 它自己添加的 worker，并且只能 `model` 它自己或它添加的 worker；终止一个 worker 并不会终止它的帮手。协调者可以 `kill` 任何 worker，并 `model` 它自己或任何 worker，而 `title` 仅限协调者使用。",
+      "thinking_budget": 4096
+    },
     "8f587435a1881ce61de3122da583d060c533460eb188b42652ebb1372cf17e19": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

@@ -8,7 +8,7 @@ Open the web viewer to compare prompt snapshots across versions and see how agen
 
 **Start here:** [phistory.cc](https://phistory.cc/)
 
-> Checks for new releases hourly. Archive last updated: **2026-12-30 23:56 UTC**.
+> Checks for new releases hourly. Archive last updated: **2026-12-31 07:09 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,19 +73,19 @@ python -m http.server --directory .phistory-cache/site
 
 ## Capture Status
 
-Last capture update: 2026-12-30 23:56 UTC
+Last capture update: 2026-12-31 07:09 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
 | Claude Code | [2.1.358 - 2026-12-24](captures/claude-code/2.1.358/variants/default/prompt.md) | 479 | 860 | 2026-12-24 11:52 UTC |
 | Codex CLI | [0.180.0 - 2026-12-23](captures/codex/0.180.0/variants/default/prompt.md) | 125 | 233 | 2026-12-23 02:49 UTC |
 | DeepSeek Harness | [0.4.0-rc.2 - 2026-12-29](captures/dsh/0.4.0-rc.2/variants/default/prompt.md) | 24 | 135 | 2026-12-29 21:29 UTC |
-| Antigravity CLI | [1.6.6 - 2026-12-30](captures/antigravity/1.6.6/variants/default/prompt.md) | 111 | 111 | 2026-12-30 09:46 UTC |
+| Antigravity CLI | [1.6.7 - 2026-12-31](captures/antigravity/1.6.7/variants/default/prompt.md) | 112 | 112 | 2026-12-31 07:09 UTC |
 | Claude Tag | [2026-10-18 - 2026-10-18](captures/claude-tag/2026-10-18/variants/default/prompt.md) | 4 | 4 | 2026-10-18 08:57 UTC |
 | Grokbot | [2026-12-04 - 2026-12-04](captures/grokbot/2026-12-04/variants/default/prompt.md) | 2 | 2 | 2026-12-04 03:03 UTC |
 | Grok Build | [2.0.31 - 2026-12-29](captures/grok/2.0.31/variants/default/prompt.md) | 159 | 159 | 2026-12-29 04:52 UTC |
 | Kimi Code | [2.12.0 - 2026-12-30](captures/kimi-code/2.12.0/variants/default/prompt.md) | 102 | 102 | 2026-12-30 17:55 UTC |
-| Qwen Code | [0.35.0 - 2026-12-30](captures/qwen-code/0.35.0/variants/default/prompt.md) | 4 | 4 | 2026-12-30 09:47 UTC |
+| Qwen Code | [0.35.1 - 2026-12-31](captures/qwen-code/0.35.1/variants/default/prompt.md) | 5 | 5 | 2026-12-31 07:09 UTC |
 | MiMo Code | [0.1.18 - 2026-11-27](captures/mimo/0.1.18/variants/default/prompt.md) | 18 | 18 | 2026-12-21 07:00 UTC |
 | OpenClaw | [2026.12.24 - 2026-12-30](captures/openclaw/2026.12.24/variants/default/prompt.md) | 122 | 122 | 2026-12-30 09:47 UTC |
 | Hermes Agent | [v1.1.2 - 2026-12-28](captures/hermes/v1.1.2/variants/default/prompt.md) | 41 | 41 | 2026-12-28 03:10 UTC |
