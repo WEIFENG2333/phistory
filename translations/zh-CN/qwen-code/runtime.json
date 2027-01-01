@@ -987,6 +987,13 @@
       "text": "PROJECT 记忆（仅限本项目，仅你私有）：`$PHISTORY_HOME/.qwen/projects/$PHISTORY_PROJECT/memory`",
       "thinking_budget": 4096
     },
+    "803d3a74232de947ac9a01e04adeaca24fedbc818fd104fd6ae4812a16d604a1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期是 $PHISTORY_DATE。\nQwen Code 版本：0.36.0\n我的操作系统是：linux\nShell 命令运行于：bash\n我当前工作的目录是：$PHISTORY_WORKSPACE\n以下是当前工作目录的文件夹结构：",
+      "thinking_budget": 4096
+    },
     "83098ff1db5086309542abf1d21fa62a1ee04d7f4917b13a82e97af9103c1406": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1267,6 +1274,13 @@
       "text": "示例包括删除或覆盖工作成果、重写已发布的历史、更改共享系统或权限、发送消息以及上传数据。将向第三方上传数据视为发布，因为服务可能会保留或索引这些数据。",
       "thinking_budget": 4096
     },
+    "abcb9c0635b1c5a9fe2cf92ce9377dd60201baa653f61e1ad159f0081575da97": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "\"agent\": \"将大型独立任务、并行检查或审查委托给专门的智能体；用于需要超过 3 次搜索的大范围代码库调研。\"",
+      "thinking_budget": 4096
+    },
     "ac982ec5d60abf5e05ec732a0357dc7537fced9f81f60f28e854fbc30319a6fb": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -1398,6 +1412,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "谨慎执行操作",
+      "thinking_budget": 4096
+    },
+    "c5db452abd21bb688cf40ff992c3c3f173303710ff97b65fb3fb0933111dfba8": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "**任务编排：** 在工具和用户限制范围内，主动将大型独立任务并行化。小型、耦合或单独任务保持在本地处理。分配互不重叠的编辑并验证结果。在支持的情况下，为不同的所有者优先使用持久会话。",
       "thinking_budget": 4096
     },
     "c754b14ca3781ebdfb3c2570b2b5b97b8a4b925a8e85d972b6a5cf3e79241d81": {

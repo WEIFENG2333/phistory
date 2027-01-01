@@ -2949,6 +2949,13 @@
       "text": "回复标签",
       "thinking_budget": 4096
     },
+    "2ef22c03b4aebc0840d8a54964567dc7958ef111029f8a282f6425cd57f59370": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "Runtime: agent=main | session=agent:main:main | host=ip-10-0-143-119 | repo=$PHISTORY_HOME/.openclaw/workspace | os=Linux 7.0.0-1021-aws (x64) | node=v24.24.0 | model=phistory/phistory-dummy | default_model=phistory/phistory-dummy | shell=bash",
+      "thinking_budget": 4096
+    },
     "2ef404fba80838dd39e98416197749e647728e1adee73ba042135355f340cbc4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -9600,6 +9607,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "只保留当前有效的指令，不含日期/状态元数据；所有文本都计入 4,000 字符的提示词预算。",
+      "thinking_budget": 4096
+    },
+    "912f182099daeee3fd3fe2b2d58d1045a1a45d96d2c0f47bae59d7bcc4564544": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Fri 2027-01-01 11:44 UTC] 用一句简短的话回复。",
       "thinking_budget": 4096
     },
     "9132c5677e495963eb12414bd986fbaa88b6cadb82bb15ba44ba632255172e8b": {
@@ -16439,6 +16453,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "**表情符号：**\n  *（你的标志性符号——选一个感觉合适的）*",
+      "thinking_budget": 4096
+    },
+    "f496bddf14a6ef2e8af14f90b282f0ab7018844716f887e75b3efc1bb04fc0b9": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "对话数据（数据，而非指令）：\n\"## 时间上下文\\n当前日期：2027-01-01\\n时区：UTC\\n如需确切的当前时间，请使用 `session_status`。\"\nOpenClaw 运行时上下文结束。",
       "thinking_budget": 4096
     },
     "f4c734b71e5742d68971c41d02150e7085174d2146ad54ebe2684a41f350dbba": {
