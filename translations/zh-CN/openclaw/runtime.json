@@ -616,6 +616,13 @@
       "text": "使用精确文本替换编辑单个文件。oldText/newText 仅用于单处连续的替换。在同一文件中修改多个相互独立、互不重叠的区域时，使用 edits。在 edits 模式下，每个 edits[].oldText 都必须匹配原文件中一个唯一且不重叠的区域。如果两处修改影响同一个代码块或相邻的行，请将它们合并为一次编辑，而不是发出重叠的编辑。不要仅仅为了连接相距较远的修改而包含大段未改动的区域。不要同时提供两种模式。",
       "thinking_budget": 4096
     },
+    "093ea6a8360d923d3a57ddb0aa6ca41521f58b04099c3e5742a26fc18e8844e2": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "[Fri 2027-01-01 20:21 UTC] 请用一句简短的话回复。",
+      "thinking_budget": 4096
+    },
     "09400ac95d893aa052da2b969df38846819febae133c8a7014c8fab9f27f8dea": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -16537,6 +16544,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "为 action=create 或 action=update 提供完整的最终技能正文，或在 action=revise 更改正文时提供。必须是可供后续 apply 步骤使用的完整技能内容——不是计划、diff、变更说明或实现备注。revise 时省略该字段以保留当前正文。update/revise 时保留不相关的现有内容。提案 frontmatter 会自动添加。保持在配置的 skills.workshop.maxSkillBytes 之下；默认上限为 40000 字节。",
+      "thinking_budget": 4096
+    },
+    "f60876bc9397fac723e69d78c0f0afade438050f87ddf190f960a37ec07c5f6e": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "preserved",
+      "text": "Runtime: agent=main | session=agent:main:main | host=runnervmtxfie | repo=$PHISTORY_HOME/.openclaw/workspace | os=Linux 7.0.0-1024-azure (x64) | node=v24.24.0 | model=phistory/phistory-dummy | default_model=phistory/phistory-dummy | shell=bash",
       "thinking_budget": 4096
     },
     "f60a5e0cd9742c8b9a0d318f57b955b244ce36e88ace2c1cf24778a21b70bbed": {

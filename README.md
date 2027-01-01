@@ -8,7 +8,7 @@ Open the web viewer to compare prompt snapshots across versions and see how agen
 
 **Start here:** [phistory.cc](https://phistory.cc/)
 
-> Checks for new releases hourly. Archive last updated: **2027-01-01 11:44 UTC**.
+> Checks for new releases hourly. Archive last updated: **2027-01-01 20:21 UTC**.
 
 ![Phistory prompt diff viewer](docs/screenshot.png)
 
@@ -73,7 +73,7 @@ python -m http.server --directory .phistory-cache/site
 
 ## Capture Status
 
-Last capture update: 2027-01-01 11:44 UTC
+Last capture update: 2027-01-01 20:21 UTC
 
 | Agent | Latest | Versions | Snapshots | Last Captured |
 | --- | --- | ---: | ---: | --- |
@@ -87,11 +87,11 @@ Last capture update: 2027-01-01 11:44 UTC
 | Kimi Code | [2.12.0 - 2026-12-30](captures/kimi-code/2.12.0/variants/default/prompt.md) | 102 | 102 | 2026-12-30 17:55 UTC |
 | Qwen Code | [0.36.0 - 2027-01-01](captures/qwen-code/0.36.0/variants/default/prompt.md) | 6 | 6 | 2027-01-01 11:44 UTC |
 | MiMo Code | [0.1.18 - 2026-11-27](captures/mimo/0.1.18/variants/default/prompt.md) | 18 | 18 | 2026-12-21 07:00 UTC |
-| OpenClaw | [2026.12.26 - 2027-01-01](captures/openclaw/2026.12.26/variants/default/prompt.md) | 124 | 124 | 2027-01-01 11:44 UTC |
-| Hermes Agent | [v1.1.2 - 2026-12-28](captures/hermes/v1.1.2/variants/default/prompt.md) | 41 | 41 | 2026-12-28 03:10 UTC |
+| OpenClaw | [2026.12.27 - 2027-01-01](captures/openclaw/2026.12.27/variants/default/prompt.md) | 125 | 125 | 2027-01-01 20:21 UTC |
+| Hermes Agent | [v1.1.3 - 2027-01-01](captures/hermes/v1.1.3/variants/default/prompt.md) | 42 | 42 | 2027-01-01 20:21 UTC |
 | opencode | [1.19.6 - 2026-11-17](captures/opencode/1.19.6/variants/default/prompt.md) | 126 | 126 | 2026-12-21 06:57 UTC |
 | Pi | [1.12.0 - 2026-12-25](captures/pi/1.12.0/variants/default/prompt.md) | 70 | 70 | 2026-12-25 20:48 UTC |
-| Oh My Pi | [19.9.1 - 2026-12-30](captures/omp/19.9.1/variants/default/prompt.md) | 206 | 206 | 2026-12-30 23:56 UTC |
+| Oh My Pi | [19.9.2 - 2027-01-01](captures/omp/19.9.2/variants/default/prompt.md) | 207 | 207 | 2027-01-01 20:21 UTC |
 
 ## Project Trend
 

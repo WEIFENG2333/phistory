@@ -8314,6 +8314,13 @@
       "text": "测试（非默认）：每个测试必须维护可观察的契约／在可能出现的 bug 上失败。测试行为、边界、不变量、状态转换、优先级、真实错误——而非底层管道、源码文本、偶然的默认行为。遵循既有惯例；保持确定性、隔离，确保完整套件可安全运行。",
       "thinking_budget": 4096
     },
+    "8d2df7425308a04da684ef8e9336a51ab18e3f2e12bfb4573e41d38a1e022e37": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天：2027-01-01；当前工作目录：'$PHISTORY_WORKSPACE'。不要在回复中重复此信息。",
+      "thinking_budget": 4096
+    },
     "8d5e465b2c49f1e5768dfeb4412919df6ac60638b2647c6be8b75970b8606ab4": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",

@@ -203,6 +203,13 @@
       "text": "不要用此工具对危险命令做简单的 yes/no 确认（这类确认由终端工具处理）。当决策风险较低时，优先自己做出合理的默认选择。",
       "thinking_budget": 4096
     },
+    "096c799fa2c30630a850a461586bf1daa16fb4753fe6c69f3f6e2d3f89571e7b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "当用户想改变你或本应用的工作方式（显示思考、语音、记忆、时区、助手或时间限制），或询问 Hermes Agent 本身（设置、安装、使用、问题）时，先加载 skill_view(name='hermes-agent')，即使你本可以直接答应也要如此：一句承诺或一条记忆笔记不会改变任何设置。用户的名字、语言、风格或事实不是设置。该技能里有这些命令，所以不要猜测。最新文档：https://hermes-agent.nousresearch.com/docs。",
+      "thinking_budget": 4096
+    },
     "09bc0f74905d0e8329fd494bfdb61533526a50e24c3a29fb09b6a99da11b1684": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -553,6 +560,13 @@
       "text": "bookend_start/bookend_end：完整结果中为最初/最后 3 条用户+助手消息；紧凑结果中为空列表",
       "thinking_budget": 4096
     },
+    "1374d4a4d0675cab83885e7e87b881eed90251a90c6163dcb9e61946d6673f06": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "自包含：简要陈述用户作答所需的任何发现或计划。绝不要引用上文的文本：用户可能看不到。",
+      "thinking_budget": 4096
+    },
     "13f6b14cc445b51beb5cc700e788f5dac7210763fa0bf037dea66a6c2b00cf5b": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -887,6 +901,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "将最终结果打印到 stdout；标准库（json、re、csv、datetime 等）可用于处理。",
+      "thinking_budget": 4096
+    },
+    "211b51427e23e7d6fb36393e01d10df56383dedce805347b1049a7965456c204": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "当任务的其他工作仍在运行时，已结束的后台任务只占一行：写明它显示了什么，以及你接下来要做什么。其余内容（包括问题）留到最后的一份完整报告中：先说结果，再说问题和决策。",
       "thinking_budget": 4096
     },
     "21d321c16236554882c4ef8c371f2daca422201aeac643b9f807e946d487acc9": {
@@ -3507,6 +3528,13 @@
       "text": "这听起来像我，还是像一个通用助手？",
       "thinking_budget": 4096
     },
+    "83efe595cb122ead2020b5cf49ec487635e8bf4da674996a5ec2edafd602a845": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "具名的隔离浏览器会话——拥有自己的守护进程和（在云后端上）自己的浏览器，因此并发任务不会共享标签页。在每次相关调用中复用同一名称；省略它即可操作本对话自己的标签页。",
+      "thinking_budget": 4096
+    },
     "83f7b00eba9a9366a332cbcd8217b9c46aba451736e1cb2945aa299732b154e2": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
@@ -4584,6 +4612,13 @@
       "prompt_version": "zh-CN-11",
       "status": "translated",
       "text": "如需 Hermes Agent 本身的帮助——配置、设置、使用、扩展或故障排除——或想了解你自身的功能、工具或能力，https://hermes-agent.nousresearch.com/docs 处的文档是你的权威参考，始终包含最新、最及时的信息。`hermes-agent` 技能包含实际的命令和经过验证的工作流——在配置、修改 Hermes 或排查其故障之前，先用 skill_view(name='hermes-agent') 加载它，这样你就不会靠猜测或凭空编造变通方案。",
+      "thinking_budget": 4096
+    },
+    "ae6bf122ed8c7e1fc071cf7af533459efe6176cac251038e50d18903020143a1": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "hermes-agent：改变你或本应用的行为；安装并扩展 Hermes。\n  creative：",
       "thinking_budget": 4096
     },
     "ae91685987fbcbd44357ff9a2ffe267d6348fc850628e5aa4543c7ac21ff161a": {
