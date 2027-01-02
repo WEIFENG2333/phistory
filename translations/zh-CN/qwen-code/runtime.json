@@ -616,6 +616,13 @@
       "text": "要替换的精确字面文本，最好不进行转义。对于单次替换（默认情况），应包含足够的上下文以唯一标识目标，并精确匹配空白和缩进。如果此字符串不是精确的字面文本（即你对其进行了转义）或不能完全匹配，工具将失败。",
       "thinking_budget": 4096
     },
+    "49dc1748d3779766ffdc2967c79a554b57d217f8b942bdebf40c0866258f4c9b": {
+      "model": "zai-org/GLM-5.3",
+      "prompt_version": "zh-CN-11",
+      "status": "translated",
+      "text": "今天的日期是 $PHISTORY_DATE。\nQwen Code 版本：0.36.1\n我的操作系统是：linux\nShell 命令运行于：bash\n我当前工作的目录是：$PHISTORY_WORKSPACE\n以下是当前工作目录的文件夹结构：",
+      "thinking_budget": 4096
+    },
     "4a518e784483a23aa60a0a94500128035ac55abd90bd4f856d52976ac3234f10": {
       "model": "zai-org/GLM-5.3",
       "prompt_version": "zh-CN-11",
